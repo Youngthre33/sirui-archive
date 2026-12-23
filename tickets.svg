@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" fill="none">
+<defs>
+ <linearGradient id="paper" x2=".9" y2="1"><stop stop-color="#edf5ff"/><stop offset="1" stop-color="#a8c9fb"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#529aff"/><stop offset=".48" stop-color="#2772ec"/><stop offset="1" stop-color="#1548bf"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#dceaff"/></linearGradient>
+ <pattern id="squares" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M0 0H35V35" stroke="#547cc9" stroke-opacity=".21" stroke-width="1.6"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#073e9d" flood-opacity=".24"/></filter>
+ <path id="ticket" d="M-138-84H138Q156-84 156-66V-23C126-23 126 23 156 23V66Q156 84 138 84H-138Q-156 84-156 66V23C-126 23-126-23-156-23V-66Q-156-84-138-84Z"/>
+ <path id="star" d="M0-28Q2-2 24 0Q2 2 0 28Q-2 2-24 0Q-2-2 0-28Z"/>
+</defs>
+<path fill="url(#paper)" d="M0 0H820V460H0Z"/>
+<path fill="url(#squares)" d="M0 0H820V460H0Z"/>
+<g stroke="#417cd6" stroke-width="2.6" stroke-dasharray="7 7">
+ <path d="M-10 300H112Q135 300 135 276V252Q135 227 159 227H275M109 110H245Q263 110 263 130V224M550 252H685Q706 252 706 229V183Q706 166 730 166H840M470 260V351Q470 366 490 366H634"/>
+</g>
+<g fill="#f4fbff" stroke="#4077d6" stroke-width="3"><circle cx="113" cy="110" r="7"/><circle cx="634" cy="366" r="7"/><circle cx="707" cy="192" r="7"/><circle cx="135" cy="267" r="7"/></g>
+<g filter="url(#shadow)" stroke-linejoin="round">
+ <g transform="translate(410 196) rotate(12)"><use href="#ticket" fill="#8eb9ff" stroke="#79a9f0" stroke-width="3"/><use y="-6" href="#ticket" fill="url(#edge)" stroke="white" stroke-width="3"/></g>
+ <g transform="translate(410 219) rotate(1)"><use href="#ticket" fill="#8fb5f3" stroke="#78a0e1" stroke-width="3"/><use href="#ticket" y="-7" fill="#fafdff" stroke="#fff" stroke-width="3"/></g>
+ <g transform="translate(407 249) rotate(-11)">
+ <use href="#ticket" y="6" fill="#153fb1" stroke="#1c55bd" stroke-width="3"/>
+ <use href="#ticket" fill="url(#blue)" stroke="#5e9aff" stroke-width="3"/>
+ <path d="M73-83V84" stroke="#c1e1ff" stroke-width="3" stroke-dasharray="9 8"/>
+ <circle cx="-70" cy="-5" r="36" fill="white"/>
+ <path d="m-86-4 12 12 23-25" stroke="#3079ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke="white" stroke-width="7"><path d="M-13-26H41"/><path d="M-13-4H27M-13 17H16" opacity=".65"/></g>
+ <path stroke="white" opacity=".85" stroke-width="3.5" d="M100-47h22m-22 7h22m-22 7h22m-22 12h22m-22 7h22m-22 12h22m-22 7h22m-22 6h22m-22 7h22m-22 12h22m-22 9h22m-22 7h22"/>
+ </g></g>
+ <g fill="#2469d5"><use href="#star" x="632" y="102"/><use href="#star" transform="translate(666 120) scale(.54)"/><use href="#star" transform="translate(202 351) scale(.72)"/></g>
+ <g fill="white"><use href="#star" transform="translate(207 190) scale(.65)"/><use href="#star" transform="translate(610 293) scale(.58)"/></g>
+</svg>

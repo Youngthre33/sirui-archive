@@ -1,0 +1,472 @@
+# 斯瑞（Sirui） · 个人档案
+> 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。
+
+## 作者 / Author
+- [关于斯瑞](https://youngthre33.github.io/sirui-archive/about/) · 湖南，岳阳
+- [YouTube](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw)
+
+我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。
+
+## 离开华为以后
+我开始把镜头对准自己熟悉的地方。去江边吹风，和朋友逛一圈，或者走进一家咖啡店。我用自己的声音录英文旁白，也用中文讲过去的工作经历。
+
+最早的英文视频里，我自称 Three，当时把频道叫作 Young Three。现在，你也能在 YouTube 的 chinaguy Thre3 频道找到我的作品。我想能读英文书、看没有翻译字幕的纪录片，就先拿身边的生活练习。
+
+## 我正在学什么
+我在一个叫 ticket_app 的工单项目里学习 AI 应用开发。以前和经销商打交道，我关心客户的问题有没有解决。现在读代码，我想弄懂 AI 的建议从哪里来，谁有权确认，点下按钮之后数据会不会真的改变。
+
+## 为什么要留下这些记录
+一杯咖啡、一段走到江边的路，或者一行终于读懂的代码，都值得记下来。哪天有人想了解我，可以从一件具体的作品开始。
+
+## In English
+I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my first English vlog. I spent four years in sales at Huawei, working with local dealers. I make English-language vlogs about everyday life, tell stories in Chinese, and learn how to build AI applications through a hands-on ticketing project called ticket_app.
+
+## 能力及相关实践 / Skills and evidence
+- [视频创作](https://youngthre33.github.io/sirui-archive/skills/video/) · 个人创作 · Video production
+  - [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/winter-walk-yueyang/)
+  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
+  - [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/)
+  - [在家煮一碗面](https://youngthre33.github.io/sirui-archive/works/homemade-noodles/)
+  - [不花一分钱，能过得开心吗？](https://youngthre33.github.io/sirui-archive/works/zero-spend-day/)
+  - [去菜市场，听听人声](https://youngthre33.github.io/sirui-archive/works/yueyang-market/)
+  - [收拾屋子，吃完面再练英语](https://youngthre33.github.io/sirui-archive/works/a-room-and-a-meal/)
+  - [在水边找野果，复习上一条视频](https://youngthre33.github.io/sirui-archive/works/wild-fruit/)
+  - [雨天，早饭和放学以后](https://youngthre33.github.io/sirui-archive/works/rainy-day/)
+  - [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/)
+- [英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/) · 学习实践 · Learning English
+  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
+  - [去菜市场，听听人声](https://youngthre33.github.io/sirui-archive/works/yueyang-market/)
+  - [收拾屋子，吃完面再练英语](https://youngthre33.github.io/sirui-archive/works/a-room-and-a-meal/)
+  - [在水边找野果，复习上一条视频](https://youngthre33.github.io/sirui-archive/works/wild-fruit/)
+  - [雨天，早饭和放学以后](https://youngthre33.github.io/sirui-archive/works/rainy-day/)
+  - [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/)
+- [英文叙事](https://youngthre33.github.io/sirui-archive/skills/english-narration/) · 个人创作 · English narration
+  - [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/winter-walk-yueyang/)
+  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
+  - [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/)
+  - [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/)
+- [写作](https://youngthre33.github.io/sirui-archive/skills/writing/) · 个人创作 · Writing
+  - [我想在这个世界留下痕迹](https://youngthre33.github.io/sirui-archive/works/why-an-archive/)
+  - [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/)
+- [AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/) · 学习实践 · AI application development
+  - [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
+  - [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/)
+- [Python](https://youngthre33.github.io/sirui-archive/skills/python/) · 学习实践 · Python
+  - [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
+  - [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/)
+- [销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/) · 工作经历 · Sales management
+  - [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
+  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
+- [摄影](https://youngthre33.github.io/sirui-archive/skills/photography/) · 个人创作 · Photography
+  - [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/)
+  - [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/)
+- [知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/) · 学习实践 · Knowledge retrieval
+  - [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
+- [经销商沟通](https://youngthre33.github.io/sirui-archive/skills/dealer-relations/) · 工作经历 · Dealer relations
+  - [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
+
+## 作品与记录 / Works and notes
+日期为记录日期。原作发布时间单独列出。视频标题和旁白反映拍摄当时的个人情况，年龄和工作状态可能已变化。项目说明区分学习实践和商业交付。
+
+# 我想在这个世界留下痕迹
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/why-an-archive/
+
+记录日期　2026-12-22　·　随笔
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[写作](https://youngthre33.github.io/sirui-archive/skills/writing/)
+
+为什么想有一个个人网站？我想给做过的东西，找一个能一直回来的地方。
+
+说实话，我就是想要一个自己的个人网站。
+
+有些东西是我做出来的，像一条英文 Vlog、一张照片。有些东西是我慢慢学会的，像读懂一段 AI 写出来的代码。它们散落在不同的文件夹里。我想找一个地方，把两者放到一起。
+
+我想在这个世界留下痕迹。
+
+以后，如果有人问 AI，斯瑞做过什么？我希望它能找到一条具体的记录，读到当时我怎么想，还能把那条记录的地址交给提问的人。
+
+就从这一页开始。
+
+- [十月的傍晚，太阳落在开阔的草地上方](https://youngthre33.github.io/sirui-archive/media/evening.webp)
+
+
+# ticket_app · AI 工单助手
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/ticket-app/
+
+记录日期　2026-12-22　·　项目
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/)，[Python](https://youngthre33.github.io/sirui-archive/skills/python/)，[知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/)
+
+用一个可以实际操作的工单系统，练习资料问答、生成建议和人工确认。
+
+这是我学习 FDE（Forward Deployed Engineering）时持续使用的项目。我把学习过程放在同一个工单应用里，沿着真实的请求读代码。
+
+## 一张工单能做什么
+输入客户问题，系统会给工单分配一个编号。生成建议时，页面会显示摘要、分类、优先级、判断理由和下一步。生成这些文字保留了原来的工单状态。
+
+## 怎样核对回答
+查询已有工单和咨询知识库资料是两个入口。以产品容量为例，选择资料问答后，可以把回答里的数字和展开的来源逐项比对。这里使用的是练习资料。
+
+## 我在练习什么
+当人说“把这张工单改成处理中”，系统先返回预览。我要能顺着调用链找出预览在哪里生成、哪次请求才写入数据，以及原来的状态已经改变时程序会怎样处理。
+
+项目性质为个人学习实践，开发过程中有 AI 辅助。
+
+
+# 岳阳冬日散步，一美元的咖啡
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/winter-walk-yueyang/
+
+记录日期　2026-12-14　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[英文叙事](https://youngthre33.github.io/sirui-archive/skills/english-narration/)，[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)
+
+从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。
+
+THREE IN CHINA · EP010 · A Winter Day in China
+
+2026 年 12 月 14 日，湖南岳阳。出门前先穿上十美元的靴子。经过街边的摩托车和食品店，买一杯大约一美元的咖啡，接着去湖边，去公园里免费的健身场。
+
+一开始是想找一个暖和的地方。等坐回咖啡店，最想讲的却是刚才一个人在冷风里走路的感觉。
+
+## 英文旁白节选
+Here I am at Luckin again. It’s so warm in here. Sometimes I envy the people sitting in here. But there’s one thing you can’t feel from this chair. The joy of walking alone in the park, out in that cold wind. Just moving around, feeling like myself again.
+
+原片约 6 分 29 秒。这里选取了结尾回到咖啡店的一段。
+
+原作　[I Have No Income Right Now | A Winter Day in China](https://www.youtube.com/watch?v=6vCvWQyFzc0) · 发布于 2026-12-16
+
+- [坐在咖啡店里的斯瑞，手托着下巴望向窗外](https://youngthre33.github.io/sirui-archive/media/coffee.webp)
+
+- [回到咖啡店 · 23 秒节选](https://youngthre33.github.io/sirui-archive/media/cold.mp4)
+
+
+# 离开华为后，回看我的销售工作
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/
+
+记录日期　2026-12-09　·　经历
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/)，[经销商沟通](https://youngthre33.github.io/sirui-archive/skills/dealer-relations/)
+
+我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
+
+我在华为属于销售管理岗位，做的是地市一级的工作。我的主要职责是对接当地经销商，和他们沟通华为产品的采购。
+
+## 在那里学到的东西
+我很看重那时的培训。除了给内部员工的课程，还有给客户、门店导购的培训。销售经验、编程、心理学，这些原本离得很远的内容，我都能在一个平台上找到。
+
+## 为什么后来常想起时间这件事
+新品上市要写材料，产品卖得好不好也要写材料。最让我介意的，是一周忙完之后，想不起来自己究竟帮客户解决了什么问题。
+
+我在中文口述里说过，“我觉得三十多岁应该是最黄金的时候。最好利用好时间，提升自己，积累资源、帮助别人，或者积累人脉。”
+
+本文根据我在 2026 年 12 月录制的中文视频及双语字幕整理。日期为这段口述的记录日期。这里谈的是我在当地岗位上的个人感受。
+
+- [斯瑞在华为标志前的自拍](https://youngthre33.github.io/sirui-archive/media/huawei.webp)
+
+
+# 离开华为后，我为什么留在岳阳
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/life-after-huawei/
+
+记录日期　2026-12-09　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[英文叙事](https://youngthre33.github.io/sirui-archive/skills/english-narration/)，[英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/)，[销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/)
+
+四年销售工作结束后，留在岳阳、陪伴家人、学写代码和拍英文视频，成了我重新安排生活的起点。
+
+这期英文 Vlog 从一顿饭说起。我在饭桌上得知自己将离开华为，那时我已经做了四年销售。接下来最实际的选择，是回到熟悉的工作，还是花一点时间试一条新路。
+
+我决定留在岳阳，多陪陪儿子。我也开始学着写代码，尝试做一个小的 AI 工具。读书、英语和拍视频，逐渐进入了每天的安排。
+
+## 原片章节
+00:43　在华为做销售的四年
+03:32　有更多时间陪伴儿子
+04:38　在岳阳学习 AI
+06:46　还要不要回去做销售
+07:40　读书、英语和 YouTube
+
+本页根据 2026 年 12 月的英文原片和频道说明整理，记录当时的选择。
+
+原作　[I Was Laid Off by Huawei at 35. Now What?](https://www.youtube.com/watch?v=PS1yNOkscxQ) · 发布于 2026-12-09
+
+- [原片中的湖岸、树影和长椅](https://youngthre33.github.io/sirui-archive/media/pier.webp)
+
+
+# 和朋友出门的一天，走上长江沙洲
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/
+
+记录日期　2026-11-25　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[英文叙事](https://youngthre33.github.io/sirui-archive/skills/english-narration/)，[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[摄影](https://youngthre33.github.io/sirui-archive/skills/photography/)
+
+朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。
+
+一顿饭里的鱼，怎么会是我们自己带到餐馆去的？片子从桌上的那条鱼开始，再回到早上朋友打来的电话。
+
+在岳阳看新房、过洞庭湖、去江边。到了沙洲，脚下的小石头慢慢变成软沙。我把相机放下，朝前多走了几步，人一下子在画面里变得很小。
+
+## 英文旁白节选
+My friends have started across, so I’m going down too. At first I have to watch where I’m putting my feet. Then the stones give way to this much softer sand. There’s room to walk in just about any direction out here. My shoes are already leaving tracks. I set the camera down and walk a little farther ahead. It’s funny how small a person looks out here.
+
+英文 Vlog 原片约 15 分 02 秒。这里收录的是沙洲片段和两张现场画面。
+
+原作　[Life at 35 | Living Alone, Eating, Walking & Foraging in China](https://www.youtube.com/watch?v=idABqBXKvJc) · 发布于 2026-11-26
+
+- [斯瑞在宽阔的沙洲上张开双臂](https://youngthre33.github.io/sirui-archive/media/free.webp)
+
+- [走上长江沙洲 · 35 秒节选](https://youngthre33.github.io/sirui-archive/media/sandbar.mp4)
+
+- [沿着沙地走向江边的脚印](https://youngthre33.github.io/sirui-archive/media/tracks.webp)
+
+- [江水在沙洲上绕出的弯道](https://youngthre33.github.io/sirui-archive/media/curves.webp)
+
+
+# 在家煮一碗面
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/homemade-noodles/
+
+记录日期　2026-11-17　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)
+
+一条竖屏短片，把一顿家常饭从厨房端到桌上。
+
+这次只拍一件小事，给自己做一碗面。镜头留在灶台旁，看锅里的配料怎么炒起来。
+
+这条作品以 YouTube Shorts 的形式发布。
+
+原作　[A simple but incredibly delicious bowl of homemade Chinese noodles. #realestate #dailyvlog](https://www.youtube.com/shorts/_UN-ip4Ej4Q) · 发布于 2026-11-17
+
+- [自制面条短片封面，灶台上的炒锅](https://youngthre33.github.io/sirui-archive/media/yt-3.jpg)
+
+
+# 不花一分钱，能过得开心吗？
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/zero-spend-day/
+
+记录日期　2026-11-16　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)
+
+从家里的一顿早饭到傍晚的江边，我给这一天定了一个限制，看看不花钱能去哪里。
+
+从家里出发，沿着熟悉的街道走到江边。拍片那段时间，我在想怎样少花点钱，也在考虑做小吃、试着经营一门小生意的可能性。
+
+这条片子记录的是 2026 年 11 月的一次尝试。
+
+原作　[35 & Unemployed in China | Can I Enjoy a Day Without Spending Money?](https://www.youtube.com/watch?v=ZosXzy7mw0E) · 发布于 2026-11-16
+
+- [斯瑞坐在路边，记录不花钱的一天](https://youngthre33.github.io/sirui-archive/media/yt-4.jpg)
+
+
+# 去菜市场，听听人声
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/yueyang-market/
+
+记录日期　2026-11-14　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/)
+
+在岳阳买菜、吃面、看人锻炼。用现场声和英文字幕，留住一个热闹的早晨。
+
+一个人待久了，就想出门走到人多的地方去。这天早上，买菜花了大约 1.2 美元。离开市场，去吃面，看看锻炼的人，买杯冰咖啡，再回家喝茶。
+
+片子保留现场声，配上英文字幕。
+
+原作　[Feeling Less Alone in China 🇨🇳 | A Morning at the Market](https://www.youtube.com/watch?v=yBtvtBvc6lg) · 发布于 2026-11-14
+
+- [岳阳菜市场和吃面的画面](https://youngthre33.github.io/sirui-archive/media/yt-5.jpg)
+
+
+# 收拾屋子，吃完面再练英语
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/a-room-and-a-meal/
+
+记录日期　2026-11-12　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/)
+
+把房间收拾一遍，给自己煮碗面。饭后留了一段时间练英语。
+
+这期的起点是一间需要整理的屋子。清扫、做饭，再坐下来开口练英语，几件事构成了 2026 年 11 月里一个普通的日子。
+
+我想把学习的过程也拍下来。以后再看，能听见当时自己说英语的样子。
+
+原作　[Life in China at 35 | No Job, Simple Meals and Daily English Practice](https://www.youtube.com/watch?v=BDfFfmW0Vz4) · 发布于 2026-11-12
+
+- [收拾房间前后的对比](https://youngthre33.github.io/sirui-archive/media/yt-6.jpg)
+
+
+# 在水边找野果，复习上一条视频
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/wild-fruit/
+
+记录日期　2026-11-09　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/)
+
+早上煮玉米、做咖啡，出门找野果。练英语的材料就用上一次拍的片子。
+
+沿水边散步的时候，我找到一颗很酸的果子。走了一段路，又停下来练习英语。
+
+这次练习的内容来自我自己的上一条视频。把拍过的事情再用英文说一遍，录下自己的声音，回家接着做饭。
+
+原作　[34, Single & Unemployed in China | Looking for Wild Fruit](https://www.youtube.com/watch?v=GvODcuXhxec) · 发布于 2026-11-09
+
+- [回家后在餐桌旁吃面](https://youngthre33.github.io/sirui-archive/media/yt-7.jpg)
+
+
+# 雨天，早饭和放学以后
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/rainy-day/
+
+记录日期　2026-11-08　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/)
+
+从一个人吃早餐，到冒雨接孩子，再到坐下来一起看作业。
+
+煮玉米、磨咖啡豆、练英语。早晨的画面里大多只有我一个人。后来外面下起雨，我出门去接孩子，和他一起走回家。
+
+这一天的后半段，镜头记录了两个人坐在一起看作业的时间。
+
+原作　[34, Single and Unemployed in China | An Ordinary Day](https://www.youtube.com/watch?v=brRdknoi_JU) · 发布于 2026-11-08
+
+- [一人份的早餐和玉米](https://youngthre33.github.io/sirui-archive/media/yt-8.jpg)
+
+
+# 第一条英文 Vlog，为什么我想用英语拍
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/first-english-vlog/
+
+记录日期　2026-11-05　·　影像
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[视频创作](https://youngthre33.github.io/sirui-archive/skills/video/)，[英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/)，[英文叙事](https://youngthre33.github.io/sirui-archive/skills/english-narration/)
+
+我想读英文书、看不带翻译字幕的纪录片，也想和不同地方的人聊聊天。于是决定从自己的日常生活开始练习。
+
+这是我在 YouTube 发布的第一条视频。那时，我在英文介绍里叫自己 Three，称这个频道为 Young Three。
+
+我生活在湖南岳阳。离开做了四年的销售工作后，我想把自己的日常、正在学的事和一路上的想法拍下来。
+
+一开始就用英语讲，肯定有些话找不到合适的词。我想把这部分也留下来。这样，以后回看第一条片子，就能听出自己究竟进步了多少。
+
+原作　[Starting Over at 35 in China | Life After Huawei](https://www.youtube.com/watch?v=FNgPZJuqlyg) · 发布于 2026-11-05
+
+- [斯瑞在家中面对镜头录制第一条视频](https://youngthre33.github.io/sirui-archive/media/yt-9.jpg)
+
+
+# 按下「确认」之后，工单改了吗？
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/
+
+记录日期　2026-11-03　·　随笔
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[Python](https://youngthre33.github.io/sirui-archive/skills/python/)，[AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/)，[写作](https://youngthre33.github.io/sirui-archive/skills/writing/)
+
+如果预览期间有人先改了工单，再点确认会发生什么？顺着三层函数找答案。
+
+读 ticket_app 时，我把问题缩小到一个按钮。假设屏幕上的预览写着“待处理”，我想把它改成“处理中”。在我点确认之前，另一个人已经把这张单办完了。
+
+## 先拿回预览
+ticket_actions.py 里的 confirm_status_change_request 会核对申请属于谁、现在是什么状态。第一次确认时，它从预览里取出工单编号、标题、旧状态和新状态。
+
+## 把旧状态也带到数据库
+ticket_service.py 里的 update_ticket_status_if_unchanged 把这四个值交给 ticket_repository.py。编号只说明改哪一张单，旧标题和旧状态才让之前看到的那一版有机会被核对。
+
+## 如果已经变了
+没有可以更新的记录时，调用方收到 None，申请标为失败，页面提示重新准备修改。已经执行成功的同一份申请再次确认时，会返回留存的结果。
+
+这是基于项目代码整理的阅读笔记。要验证并发行为，还需要在相同条件下实际运行。
+
+
+# 早上七点四十一分，湖边
+
+作者　斯瑞（Sirui）
+
+原文　https://youngthre33.github.io/sirui-archive/works/september-morning/
+
+记录日期　2026-09-16　·　摄影
+
+最近更新　2026-12-22T23:55:00Z
+
+相关能力　[摄影](https://youngthre33.github.io/sirui-archive/skills/photography/)
+
+远处的楼房藏在雾里。过了一分钟，镜头从水面转向树荫下的散步道。
+
+2026 年 9 月 16 日早晨的两张照片。
+
+07:41　树干很近，水上的船很小。隔着一层雾，对岸的楼几乎和天空融在一起。
+
+07:42　转到路边，树冠在头顶合起来。画面里最先看到的，是走在前面的那件红色上衣。
+
+- [树枝框住薄雾中的湖面和一条小船](https://youngthre33.github.io/sirui-archive/media/lake.webp)
+
+- [树荫下，两个人沿着弯曲的步道往前走](https://youngthre33.github.io/sirui-archive/media/walk.webp)
+
+
+## 其他格式 / Formats
+- [全文](https://youngthre33.github.io/sirui-archive/llms-full.txt)
+- [JSON](https://youngthre33.github.io/sirui-archive/archive.json)
+- [网站地图](https://youngthre33.github.io/sirui-archive/sitemap.xml)
