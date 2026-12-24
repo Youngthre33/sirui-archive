@@ -1,6 +1,27 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="alternate" hreflang="zh-CN" href="https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/"><link rel="alternate" hreflang="en" href="https://youngthre33.github.io/sirui-archive/en/works/note-e9a3c9cb75b4810f3a17/"><link rel="alternate" hreflang="x-default" href="https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/"><script>// The explicit English address always opens in English. No location service is used.
+;(()=>{
+  const alt=document.querySelector('link[hreflang="en"]');
+  if(!alt)return;
+  let preference;
+  try{preference=localStorage.getItem('sirui-archive.language')}catch{}
+  const locale=navigator.languages?.[0]||navigator.language||'';
+  const primary=locale.split('-')[0].toLowerCase();
+  let english=primary==='en';
+  if(!english&&primary!=='zh'){
+    try{english=['US','GB','IE','CA','AU','NZ'].includes(new Intl.Locale(locale).region)}catch{}
+  }
+  // A visitor following a link to the original from the English text should stay on it.
+  if(preference==='zh-CN'||document.referrer.startsWith(location.origin+'/')||
+      new URL(location.href).searchParams.get('lang')==='zh')return;
+  if(preference==='en'||english){
+    const url=new URL(alt.href);
+    if(url.origin===location.origin)location.replace(url.href+location.search+location.hash);
+  }
+})();
+</script>
 <meta name="theme-color" content="#e0d2bf"><title>毛选就是我们90后的 圣经 · 年轻的斯瑞 Young thre3</title>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="description" content="我认定了我可以做到这件事了并, 不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好. 现在缺的"><meta name="author" content="年轻的斯瑞 Young thre3">
@@ -13,8 +34,8 @@
 <link rel="alternate" type="text/plain" href="../../llms.txt" title="档案概览">
 <link rel="alternate" type="text/markdown" href="../../text/note-e9a3c9cb75b4810f3a17.md" title="Markdown 原文">
 <link rel="preload" href="../../media/portrait.webp" as="image">
-<link rel="stylesheet" href="../../site.css?v=24e1f3d537db21f5ff61"><script defer src="../../site.js?v=24e1f3d537db21f5ff61"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通"]},{"@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#page","@type":"WebPage","name":"毛选就是我们90后的 圣经","url":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/","description":"我认定了我可以做到这件事了并, 不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好. 现在缺的","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-11-05T11:06:37.534Z","mainEntity":{"@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#work"}},{"@type":"Article","@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#work","mainEntityOfPage":{"@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#page"},"name":"毛选就是我们90后的 圣经","headline":"毛选就是我们90后的 圣经","url":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"creator":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"description":"我认定了我可以做到这件事了并, 不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好. 现在缺的","inLanguage":"zh-CN","genre":"随笔","articleBody":"我认定了我可以做到这件事了并,  不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好.\n现在缺的就是一个框架性思维: 不然实操就会出问题, 可以说我现在是心法以及练好了,没问题了. 那必然会做成. 但是怎么样有条理的去做, 能够知道前面做了什么,后面继续做什么.这件事我还没有做好. 我觉得这是一件特别重要且有一定难度的事情, 我需要投入精力去思考   \n\n这个世界简直就是在来来回回绕圈圈: 刚刚想到了需要框架性思维,然后就去微信读书搜索有没有这方面的书籍 结果搜到了一本 \u003c\u003c毛选底层逻辑 框架性思维>>  兜兜转转又回到了毛选.  所以书真不需要看太多 世界运行的做事方法的道理就只有那么多, 而教员通过大量阅书,阅人,阅事.+自己投入巨大风险去干事. 我估计已经把世界的运行和做事的方法想明白了百分之八九十.  中国现在的年轻人:抱着毛选读就行了. 可能你在短视频或者某平台刷到的看起来好厉害的人,私下已经把毛选倒背如流了.只是没必要告诉大众,当然,告诉了大众也没有意义, 不如炫富+夸张博取的吸引力来的快得多.","keywords":[],"dateModified":"2026-11-05T11:06:37.534Z","temporalCoverage":"2026-11-05","about":[],"associatedMedia":[]}]}</script></head>
+<link rel="stylesheet" href="../../site.css?v=3f8b2daaefc614f30fa6"><script defer src="../../site.js?v=3f8b2daaefc614f30fa6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通","英文叙事","视频创作"]},{"@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#page","@type":"WebPage","name":"毛选就是我们90后的 圣经","url":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/","description":"我认定了我可以做到这件事了并, 不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好. 现在缺的","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-11-05T11:06:37.534Z","mainEntity":{"@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#work"}},{"@type":"Article","@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#work","mainEntityOfPage":{"@id":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/#page"},"name":"毛选就是我们90后的 圣经","headline":"毛选就是我们90后的 圣经","url":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"creator":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"description":"我认定了我可以做到这件事了并, 不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好. 现在缺的","inLanguage":"zh-CN","genre":"随笔","articleBody":"我认定了我可以做到这件事了并,  不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好.\n现在缺的就是一个框架性思维: 不然实操就会出问题, 可以说我现在是心法以及练好了,没问题了. 那必然会做成. 但是怎么样有条理的去做, 能够知道前面做了什么,后面继续做什么.这件事我还没有做好. 我觉得这是一件特别重要且有一定难度的事情, 我需要投入精力去思考   \n\n这个世界简直就是在来来回回绕圈圈: 刚刚想到了需要框架性思维,然后就去微信读书搜索有没有这方面的书籍 结果搜到了一本 \u003c\u003c毛选底层逻辑 框架性思维>>  兜兜转转又回到了毛选.  所以书真不需要看太多 世界运行的做事方法的道理就只有那么多, 而教员通过大量阅书,阅人,阅事.+自己投入巨大风险去干事. 我估计已经把世界的运行和做事的方法想明白了百分之八九十.  中国现在的年轻人:抱着毛选读就行了. 可能你在短视频或者某平台刷到的看起来好厉害的人,私下已经把毛选倒背如流了.只是没必要告诉大众,当然,告诉了大众也没有意义, 不如炫富+夸张博取的吸引力来的快得多.","keywords":[],"dateModified":"2026-11-05T11:06:37.534Z","temporalCoverage":"2026-11-05","about":[],"associatedMedia":[]}]}</script></head>
 <body class="reading" data-home="../../">
 <div class="backdrop" aria-hidden="true" inert><div class="landing"><div class="room">
     <div class="scene">
@@ -97,6 +118,7 @@
 <header class="bar">
 <a class="back" href="../../articles/" aria-label="返回文章"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
 <a class="byline" href="../../about/">年轻的斯瑞 Young thre3</a>
+<a class="language" data-language="en" lang="en" href="https://youngthre33.github.io/sirui-archive/en/works/note-e9a3c9cb75b4810f3a17/">English</a>
 <a class="close" href="../../" aria-label="关闭，返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></a>
 </header>
 <div class="paper story"><article>
@@ -111,5 +133,5 @@
 </div>
       <div class="bottomlinks"><a href="../../text/note-e9a3c9cb75b4810f3a17.md" download>下载原文</a></div>
       </article>
-<footer><a href="../../">首页</a><a href="../../about/">个人简介</a><a href="../../articles/">文章</a><a href="../../videos/">视频</a><a href="../../projects/">项目</a><a href="../../ai/">AI 索引</a></footer>
+<footer><a href="../../">首页</a><a href="../../about/">个人简介</a><a href="../../articles/">文章</a><a href="../../videos/">视频</a><a href="../../projects/">项目</a><a href="../../guestbook/">留言板</a><a href="../../ai/">AI 索引</a></footer>
 </div></main></body></html>

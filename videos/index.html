@@ -1,20 +1,41 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="alternate" hreflang="zh-CN" href="https://youngthre33.github.io/sirui-archive/videos/"><link rel="alternate" hreflang="en" href="https://youngthre33.github.io/sirui-archive/en/videos/"><link rel="alternate" hreflang="x-default" href="https://youngthre33.github.io/sirui-archive/videos/"><script>// The explicit English address always opens in English. No location service is used.
+;(()=>{
+  const alt=document.querySelector('link[hreflang="en"]');
+  if(!alt)return;
+  let preference;
+  try{preference=localStorage.getItem('sirui-archive.language')}catch{}
+  const locale=navigator.languages?.[0]||navigator.language||'';
+  const primary=locale.split('-')[0].toLowerCase();
+  let english=primary==='en';
+  if(!english&&primary!=='zh'){
+    try{english=['US','GB','IE','CA','AU','NZ'].includes(new Intl.Locale(locale).region)}catch{}
+  }
+  // A visitor following a link to the original from the English text should stay on it.
+  if(preference==='zh-CN'||document.referrer.startsWith(location.origin+'/')||
+      new URL(location.href).searchParams.get('lang')==='zh')return;
+  if(preference==='en'||english){
+    const url=new URL(alt.href);
+    if(url.origin===location.origin)location.replace(url.href+location.search+location.hash);
+  }
+})();
+</script>
 <meta name="theme-color" content="#e0d2bf"><title>视频 · 年轻的斯瑞 Young thre3</title>
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="description" content="年轻的斯瑞 Young thre3的视频，共 0 条记录。"><meta name="author" content="年轻的斯瑞 Young thre3">
+<meta name="description" content="年轻的斯瑞 Young thre3的视频，共 2 条记录。岳阳冬日散步，一美元的咖啡、和朋友出门的一天，走上长江沙洲"><meta name="author" content="年轻的斯瑞 Young thre3">
 <link rel="canonical" href="https://youngthre33.github.io/sirui-archive/videos/"><link rel="icon" href="../media/profile.webp">
 <meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="年轻的斯瑞 Young thre3">
 <meta property="og:type" content="website"><meta property="og:url" content="https://youngthre33.github.io/sirui-archive/videos/">
-<meta property="og:title" content="视频 · 年轻的斯瑞 Young thre3"><meta property="og:description" content="年轻的斯瑞 Young thre3的视频，共 0 条记录。">
+<meta property="og:title" content="视频 · 年轻的斯瑞 Young thre3"><meta property="og:description" content="年轻的斯瑞 Young thre3的视频，共 2 条记录。岳阳冬日散步，一美元的咖啡、和朋友出门的一天，走上长江沙洲">
 <meta property="og:image" content="https://youngthre33.github.io/sirui-archive/media/portrait.webp"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/json" href="../archive.json" title="结构化档案">
 <link rel="alternate" type="text/plain" href="../llms.txt" title="档案概览">
 
 <link rel="preload" href="../media/portrait.webp" as="image">
-<link rel="stylesheet" href="../site.css?v=24e1f3d537db21f5ff61"><script defer src="../site.js?v=24e1f3d537db21f5ff61"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通"]},{"@id":"https://youngthre33.github.io/sirui-archive/videos/#page","@type":"CollectionPage","name":"视频","url":"https://youngthre33.github.io/sirui-archive/videos/","description":"年轻的斯瑞 Young thre3的视频，共 0 条记录。","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-12-24T06:08:35.811Z","mainEntity":{"@type":"ItemList","numberOfItems":0,"itemListElement":[]}}]}</script></head>
+<link rel="stylesheet" href="../site.css?v=3f8b2daaefc614f30fa6"><script defer src="../site.js?v=3f8b2daaefc614f30fa6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通","英文叙事","视频创作"]},{"@id":"https://youngthre33.github.io/sirui-archive/videos/#page","@type":"CollectionPage","name":"视频","url":"https://youngthre33.github.io/sirui-archive/videos/","description":"年轻的斯瑞 Young thre3的视频，共 2 条记录。岳阳冬日散步，一美元的咖啡、和朋友出门的一天，走上长江沙洲","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-12-24T06:47:13.591Z","mainEntity":{"@type":"ItemList","numberOfItems":2,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/","name":"岳阳冬日散步，一美元的咖啡"},{"@type":"ListItem","position":2,"url":"https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/","name":"和朋友出门的一天，走上长江沙洲"}]}}]}</script></head>
 <body class="reading" data-home="../">
 <div class="backdrop" aria-hidden="true" inert><div class="landing"><div class="room">
     <div class="scene">
@@ -97,13 +118,18 @@
 <header class="bar">
 <a class="back" href="../" aria-label="返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
 <a class="byline" href="../about/">年轻的斯瑞 Young thre3</a>
+<a class="language" data-language="en" lang="en" href="https://youngthre33.github.io/sirui-archive/en/videos/">English</a>
 <a class="close" href="../" aria-label="关闭，返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></a>
 </header>
 <div class="paper collection"><div class="heading"><h1 id="page-name">视频</h1>
-    </div>
+    <label class="find" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="搜索视频" placeholder="搜索视频"></label></div>
     <div class="sections" role="navigation" aria-label="按类型查看"><a href="../articles/">文章</a><a href="../videos/" aria-current="page">视频</a><a href="../projects/">项目</a><a href="../photos/">摄影</a></div>
-    
-    <p id="empty" role="status" >还没有精选视频。</p>
-    <div class="frames"></div>
-<footer><a href="../">首页</a><a href="../about/">个人简介</a><a href="../articles/">文章</a><a href="../videos/">视频</a><a href="../projects/">项目</a><a href="../ai/">AI 索引</a></footer>
+    <script type="application/json" id="search-data">{"note-winter-walk-yueyang":"岳阳冬日散步，一美元的咖啡 i have no income right now | a winter day in china 2026-12-14 2026.12.14 影像 从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 vlog。 three in china · ep010 · a winter day in china\n\n2026 年 12 月 14 日，湖南岳阳。出门前先穿上十美元的靴子。经过街边的摩托车和食品店，买一杯大约一美元的咖啡，接着去湖边，去公园里免费的健身场。\n\n一开始是想找一个暖和的地方。等坐回咖啡店，最想讲的却是刚才一个人在冷风里走路的感觉。\n\n## 英文旁白节选\nhere i am at luckin again. it’s so warm in here. sometimes i envy the people sitting in here. but there’s one thing you can’t feel from this chair. the joy of walking alone in the park, out in that cold wind. just moving around, feeling like myself again.\n\n原片约 6 分 29 秒。这里选取了结尾回到咖啡店的一段。 坐在咖啡店里的斯瑞，手托着下巴望向窗外 回到咖啡店 · 23 秒节选 英文叙事  视频创作 ","note-yangtze-sandbar":"和朋友出门的一天，走上长江沙洲 life at 35 | living alone, eating, walking & foraging in china 2026-11-25 2026.11.25 影像 朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。 一顿饭里的鱼，怎么会是我们自己带到餐馆去的？片子从桌上的那条鱼开始，再回到早上朋友打来的电话。\n\n在岳阳看新房、过洞庭湖、去江边。到了沙洲，脚下的小石头慢慢变成软沙。我把相机放下，朝前多走了几步，人一下子在画面里变得很小。\n\n## 英文旁白节选\nmy friends have started across, so i’m going down too. at first i have to watch where i’m putting my feet. then the stones give way to this much softer sand. there’s room to walk in just about any direction out here. my shoes are already leaving tracks. i set the camera down and walk a little farther ahead. it’s funny how small a person looks out here.\n\n英文 vlog 原片约 15 分 02 秒。这里收录的是沙洲片段和两张现场画面。 斯瑞在宽阔的沙洲上张开双臂 走上长江沙洲 · 35 秒节选 沿着沙地走向江边的脚印 江水在沙洲上绕出的弯道 英文叙事  视频创作  摄影 photography"}</script>
+    <p id="empty" role="status" hidden>没找到匹配的记录。<a href="./">清除筛选</a></p>
+    <div class="frames"><a class="record" href="../works/note-winter-walk-yueyang/" data-result="note-winter-walk-yueyang" data-imported>
+    <div class="thumb"><img src="../media/note-d37163e3ea53f093b6bb.webp" referrerpolicy="no-referrer"  alt=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5Z"/></svg></div>
+    <div class="info"><h3>岳阳冬日散步，一美元的咖啡</h3><p>从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。</p></div><time datetime="2026-12-14">2026.12.14</time></a><a class="record" href="../works/note-yangtze-sandbar/" data-result="note-yangtze-sandbar" data-imported>
+    <div class="thumb"><img src="../media/note-867f87adba1930f2dcf6.webp" referrerpolicy="no-referrer"  alt=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5Z"/></svg></div>
+    <div class="info"><h3>和朋友出门的一天，走上长江沙洲</h3><p>朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。</p></div><time datetime="2026-11-25">2026.11.25</time></a></div>
+<footer><a href="../">首页</a><a href="../about/">个人简介</a><a href="../articles/">文章</a><a href="../videos/">视频</a><a href="../projects/">项目</a><a href="../guestbook/">留言板</a><a href="../ai/">AI 索引</a></footer>
 </div></main></body></html>

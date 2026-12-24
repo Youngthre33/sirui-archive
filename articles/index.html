@@ -1,6 +1,27 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="alternate" hreflang="zh-CN" href="https://youngthre33.github.io/sirui-archive/articles/"><link rel="alternate" hreflang="en" href="https://youngthre33.github.io/sirui-archive/en/articles/"><link rel="alternate" hreflang="x-default" href="https://youngthre33.github.io/sirui-archive/articles/"><script>// The explicit English address always opens in English. No location service is used.
+;(()=>{
+  const alt=document.querySelector('link[hreflang="en"]');
+  if(!alt)return;
+  let preference;
+  try{preference=localStorage.getItem('sirui-archive.language')}catch{}
+  const locale=navigator.languages?.[0]||navigator.language||'';
+  const primary=locale.split('-')[0].toLowerCase();
+  let english=primary==='en';
+  if(!english&&primary!=='zh'){
+    try{english=['US','GB','IE','CA','AU','NZ'].includes(new Intl.Locale(locale).region)}catch{}
+  }
+  // A visitor following a link to the original from the English text should stay on it.
+  if(preference==='zh-CN'||document.referrer.startsWith(location.origin+'/')||
+      new URL(location.href).searchParams.get('lang')==='zh')return;
+  if(preference==='en'||english){
+    const url=new URL(alt.href);
+    if(url.origin===location.origin)location.replace(url.href+location.search+location.hash);
+  }
+})();
+</script>
 <meta name="theme-color" content="#e0d2bf"><title>文章 · 年轻的斯瑞 Young thre3</title>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="description" content="年轻的斯瑞 Young thre3的文章，共 9 条记录。一个普通人花了半年研究ai之后的截然不同的看法、35岁华为失业之后我做了什么、你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去"><meta name="author" content="年轻的斯瑞 Young thre3">
@@ -13,8 +34,8 @@
 <link rel="alternate" type="text/plain" href="../llms.txt" title="档案概览">
 
 <link rel="preload" href="../media/portrait.webp" as="image">
-<link rel="stylesheet" href="../site.css?v=24e1f3d537db21f5ff61"><script defer src="../site.js?v=24e1f3d537db21f5ff61"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通"]},{"@id":"https://youngthre33.github.io/sirui-archive/articles/#page","@type":"CollectionPage","name":"文章","url":"https://youngthre33.github.io/sirui-archive/articles/","description":"年轻的斯瑞 Young thre3的文章，共 9 条记录。一个普通人花了半年研究ai之后的截然不同的看法、35岁华为失业之后我做了什么、你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-12-24T06:08:35.811Z","mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://youngthre33.github.io/sirui-archive/works/note-d7dff3da439f97cb47ed/","name":"一个普通人花了半年研究ai之后的截然不同的看法"},{"@type":"ListItem","position":2,"url":"https://youngthre33.github.io/sirui-archive/works/note-dda034e6cd4d139997a8/","name":"35岁华为失业之后我做了什么"},{"@type":"ListItem","position":3,"url":"https://youngthre33.github.io/sirui-archive/works/note-c7a38ee20921603ced59/","name":"你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去"},{"@type":"ListItem","position":4,"url":"https://youngthre33.github.io/sirui-archive/works/note-085d8e5b260552dd6018/","name":"一篇写的较烂的日记,但是起码你看到标题准备点开了,没有打开某果短剧"},{"@type":"ListItem","position":5,"url":"https://youngthre33.github.io/sirui-archive/works/note-6602193b358d0d4f022b/","name":"佛陀就是人类历史2000多年来最早的hiphoper"},{"@type":"ListItem","position":6,"url":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/","name":"毛选就是我们90后的 圣经"},{"@type":"ListItem","position":7,"url":"https://youngthre33.github.io/sirui-archive/works/note-1b3e6ac55ca6c5cd7b7b/","name":"新一份事业的阶段性复盘"},{"@type":"ListItem","position":8,"url":"https://youngthre33.github.io/sirui-archive/works/note-91c4c26aab5cee30c45f/","name":"中年保持平静"},{"@type":"ListItem","position":9,"url":"https://youngthre33.github.io/sirui-archive/works/note-4fb0b3db01af71073959/","name":"我在华为工作四年的思考和反思"}]}}]}</script></head>
+<link rel="stylesheet" href="../site.css?v=3f8b2daaefc614f30fa6"><script defer src="../site.js?v=3f8b2daaefc614f30fa6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通","英文叙事","视频创作"]},{"@id":"https://youngthre33.github.io/sirui-archive/articles/#page","@type":"CollectionPage","name":"文章","url":"https://youngthre33.github.io/sirui-archive/articles/","description":"年轻的斯瑞 Young thre3的文章，共 9 条记录。一个普通人花了半年研究ai之后的截然不同的看法、35岁华为失业之后我做了什么、你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-12-24T06:47:13.591Z","mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://youngthre33.github.io/sirui-archive/works/note-d7dff3da439f97cb47ed/","name":"一个普通人花了半年研究ai之后的截然不同的看法"},{"@type":"ListItem","position":2,"url":"https://youngthre33.github.io/sirui-archive/works/note-dda034e6cd4d139997a8/","name":"35岁华为失业之后我做了什么"},{"@type":"ListItem","position":3,"url":"https://youngthre33.github.io/sirui-archive/works/note-c7a38ee20921603ced59/","name":"你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去"},{"@type":"ListItem","position":4,"url":"https://youngthre33.github.io/sirui-archive/works/note-085d8e5b260552dd6018/","name":"一篇写的较烂的日记,但是起码你看到标题准备点开了,没有打开某果短剧"},{"@type":"ListItem","position":5,"url":"https://youngthre33.github.io/sirui-archive/works/note-6602193b358d0d4f022b/","name":"佛陀就是人类历史2000多年来最早的hiphoper"},{"@type":"ListItem","position":6,"url":"https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/","name":"毛选就是我们90后的 圣经"},{"@type":"ListItem","position":7,"url":"https://youngthre33.github.io/sirui-archive/works/note-1b3e6ac55ca6c5cd7b7b/","name":"新一份事业的阶段性复盘"},{"@type":"ListItem","position":8,"url":"https://youngthre33.github.io/sirui-archive/works/note-91c4c26aab5cee30c45f/","name":"中年保持平静"},{"@type":"ListItem","position":9,"url":"https://youngthre33.github.io/sirui-archive/works/note-4fb0b3db01af71073959/","name":"我在华为工作四年的思考和反思"}]}}]}</script></head>
 <body class="reading" data-home="../">
 <div class="backdrop" aria-hidden="true" inert><div class="landing"><div class="room">
     <div class="scene">
@@ -97,6 +118,7 @@
 <header class="bar">
 <a class="back" href="../" aria-label="返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
 <a class="byline" href="../about/">年轻的斯瑞 Young thre3</a>
+<a class="language" data-language="en" lang="en" href="https://youngthre33.github.io/sirui-archive/en/articles/">English</a>
 <a class="close" href="../" aria-label="关闭，返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></a>
 </header>
 <div class="paper collection"><div class="heading"><h1 id="page-name">文章</h1>
@@ -123,5 +145,5 @@
     <div class="info"><h3>中年保持平静</h3></div><time datetime="2026-04-28">2026.04.28</time></a><a class="record" href="../works/note-4fb0b3db01af71073959/" data-result="note-4fb0b3db01af71073959" data-imported>
     
     <div class="info"><h3>我在华为工作四年的思考和反思</h3></div><time datetime="2026-04-26">2026.04.26</time></a></div>
-<footer><a href="../">首页</a><a href="../about/">个人简介</a><a href="../articles/">文章</a><a href="../videos/">视频</a><a href="../projects/">项目</a><a href="../ai/">AI 索引</a></footer>
+<footer><a href="../">首页</a><a href="../about/">个人简介</a><a href="../articles/">文章</a><a href="../videos/">视频</a><a href="../projects/">项目</a><a href="../guestbook/">留言板</a><a href="../ai/">AI 索引</a></footer>
 </div></main></body></html>

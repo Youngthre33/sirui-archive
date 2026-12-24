@@ -2,7 +2,7 @@
 
 > 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。
 
-[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/)
+[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/) · [留言板](https://youngthre33.github.io/sirui-archive/guestbook/)
 
 [全文](https://youngthre33.github.io/sirui-archive/llms-full.txt) · [结构化档案](https://youngthre33.github.io/sirui-archive/archive.json) · [网站地图](https://youngthre33.github.io/sirui-archive/sitemap.xml)
 
@@ -37,6 +37,7 @@
 用树影、湖面和不同时间的自然光来安排画面，记录散步时看到的风景。
 
 - 2026-09-16 · [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/)
+- 2026-11-25 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
 
 ### [知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/) · Knowledge retrieval · 学习实践
 
@@ -50,10 +51,22 @@
 
 - 2026-12-09 · [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
 
+### [英文叙事](https://youngthre33.github.io/sirui-archive/skills/note-1076ad024dc84cf7fe20/) · 其他实践
+
+- 2026-11-25 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
+- 2026-12-14 · [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/)
+
+### [视频创作](https://youngthre33.github.io/sirui-archive/skills/note-39ee71261b67d5bd939d/) · 其他实践
+
+- 2026-11-25 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
+- 2026-12-14 · [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/)
+
 ## 作品与记录 / Works
 
 - 2026-12-22 · 项目 · [AI Tickets](https://youngthre33.github.io/sirui-archive/works/ticket-app/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/ticket-app.md) · 我做的 AI 工单助手。它能整理客户问题、检索资料并给出处理建议。修改工单前，由人核对并确认。
+- 2026-12-14 · 影像 · [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-winter-walk-yueyang.md) · 从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。
 - 2026-12-09 · 经历 · [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/sales-at-huawei.md) · 我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
+- 2026-11-25 · 影像 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-yangtze-sandbar.md) · 朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。
 - 2026-11-18 · 随笔 · [一个普通人花了半年研究ai之后的截然不同的看法](https://youngthre33.github.io/sirui-archive/works/note-d7dff3da439f97cb47ed/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-d7dff3da439f97cb47ed.md) · 首先，在目前的这个时代，我觉得已经出现了极度的信任危机。对人的信任，对媒体的信任。 年轻的时候总爱反对，总爱怀疑。觉得越大的官媒越只会说好的，不过只是官方的喉舌，冠冕堂皇而已。 而现在真正的信任崩塌之后，任何事情都是各种
 - 2026-11-10 · 随笔 · [35岁华为失业之后我做了什么](https://youngthre33.github.io/sirui-archive/works/note-dda034e6cd4d139997a8/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-dda034e6cd4d139997a8.md) · 我应该是现代中国35岁底层青年的典型代表, 只有大专的学历，没有可以依靠的父母，从小学习成绩也不够优秀，曾经一度沉迷于网络游戏。我记得我有过最长的游戏记录是连续１６个小时在电脑面前玩同一个游戏。幸运的是后面热爱上了运动和
 - 2026-11-08 · 随笔 · [你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去](https://youngthre33.github.io/sirui-archive/works/note-c7a38ee20921603ced59/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-c7a38ee20921603ced59.md) · 离职之前我是华为大厂的一名极度普通的渠道销售, 虽然业绩说出来好听一年能做2个亿3个亿, 但是本质上只是站在大厂的肩膀上,发挥了极小的作用. 甚至我认为最大的作用可能是在出现某些危机的时候,能够有个具体的人,实体的人 站

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "zh-CN",
-  "updated": "2026-12-24T06:08:35.811Z",
+  "updated": "2026-12-24T06:47:13.591Z",
   "home": "https://youngthre33.github.io/sirui-archive/",
   "identity": {
     "@type": "Person",
@@ -25,7 +25,9 @@
       "销售管理",
       "摄影",
       "知识检索",
-      "经销商沟通"
+      "经销商沟通",
+      "英文叙事",
+      "视频创作"
     ]
   },
   "profile": {
@@ -75,7 +77,8 @@
       "description": "用树影、湖面和不同时间的自然光来安排画面，记录散步时看到的风景。",
       "url": "https://youngthre33.github.io/sirui-archive/skills/photography/",
       "evidence": [
-        "https://youngthre33.github.io/sirui-archive/works/september-morning/"
+        "https://youngthre33.github.io/sirui-archive/works/september-morning/",
+        "https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/"
       ]
     },
     {
@@ -96,6 +99,24 @@
       "url": "https://youngthre33.github.io/sirui-archive/skills/dealer-relations/",
       "evidence": [
         "https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/"
+      ]
+    },
+    {
+      "name": "英文叙事",
+      "context": "其他实践",
+      "url": "https://youngthre33.github.io/sirui-archive/skills/note-1076ad024dc84cf7fe20/",
+      "evidence": [
+        "https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/",
+        "https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/"
+      ]
+    },
+    {
+      "name": "视频创作",
+      "context": "其他实践",
+      "url": "https://youngthre33.github.io/sirui-archive/skills/note-39ee71261b67d5bd939d/",
+      "evidence": [
+        "https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/",
+        "https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/"
       ]
     }
   ],
@@ -121,6 +142,38 @@
       "originalTitle": "AI Tickets · GitHub 项目目录"
     },
     {
+      "id": "note-winter-walk-yueyang",
+      "title": "岳阳冬日散步，一美元的咖啡",
+      "content": "THREE IN CHINA · EP010 · A Winter Day in China\n\n2026 年 12 月 14 日，湖南岳阳。出门前先穿上十美元的靴子。经过街边的摩托车和食品店，买一杯大约一美元的咖啡，接着去湖边，去公园里免费的健身场。\n\n一开始是想找一个暖和的地方。等坐回咖啡店，最想讲的却是刚才一个人在冷风里走路的感觉。\n\n## 英文旁白节选\nHere I am at Luckin again. It’s so warm in here. Sometimes I envy the people sitting in here. But there’s one thing you can’t feel from this chair. The joy of walking alone in the park, out in that cold wind. Just moving around, feeling like myself again.\n\n原片约 6 分 29 秒。这里选取了结尾回到咖啡店的一段。",
+      "category": "影像",
+      "skills": [
+        "英文叙事",
+        "视频创作"
+      ],
+      "recordDate": "2026-12-14",
+      "modified": "2026-12-24T06:47:12.099Z",
+      "summary": "从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。",
+      "media": [
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-d37163e3ea53f093b6bb.webp",
+          "type": "image/webp",
+          "caption": "坐在咖啡店里的斯瑞，手托着下巴望向窗外"
+        },
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-378dacee3c262b5300fe.mp4",
+          "type": "video/mp4",
+          "caption": "回到咖啡店 · 23 秒节选"
+        }
+      ],
+      "format": "markdown",
+      "source": "https://www.youtube.com/watch?v=6vCvWQyFzc0",
+      "originalTitle": "I Have No Income Right Now | A Winter Day in China",
+      "originalPublished": "2026-12-16",
+      "author": "年轻的斯瑞 Young thre3",
+      "url": "https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/",
+      "markdown": "https://youngthre33.github.io/sirui-archive/text/note-winter-walk-yueyang.md"
+    },
+    {
       "id": "sales-at-huawei",
       "title": "离开华为后，回看我的销售工作",
       "author": "年轻的斯瑞 Young thre3",
@@ -142,6 +195,49 @@
           "url": "https://youngthre33.github.io/sirui-archive/media/huawei.webp"
         }
       ]
+    },
+    {
+      "id": "note-yangtze-sandbar",
+      "title": "和朋友出门的一天，走上长江沙洲",
+      "content": "一顿饭里的鱼，怎么会是我们自己带到餐馆去的？片子从桌上的那条鱼开始，再回到早上朋友打来的电话。\n\n在岳阳看新房、过洞庭湖、去江边。到了沙洲，脚下的小石头慢慢变成软沙。我把相机放下，朝前多走了几步，人一下子在画面里变得很小。\n\n## 英文旁白节选\nMy friends have started across, so I’m going down too. At first I have to watch where I’m putting my feet. Then the stones give way to this much softer sand. There’s room to walk in just about any direction out here. My shoes are already leaving tracks. I set the camera down and walk a little farther ahead. It’s funny how small a person looks out here.\n\n英文 Vlog 原片约 15 分 02 秒。这里收录的是沙洲片段和两张现场画面。",
+      "category": "影像",
+      "skills": [
+        "英文叙事",
+        "视频创作",
+        "摄影"
+      ],
+      "recordDate": "2026-11-25",
+      "modified": "2026-12-24T06:47:12.101Z",
+      "summary": "朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。",
+      "media": [
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-867f87adba1930f2dcf6.webp",
+          "type": "image/webp",
+          "caption": "斯瑞在宽阔的沙洲上张开双臂"
+        },
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-c093f0a437799c68a724.mp4",
+          "type": "video/mp4",
+          "caption": "走上长江沙洲 · 35 秒节选"
+        },
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-5cd610a13aa10bc224a9.webp",
+          "type": "image/webp",
+          "caption": "沿着沙地走向江边的脚印"
+        },
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-980b52069540ce0e7a57.webp",
+          "type": "image/webp",
+          "caption": "江水在沙洲上绕出的弯道"
+        }
+      ],
+      "format": "markdown",
+      "source": "https://www.youtube.com/watch?v=idABqBXKvJc",
+      "originalTitle": "Life at 35 | Living Alone, Eating, Walking & Foraging in China",
+      "originalPublished": "2026-11-26",
+      "author": "年轻的斯瑞 Young thre3",
+      "url": "https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/",
+      "markdown": "https://youngthre33.github.io/sirui-archive/text/note-yangtze-sandbar.md"
     },
     {
       "id": "note-d7dff3da439f97cb47ed",

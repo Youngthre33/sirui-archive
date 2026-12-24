@@ -2,7 +2,7 @@
 
 > 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。
 
-[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/)
+[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/) · [留言板](https://youngthre33.github.io/sirui-archive/guestbook/)
 
 [全文](https://youngthre33.github.io/sirui-archive/llms-full.txt) · [结构化档案](https://youngthre33.github.io/sirui-archive/archive.json) · [网站地图](https://youngthre33.github.io/sirui-archive/sitemap.xml)
 
@@ -51,6 +51,7 @@ I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my 
 用树影、湖面和不同时间的自然光来安排画面，记录散步时看到的风景。
 
 - 2026-09-16 · [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/)
+- 2026-11-25 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
 
 ### [知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/) · Knowledge retrieval · 学习实践
 
@@ -63,6 +64,16 @@ I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my 
 围绕华为产品和采购安排与本地经销商沟通，了解客户的需求，跟进问题。
 
 - 2026-12-09 · [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
+
+### [英文叙事](https://youngthre33.github.io/sirui-archive/skills/note-1076ad024dc84cf7fe20/) · 其他实践
+
+- 2026-11-25 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
+- 2026-12-14 · [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/)
+
+### [视频创作](https://youngthre33.github.io/sirui-archive/skills/note-39ee71261b67d5bd939d/) · 其他实践
+
+- 2026-11-25 · [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
+- 2026-12-14 · [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/)
 
 # AI Tickets
 
@@ -87,6 +98,30 @@ I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my 
 
 项目地址 · [AI Tickets · GitHub 项目目录](https://github.com/Youngthre33/fde-90-days-/tree/main/ticket_app)
 
+# 岳阳冬日散步，一美元的咖啡
+
+[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 影像 · 记录于 2026-12-14 · [原文](https://youngthre33.github.io/sirui-archive/works/note-winter-walk-yueyang/)
+
+相关实践　[英文叙事](https://youngthre33.github.io/sirui-archive/skills/note-1076ad024dc84cf7fe20/) · [视频创作](https://youngthre33.github.io/sirui-archive/skills/note-39ee71261b67d5bd939d/)
+
+> 从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。
+
+THREE IN CHINA · EP010 · A Winter Day in China
+
+2026 年 12 月 14 日，湖南岳阳。出门前先穿上十美元的靴子。经过街边的摩托车和食品店，买一杯大约一美元的咖啡，接着去湖边，去公园里免费的健身场。
+
+一开始是想找一个暖和的地方。等坐回咖啡店，最想讲的却是刚才一个人在冷风里走路的感觉。
+
+## 英文旁白节选
+Here I am at Luckin again. It’s so warm in here. Sometimes I envy the people sitting in here. But there’s one thing you can’t feel from this chair. The joy of walking alone in the park, out in that cold wind. Just moving around, feeling like myself again.
+
+原片约 6 分 29 秒。这里选取了结尾回到咖啡店的一段。
+
+原作 · [I Have No Income Right Now | A Winter Day in China](https://www.youtube.com/watch?v=6vCvWQyFzc0) · 发布于 2026-12-16
+
+- [坐在咖啡店里的斯瑞，手托着下巴望向窗外](https://youngthre33.github.io/sirui-archive/media/note-d37163e3ea53f093b6bb.webp)
+- [回到咖啡店 · 23 秒节选](https://youngthre33.github.io/sirui-archive/media/note-378dacee3c262b5300fe.mp4)
+
 # 离开华为后，回看我的销售工作
 
 [年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 经历 · 记录于 2026-12-09 · [原文](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
@@ -108,6 +143,30 @@ I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my 
 本文根据我在 2026 年 12 月录制的中文视频及双语字幕整理。日期为这段口述的记录日期。这里谈的是我在当地岗位上的个人感受。
 
 - [斯瑞在华为标志前的自拍](https://youngthre33.github.io/sirui-archive/media/huawei.webp)
+
+# 和朋友出门的一天，走上长江沙洲
+
+[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 影像 · 记录于 2026-11-25 · [原文](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
+
+相关实践　[英文叙事](https://youngthre33.github.io/sirui-archive/skills/note-1076ad024dc84cf7fe20/) · [视频创作](https://youngthre33.github.io/sirui-archive/skills/note-39ee71261b67d5bd939d/) · [摄影](https://youngthre33.github.io/sirui-archive/skills/photography/)
+
+> 朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。
+
+一顿饭里的鱼，怎么会是我们自己带到餐馆去的？片子从桌上的那条鱼开始，再回到早上朋友打来的电话。
+
+在岳阳看新房、过洞庭湖、去江边。到了沙洲，脚下的小石头慢慢变成软沙。我把相机放下，朝前多走了几步，人一下子在画面里变得很小。
+
+## 英文旁白节选
+My friends have started across, so I’m going down too. At first I have to watch where I’m putting my feet. Then the stones give way to this much softer sand. There’s room to walk in just about any direction out here. My shoes are already leaving tracks. I set the camera down and walk a little farther ahead. It’s funny how small a person looks out here.
+
+英文 Vlog 原片约 15 分 02 秒。这里收录的是沙洲片段和两张现场画面。
+
+原作 · [Life at 35 | Living Alone, Eating, Walking & Foraging in China](https://www.youtube.com/watch?v=idABqBXKvJc) · 发布于 2026-11-26
+
+- [斯瑞在宽阔的沙洲上张开双臂](https://youngthre33.github.io/sirui-archive/media/note-867f87adba1930f2dcf6.webp)
+- [走上长江沙洲 · 35 秒节选](https://youngthre33.github.io/sirui-archive/media/note-c093f0a437799c68a724.mp4)
+- [沿着沙地走向江边的脚印](https://youngthre33.github.io/sirui-archive/media/note-5cd610a13aa10bc224a9.webp)
+- [江水在沙洲上绕出的弯道](https://youngthre33.github.io/sirui-archive/media/note-980b52069540ce0e7a57.webp)
 
 # 一个普通人花了半年研究ai之后的截然不同的看法
 

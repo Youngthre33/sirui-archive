@@ -1,6 +1,27 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="alternate" hreflang="zh-CN" href="https://youngthre33.github.io/sirui-archive/about/"><link rel="alternate" hreflang="en" href="https://youngthre33.github.io/sirui-archive/en/about/"><link rel="alternate" hreflang="x-default" href="https://youngthre33.github.io/sirui-archive/about/"><script>// The explicit English address always opens in English. No location service is used.
+;(()=>{
+  const alt=document.querySelector('link[hreflang="en"]');
+  if(!alt)return;
+  let preference;
+  try{preference=localStorage.getItem('sirui-archive.language')}catch{}
+  const locale=navigator.languages?.[0]||navigator.language||'';
+  const primary=locale.split('-')[0].toLowerCase();
+  let english=primary==='en';
+  if(!english&&primary!=='zh'){
+    try{english=['US','GB','IE','CA','AU','NZ'].includes(new Intl.Locale(locale).region)}catch{}
+  }
+  // A visitor following a link to the original from the English text should stay on it.
+  if(preference==='zh-CN'||document.referrer.startsWith(location.origin+'/')||
+      new URL(location.href).searchParams.get('lang')==='zh')return;
+  if(preference==='en'||english){
+    const url=new URL(alt.href);
+    if(url.origin===location.origin)location.replace(url.href+location.search+location.hash);
+  }
+})();
+</script>
 <meta name="theme-color" content="#e0d2bf"><title>个人简介 · 年轻的斯瑞 Young thre3</title>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="description" content="我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。"><meta name="author" content="年轻的斯瑞 Young thre3">
@@ -13,8 +34,8 @@
 <link rel="alternate" type="text/plain" href="../llms.txt" title="档案概览">
 
 <link rel="preload" href="../media/portrait.webp" as="image">
-<link rel="stylesheet" href="../site.css?v=24e1f3d537db21f5ff61"><script defer src="../site.js?v=24e1f3d537db21f5ff61"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通"]},{"@id":"https://youngthre33.github.io/sirui-archive/about/#page","@type":"ProfilePage","name":"个人简介","url":"https://youngthre33.github.io/sirui-archive/about/","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-12-24T06:08:35.811Z","mainEntity":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"}}]}</script></head>
+<link rel="stylesheet" href="../site.css?v=3f8b2daaefc614f30fa6"><script defer src="../site.js?v=3f8b2daaefc614f30fa6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://youngthre33.github.io/sirui-archive/#website","@type":"WebSite","name":"年轻的斯瑞 Young thre3","url":"https://youngthre33.github.io/sirui-archive/","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"inLanguage":"zh-CN"},{"@type":"Person","@id":"https://youngthre33.github.io/sirui-archive/about/#person","name":"年轻的斯瑞","alternateName":["Young thre3","斯瑞","Sirui","Three"],"url":"https://youngthre33.github.io/sirui-archive/about/","image":"https://youngthre33.github.io/sirui-archive/media/portrait.webp","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","sameAs":["https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw"],"knowsAbout":["AI 应用开发","Python","销售管理","摄影","知识检索","经销商沟通","英文叙事","视频创作"]},{"@id":"https://youngthre33.github.io/sirui-archive/about/#page","@type":"ProfilePage","name":"个人简介","url":"https://youngthre33.github.io/sirui-archive/about/","description":"我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。","isPartOf":{"@id":"https://youngthre33.github.io/sirui-archive/#website"},"inLanguage":"zh-CN","author":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"about":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"},"dateModified":"2026-12-24T06:47:13.591Z","mainEntity":{"@id":"https://youngthre33.github.io/sirui-archive/about/#person"}}]}</script></head>
 <body class="reading" data-home="../">
 <div class="backdrop" aria-hidden="true" inert><div class="landing"><div class="room">
     <div class="scene">
@@ -97,6 +118,7 @@
 <header class="bar">
 <a class="back" href="../" aria-label="返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
 <a class="byline" href="../about/">年轻的斯瑞 Young thre3</a>
+<a class="language" data-language="en" lang="en" href="https://youngthre33.github.io/sirui-archive/en/about/">English</a>
 <a class="close" href="../" aria-label="关闭，返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></a>
 </header>
 <div class="paper about"><div class="portrait"><img src="../media/profile.webp" alt="斯瑞穿着黑色皮衣和浅色连帽衫"><div>
@@ -106,5 +128,5 @@
     <div class="thumb"><img src="../media/huawei.webp" referrerpolicy="no-referrer"  alt=""></div>
     <div class="info"><h3>离开华为后，回看我的销售工作</h3></div><time datetime="2026-12-09">2026.12.09</time></a></div></section><div class="prose"><p>我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。</p><h2>离开华为以后</h2><p>我开始把镜头对准自己熟悉的地方。去江边吹风，和朋友逛一圈，或者走进一家咖啡店。我用自己的声音录英文旁白，也用中文讲过去的工作经历。</p><p>最早的英文视频里，我自称 Three，当时把频道叫作 Young Three。现在，你也能在 YouTube 的 chinaguy Thre3 频道找到我的作品。我想能读英文书、看没有翻译字幕的纪录片，就先拿身边的生活练习。</p><h2>我正在学什么</h2><p>我在一个叫 ticket_app 的工单项目里学习 AI 应用开发。以前和经销商打交道，我关心客户的问题有没有解决。现在读代码，我想弄懂 AI 的建议从哪里来，谁有权确认，点下按钮之后数据会不会真的改变。</p><h2>为什么要留下这些记录</h2><p>一杯咖啡、一段走到江边的路，或者一行终于读懂的代码，都值得记下来。哪天有人想了解我，可以从一件具体的作品开始。</p><h2>In English</h2><p lang="en">I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my first English vlog. I spent four years in sales at Huawei, working with local dealers. I make English-language vlogs about everyday life, tell stories in Chinese, and learn how to build AI applications through a hands-on ticketing project called ticket_app.</p></div>
     <div class="bottomlinks"><a href="../skills/">能力与实践</a><a href="../works/">全部档案</a><button class="share" type="button" hidden>复制链接</button></div>
-<footer><a href="../">首页</a><a href="../about/">个人简介</a><a href="../articles/">文章</a><a href="../videos/">视频</a><a href="../projects/">项目</a><a href="../ai/">AI 索引</a></footer>
+<footer><a href="../">首页</a><a href="../about/">个人简介</a><a href="../articles/">文章</a><a href="../videos/">视频</a><a href="../projects/">项目</a><a href="../guestbook/">留言板</a><a href="../ai/">AI 索引</a></footer>
 </div></main></body></html>

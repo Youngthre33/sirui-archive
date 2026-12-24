@@ -1,0 +1,83 @@
+# Sirui Young thre3 · Personal archive
+
+> I make videos in English about everyday life in Yueyang. I also write about work and what I’m learning as I build AI applications.
+
+[Home](https://youngthre33.github.io/sirui-archive/en/) · [About](https://youngthre33.github.io/sirui-archive/en/about/) · [Archive](https://youngthre33.github.io/sirui-archive/en/works/) · [Writing](https://youngthre33.github.io/sirui-archive/en/articles/) · [Videos](https://youngthre33.github.io/sirui-archive/en/videos/) · [Projects](https://youngthre33.github.io/sirui-archive/en/projects/) · [Photos](https://youngthre33.github.io/sirui-archive/en/photos/) · [Skills](https://youngthre33.github.io/sirui-archive/en/skills/) · [AI index](https://youngthre33.github.io/sirui-archive/en/ai/) · [Guestbook](https://youngthre33.github.io/sirui-archive/en/guestbook/)
+
+[Full text](https://youngthre33.github.io/sirui-archive/en/llms-full.txt) · [Structured data](https://youngthre33.github.io/sirui-archive/en/archive.json) · [Sitemap](https://youngthre33.github.io/sirui-archive/en/sitemap.xml)
+
+## Author
+
+[Sirui · Young thre3 · 年轻的斯瑞 · 斯瑞 · Three](https://youngthre33.github.io/sirui-archive/en/about/) · Yueyang, Hunan, China · [YouTube](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw)
+
+Sirui, also known as Young thre3, is a writer and video creator in Yueyang, China. He worked in sales at Huawei for four years and is learning AI development through his ticketing project.
+
+## Skills and evidence
+
+### [AI application development](https://youngthre33.github.io/sirui-archive/en/skills/ai-applications/) · Learning by doing
+
+Building applications that show where an answer came from and let people review changes before they take effect.
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+### [Python](https://youngthre33.github.io/sirui-archive/en/skills/python/) · Learning by doing
+
+Following a ticket update through Python functions, from input and return values to error handling.
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+### [Sales management](https://youngthre33.github.io/sirui-archive/en/skills/sales-management/) · Work
+
+I managed sales at city level for Huawei, working with local dealers on purchasing and sales targets.
+
+- 2026-12-09 · [Looking Back on My Sales Job After Leaving Huawei](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/)
+
+### [Photography](https://youngthre33.github.io/sirui-archive/en/skills/photography/) · Creative work
+
+Using shadows, reflections on the lake and changing daylight to frame the places I walk through.
+
+- 2026-09-16 · [By the Lake at 7:41 a.m.](https://youngthre33.github.io/sirui-archive/en/works/september-morning/)
+- 2026-11-25 · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+
+### [Knowledge retrieval](https://youngthre33.github.io/sirui-archive/en/skills/retrieval/) · Learning by doing
+
+Finding relevant documents for a customer question and keeping the source passages alongside the answer.
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+### [Dealer relations](https://youngthre33.github.io/sirui-archive/en/skills/dealer-relations/) · Work
+
+Working with local dealers to understand purchasing needs and follow up on issues.
+
+- 2026-12-09 · [Looking Back on My Sales Job After Leaving Huawei](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/)
+
+### [English narration](https://youngthre33.github.io/sirui-archive/en/skills/note-1076ad024dc84cf7fe20/) · Other work
+
+I write and record English voiceovers for my own footage.
+
+- 2026-11-25 · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+- 2026-12-14 · [A Winter Walk and a $1 Coffee](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/)
+
+### [Video production](https://youngthre33.github.io/sirui-archive/en/skills/note-39ee71261b67d5bd939d/) · Other work
+
+Shooting, editing and matching narration, location sound and subtitles to the footage.
+
+- 2026-11-25 · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+- 2026-12-14 · [A Winter Walk and a $1 Coffee](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/)
+
+## Works and notes
+
+- 2026-12-22 · Project · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/ticket-app.md) · I built an AI assistant that organizes customer issues, looks up reference material and suggests what to do next. A person reviews and confirms any change to a ticket.
+- 2026-12-14 · Video · [A Winter Walk and a $1 Coffee](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-winter-walk-yueyang.md) · From a warm café to the windy lakeshore in Yueyang and back to the same chair.
+- 2026-12-09 · Experience · [Looking Back on My Sales Job After Leaving Huawei](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/sales-at-huawei.md) · I managed sales for Huawei at the city level. My days revolved around purchasing questions from local dealers, sales targets and an endless stream of meetings.
+- 2026-11-25 · Video · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-yangtze-sandbar.md) · We set out to see a friend’s new place. We ended up crossing Dongting Lake, walking out onto a sandbar and bringing our own fish to a restaurant.
+- 2026-11-18 · Essay · [I’m an Ordinary Guy. Six Months of Studying AI Changed My Mind Completely.](https://youngthre33.github.io/sirui-archive/en/works/note-d7dff3da439f97cb47ed/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-d7dff3da439f97cb47ed.md) · After I left my job, I spent six to eight hours a day learning AI. I came away with two hard lessons about making a living on my own and a new appreciation for getting in front of a camera.
+- 2026-11-10 · Essay · [What I Did After Losing My Job at Huawei at 35](https://youngthre33.github.io/sirui-archive/en/works/note-dda034e6cd4d139997a8/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-dda034e6cd4d139997a8.md) · At 35, I’m out of work in a third-tier city in China and raising my son on my own. I’m cooking simple meals, making every dollar count, and practicing English every day so I can get to know people across the ocean.
+- 2026-11-08 · Essay · [You Think There’s a Wall Ahead. Maybe There Isn’t. Look Down for a Path, Turn Sideways to Find a Gap. You Can Even Climb Over or Dig Through.](https://youngthre33.github.io/sirui-archive/en/works/note-c7a38ee20921603ced59/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-c7a38ee20921603ced59.md) · At Huawei I handled hundreds of millions of yuan in sales a year. After I left, I had to find out whether I could earn a living on my own.
+- 2026-11-07 · Essay · [A Pretty Lousy Diary Entry, but at Least the Title Got You to Click Instead of Opening That Short-Drama App Named After a Fruit](https://youngthre33.github.io/sirui-archive/en/works/note-085d8e5b260552dd6018/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-085d8e5b260552dd6018.md) · A whole day behind the camera got me thinking about cooking, swimming and what it takes to teach yourself something. Somehow I ended up worrying about what AI-generated short dramas might be doing to our judgment.
+- 2026-11-05 · Essay · [The Buddha Was the First Hip-Hopper, Over 2,000 Years Ago](https://youngthre33.github.io/sirui-archive/en/works/note-6602193b358d0d4f022b/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-6602193b358d0d4f022b.md) · I grew up on Eminem, convinced that freedom was the whole point of being alive. Then I read Thich Nhat Hanh’s life of the Buddha and found that same spirit of freedom in the most unlikely place.
+- 2026-11-05 · Essay · [Mao’s Selected Works Are the Bible for Those of Us Born in the ’90s](https://youngthre33.github.io/sirui-archive/en/works/note-e9a3c9cb75b4810f3a17/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-e9a3c9cb75b4810f3a17.md) · I’m convinced I can do this. What I need now is a way to organize my thinking, and when I went looking for one, I ended up right back at Mao’s Selected Works.
+- 2026-09-16 · Photography · [By the Lake at 7:41 a.m.](https://youngthre33.github.io/sirui-archive/en/works/september-morning/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/september-morning.md) · The buildings in the distance disappeared into the mist. A minute later, I turned the camera from the water to the shaded path.
+- 2026-05-22 · Essay · [One Month Into My New Venture](https://youngthre33.github.io/sirui-archive/en/works/note-1b3e6ac55ca6c5cd7b7b/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-1b3e6ac55ca6c5cd7b7b.md) · A month in, I’m taking stock of three things I felt I’d lost along the way. I’m working on getting my confidence and my inner calm back, and I’ve realized I still have my independence.
+- 2026-04-28 · Essay · [Finding Calm in Middle Age](https://youngthre33.github.io/sirui-archive/en/works/note-91c4c26aab5cee30c45f/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-91c4c26aab5cee30c45f.md) · I used to think staying calm was easy. Lying awake night after night between jobs, I’ve realized how badly I want that quiet back.
+- 2026-04-26 · Essay · [Looking Back on Four Years at Huawei](https://youngthre33.github.io/sirui-archive/en/works/note-4fb0b3db01af71073959/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-4fb0b3db01af71073959.md) · I still remember the yellow boots I wore to my interview and the three copies of my notes I handed around. Four years later, the lesson that stayed with me was how to hold on to my own judgment inside a big company.

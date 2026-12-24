@@ -1,0 +1,340 @@
+# Sirui Young thre3 · Personal archive
+
+> I make videos in English about everyday life in Yueyang. I also write about work and what I’m learning as I build AI applications.
+
+[Home](https://youngthre33.github.io/sirui-archive/en/) · [About](https://youngthre33.github.io/sirui-archive/en/about/) · [Archive](https://youngthre33.github.io/sirui-archive/en/works/) · [Writing](https://youngthre33.github.io/sirui-archive/en/articles/) · [Videos](https://youngthre33.github.io/sirui-archive/en/videos/) · [Projects](https://youngthre33.github.io/sirui-archive/en/projects/) · [Photos](https://youngthre33.github.io/sirui-archive/en/photos/) · [Skills](https://youngthre33.github.io/sirui-archive/en/skills/) · [AI index](https://youngthre33.github.io/sirui-archive/en/ai/) · [Guestbook](https://youngthre33.github.io/sirui-archive/en/guestbook/)
+
+[Full text](https://youngthre33.github.io/sirui-archive/en/llms-full.txt) · [Structured data](https://youngthre33.github.io/sirui-archive/en/archive.json) · [Sitemap](https://youngthre33.github.io/sirui-archive/en/sitemap.xml)
+
+## Author
+
+[Sirui · Young thre3 · 年轻的斯瑞 · 斯瑞 · Three](https://youngthre33.github.io/sirui-archive/en/about/) · Yueyang, Hunan, China · [YouTube](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw)
+
+I’m Sirui. I live in Yueyang, Hunan, China. I spent four years in sales at Huawei, managing city-level sales and working with local dealers.
+
+## After Huawei
+I turned my camera on the places I know best. Sometimes I walk along the river, head out with friends or stop by a coffee shop. I record my own voiceovers in English and talk about my past work in Chinese.
+
+In my first videos, I introduced myself as Three and called the channel Young Three. Today you can find my videos on YouTube as chinaguy Thre3. I wanted to read books in English and watch documentaries without translated subtitles, so I started by describing the life around me.
+
+## What I’m learning
+I’m learning to build AI applications through a ticketing project called AI Tickets. When I worked with dealers, I wanted to know whether a customer’s problem had been solved. Now, when I read the code, I want to know where a suggestion comes from, who can approve it and what actually changes when someone clicks the button.
+
+## Why I keep this archive
+A cup of coffee, a walk to the river, a line of code I finally understand. If you ever want to get to know me, I hope you’ll start with one of those things.
+
+## Skills and evidence
+
+### [AI application development](https://youngthre33.github.io/sirui-archive/en/skills/ai-applications/) · Learning by doing
+
+Building applications that show where an answer came from and let people review changes before they take effect.
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+### [Python](https://youngthre33.github.io/sirui-archive/en/skills/python/) · Learning by doing
+
+Following a ticket update through Python functions, from input and return values to error handling.
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+### [Sales management](https://youngthre33.github.io/sirui-archive/en/skills/sales-management/) · Work
+
+I managed sales at city level for Huawei, working with local dealers on purchasing and sales targets.
+
+- 2026-12-09 · [Looking Back on My Sales Job After Leaving Huawei](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/)
+
+### [Photography](https://youngthre33.github.io/sirui-archive/en/skills/photography/) · Creative work
+
+Using shadows, reflections on the lake and changing daylight to frame the places I walk through.
+
+- 2026-09-16 · [By the Lake at 7:41 a.m.](https://youngthre33.github.io/sirui-archive/en/works/september-morning/)
+- 2026-11-25 · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+
+### [Knowledge retrieval](https://youngthre33.github.io/sirui-archive/en/skills/retrieval/) · Learning by doing
+
+Finding relevant documents for a customer question and keeping the source passages alongside the answer.
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+### [Dealer relations](https://youngthre33.github.io/sirui-archive/en/skills/dealer-relations/) · Work
+
+Working with local dealers to understand purchasing needs and follow up on issues.
+
+- 2026-12-09 · [Looking Back on My Sales Job After Leaving Huawei](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/)
+
+### [English narration](https://youngthre33.github.io/sirui-archive/en/skills/note-1076ad024dc84cf7fe20/) · Other work
+
+I write and record English voiceovers for my own footage.
+
+- 2026-11-25 · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+- 2026-12-14 · [A Winter Walk and a $1 Coffee](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/)
+
+### [Video production](https://youngthre33.github.io/sirui-archive/en/skills/note-39ee71261b67d5bd939d/) · Other work
+
+Shooting, editing and matching narration, location sound and subtitles to the footage.
+
+- 2026-11-25 · [A Day with Friends on the Yangtze](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+- 2026-12-14 · [A Winter Walk and a $1 Coffee](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/)
+
+# AI Tickets
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Project · Recorded on 2026-12-22 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/)
+
+Related skills · [AI application development](https://youngthre33.github.io/sirui-archive/en/skills/ai-applications/) · [Python](https://youngthre33.github.io/sirui-archive/en/skills/python/) · [Knowledge retrieval](https://youngthre33.github.io/sirui-archive/en/skills/retrieval/)
+
+> I built an AI assistant that organizes customer issues, looks up reference material and suggests what to do next. A person reviews and confirms any change to a ticket.
+
+This is the project I’ve stuck with throughout my studies in Forward Deployed Engineering (FDE). I use the same ticketing app for everything I’m learning, reading the code by following real requests through the system.
+
+## What you can do with a ticket
+Enter a customer’s question and the system assigns the ticket a number. When you ask for a suggestion, the page shows a summary, a category, a priority level, the reasoning behind the assessment and a next step. The ticket keeps its original status throughout.
+
+## How I check an answer
+There are separate places to look up existing tickets and ask questions about the material in the knowledge base. Say you want to know a product’s capacity. Select the option to ask about reference material, expand the sources and check each number in the answer against them. I use sample materials here for practice.
+
+## What I’m practicing
+When someone says, “Mark this ticket as in progress,” the system first shows a preview. I want to be able to trace the calls through the code and pinpoint where the preview comes from, which request actually writes to the database and what the program does if the ticket’s status has changed in the meantime.
+
+I built this as a personal learning project with help from AI.
+
+Project · [AI Tickets on GitHub](https://github.com/Youngthre33/fde-90-days-/tree/main/ticket_app)
+
+# A Winter Walk and a $1 Coffee
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Video · Recorded on 2026-12-14 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/)
+
+Related skills · [English narration](https://youngthre33.github.io/sirui-archive/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre33.github.io/sirui-archive/en/skills/note-39ee71261b67d5bd939d/)
+
+> From a warm café to the windy lakeshore in Yueyang and back to the same chair.
+
+THREE IN CHINA · EP010 · A Winter Day in China
+
+December 14, 2026, Yueyang, Hunan. I pulled on my ten-dollar boots, walked past the motorcycles and food shops on the street, and bought a cup of coffee for about a dollar. Then I headed down to the lake and the free outdoor gym in the park.
+
+At first I was just looking for somewhere warm. By the time I sat down in the café again, what I really wanted to talk about was how it felt to walk alone in that cold wind.
+
+## From the voiceover
+Here I am at Luckin again. It’s so warm in here. Sometimes I envy the people sitting in here. But there’s one thing you can’t feel from this chair. The joy of walking alone in the park, out in that cold wind. Just moving around, feeling like myself again.
+
+The full video runs about 6 minutes and 29 seconds. This clip is from the end, when I’m back at the café.
+
+Original · [I Have No Income Right Now | A Winter Day in China](https://www.youtube.com/watch?v=6vCvWQyFzc0) · Published on 2026-12-16
+
+- [Looking out of the café window in Yueyang.](https://youngthre33.github.io/sirui-archive/en/media/note-d37163e3ea53f093b6bb.webp)
+- [Back at the café · 23-second excerpt](https://youngthre33.github.io/sirui-archive/en/media/note-378dacee3c262b5300fe.mp4)
+
+# Looking Back on My Sales Job After Leaving Huawei
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Experience · Recorded on 2026-12-09 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/)
+
+Related skills · [Sales management](https://youngthre33.github.io/sirui-archive/en/skills/sales-management/) · [Dealer relations](https://youngthre33.github.io/sirui-archive/en/skills/dealer-relations/)
+
+> I managed sales for Huawei at the city level. My days revolved around purchasing questions from local dealers, sales targets and an endless stream of meetings.
+
+I worked in sales management at Huawei, covering a city and the surrounding area. My main job was to work with local dealers and talk through their purchases of Huawei products.
+
+## What I learned there
+I really valued the training we had. There were courses for employees as well as training for customers and in-store sales staff. I could go to one platform and find material on things as far apart as practical sales experience, programming and psychology.
+
+## Why I kept thinking about time afterward
+Every new product launch meant writing up reports. Whether a product sold well or poorly, that meant more reports. What bothered me most was getting to the end of a busy week and being unable to remember what problem I’d actually helped a customer solve.
+
+As I said in the original video in Chinese, “I think your thirties should be your prime. Make the most of that time. Work on yourself, build up your resources, help other people or get to know more people.”
+
+I put this piece together from a video I recorded in Chinese in December 2026 and its bilingual subtitles. The date shown is the day I recorded it. These are my own impressions of working in that particular local role.
+
+- [A selfie I took in front of the Huawei logo.](https://youngthre33.github.io/sirui-archive/en/media/huawei.webp)
+
+# A Day with Friends on the Yangtze
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Video · Recorded on 2026-11-25 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-yangtze-sandbar/)
+
+Related skills · [English narration](https://youngthre33.github.io/sirui-archive/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre33.github.io/sirui-archive/en/skills/note-39ee71261b67d5bd939d/) · [Photography](https://youngthre33.github.io/sirui-archive/en/skills/photography/)
+
+> We set out to see a friend’s new place. We ended up crossing Dongting Lake, walking out onto a sandbar and bringing our own fish to a restaurant.
+
+How did we end up bringing our own fish to a restaurant? The video opens with the fish on the table, then goes back to the phone call I got from a friend that morning.
+
+We visited a new apartment in Yueyang, crossed Dongting Lake and made our way to the river. Out on the sandbar, the pebbles gradually gave way to soft sand. I set the camera down and walked a little farther. Suddenly I looked tiny in the frame.
+
+## From the voiceover
+My friends have started across, so I’m going down too. At first I have to watch where I’m putting my feet. Then the stones give way to this much softer sand. There’s room to walk in just about any direction out here. My shoes are already leaving tracks. I set the camera down and walk a little farther ahead. It’s funny how small a person looks out here.
+
+The full video runs about 15 minutes and 2 seconds. Here’s a clip from the sandbar and two stills from the day.
+
+Original · [Life at 35 | Living Alone, Eating, Walking & Foraging in China](https://www.youtube.com/watch?v=idABqBXKvJc) · Published on 2026-11-26
+
+- [Arms wide open on the sandbar.](https://youngthre33.github.io/sirui-archive/en/media/note-867f87adba1930f2dcf6.webp)
+- [Walking onto the Yangtze sandbar · 35-second excerpt](https://youngthre33.github.io/sirui-archive/en/media/note-c093f0a437799c68a724.mp4)
+- [Footprints leading down to the water.](https://youngthre33.github.io/sirui-archive/en/media/note-5cd610a13aa10bc224a9.webp)
+- [The river curves around the sandbar.](https://youngthre33.github.io/sirui-archive/en/media/note-980b52069540ce0e7a57.webp)
+
+# I’m an Ordinary Guy. Six Months of Studying AI Changed My Mind Completely.
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-11-18 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-d7dff3da439f97cb47ed/)
+
+First off, I think we’re living through a full-blown crisis of trust. Trust in other people. Trust in the media.
+When I was young, I always wanted to push back, to question everything. The bigger the state media outlet, I figured, the more likely it was to report only the good news. Just a government mouthpiece dressed up in grand language.
+Now that trust really has collapsed, every time anything happens, you get a dozen wild, exaggerated versions of it.
+People make content around whatever the algorithms will reward with traffic. They hook you at the start, throw in something outrageous halfway through, then leave you hanging at the end so you’ll come back for more. For the vast majority of the news and other stuff you see, whether it’s true stopped mattering a long time ago. It’s all about clicks and whatever’s trending. Some of it might strike you as pretty stupid. You’d be amazed how shrewd the people behind it are. They’ve put countless hours into figuring out what kind of hook the algorithm likes and how to bait you into commenting. Maybe they can’t reel you in. With this many people in China, they’ll always catch their share.
+The coverage of AI over the last two years is the classic example. All it ever does is make people anxious. Most people never hear from anyone who can tell them what’s really going on. Who knows how many people that’s hurt. I’ll admit it got to me, too. Why did I let it get to me? In the end I realized that was on me. I hadn’t really understood what I’d read in the Selected Works of Mao Zedong.
+After I left my job, I really did spend six months studying flat out, six to eight hours every day. I wanted to understand this stuff deeply enough that I came close to starting with the fundamental algorithms behind large language models. I worked my way through Python, calling models, setting up servers, deploying websites, the works. I even read two books on how computers work in my spare time. I suppose the fantasy I had was something out of a kung fu novel. You go into seclusion, train until you’ve mastered your inner power, and emerge ready to pick money up off the ground.
+Well, I’ve come out of seclusion now. There’s no money lying around for me to pick up. I had the whole thing spectacularly wrong.
+Looking back, two lessons stand out.
+
+The first is how thoroughly years of working for someone else had seeped into every way I thought about things. That’s one of the most dangerous problems I’ve got. If I can’t shake it, I’ll have to go right back to working for somebody else. How can I put this? When I left my job and decided to throw myself into studying, I never gave a thought to how any of it would work as a business or what I’d get out of it. In fact, I thought it was a little vulgar to be thinking about making money so soon. I’d just get on with the learning. On the surface that sounded reasonable. Underneath it all, I was still thinking like an employee. I’ll give myself this much. I was a competent employee, a pretty good one, even. My reasoning went like this. I’m actually doing the work. I’m not slacking off. I’m working my ass off, so I’m already ahead of most people. Any boss or company worth a damn will notice and reward me. That’s the killer. You get used to somebody paying you, somebody rewarding you and giving you positive feedback. All you have to do is be willing to work. So of course I thought that if I could just follow through with enough determination, keep doing the work and keep learning, I’d get my reward. I’d forgotten that once you’re out on your own, nobody’s there to hand you a paycheck. Nobody’s there to cheer you on or tell you you’re doing well. At the company, what I felt most was all the infighting and office politics. What I feel now is utter loneliness. It takes a complete reversal of that logic to shake a lifetime of employee habits that have sunk this deep. Forget the prestige that came with the company name. You can’t even hold a candle to the granny selling vegetables. She knows where her customers are. She knows how to sell her produce and how much she’ll make. Even at 80, she knows to pick up a basket of vegetables at the Haijixing wholesale market and squat by the roadside so people will assume she grew them herself. Someone who can make a living on her own like that will always have the edge over a gleaming little screw in a giant machine.
+And it’s the screws AI will put out of work. That 80-year-old granny selling vegetables is going to be just fine.
+That’s my first lesson. Unless I change the way I think from the ground up and get in the habit of asking who the buyer is and how the business works every time I do something, I’ll be running in place forever.
+
+Here’s the second lesson.
+The world is about to be flooded with AI. Short dramas with numbers like 2.2 billion attached to them. AI animation everywhere you look. Unless you’re going into fundamental research on data and models, any AI skill you go out of your way to learn is itself going to be replaced. At heart, AI is about giving everybody access to knowledge and the means to create content. Imagine electricity had just arrived and the light bulb had just been invented. You could spend your time studying the most stylish way to flick the switch. Meanwhile, there’s a whole evening of light you could be using to do something meaningful.
+
+So now AI has made creating content ridiculously easy, and people’s trust in the media is starting to crack. And yet, if you want to make a living independently, sooner or later you’re going to need a media presence of your own.
+I’m convinced you still have to make your own content. How? Get in front of the camera yourself. From what little I’ve come to understand about AI, that’s the best thing an ordinary person can do right now.
+Get on camera and document yourself at your worst. Keep filming as things get better. Then as they get better still. That’s what makes someone on a screen feel alive. Over time you build up real trust between one human being and another. I don’t believe people can feel that kind of trust in AI. When the whole world is full of AI, all anyone will want is to find a few real people. Imagine 98% of the residents of your apartment complex were robots. Smart, polite, smiling at you every day, even helping you get things done. You’d be terrified. The only ones you’d really trust and form a bond with would be the other 2%.
+Of course, putting yourself on camera is pretty hard. In our heads we’re all a little classier, a little better than we really are. Nobody posts an ugly picture of themselves on WeChat Moments. We’ve all felt a little jealous, a little envious, looking at other people’s posts about beautiful things, expensive things, fun things. So we put up our own posts and imagine everyone envying us right back.
+How can you ever get good at being on camera if you won’t let yourself be bad at it in the beginning? That would spoil the inflated image you’ve built up of yourself. Which makes it all the more worth doing. To me that’s further proof I’ve got this right. This is the biggest opportunity ordinary people have in the age of AI. You can make it your one big shot, or you can use it to give something else you’re good at a much wider reach.
+
+I feel like a bit of a mess. I was already in my thirties by the time I figured any of this out. I spent more than a decade fooling myself, living inside this idea of who I was supposed to be as a top sales guy. I’ve only just woken up. I don’t know if it’s too late, but I’ll share what I’ve learned anyway. If one more person gets it, maybe that’s one fewer person losing sleep over AI.
+Seventy years on, I still think Chairman Mao put it best.
+“What has always driven the advocates of a quick victory is opportunism. Courage and initiative have never been at the heart of it. They don’t want to sit through the long night, take the winding road, or pay the price of trial and error. What lies at the heart of that mindset is fear. Fear of hardship, fear of being worn down, fear of uncertainty. The loudest advocates of a quick victory are the quickest to surrender!”
+
+# What I Did After Losing My Job at Huawei at 35
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-11-10 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-dda034e6cd4d139997a8/)
+
+I’m probably a pretty typical example of a 35-year-old at the bottom of the economic ladder in China today. All I have is a junior college diploma. I don’t have parents I can fall back on. I was never much of a student growing up, and for a while I was hooked on online games. My longest streak, as I remember it, was 16 straight hours in front of the computer playing the same game. Luckily, I fell in love with sports and reading later on, and little by little I lost that obsession with gaming.
+After a pretty uneventful and boring time at college, I went to work. There’s an interesting thing about China. If you don’t have impressive academic credentials, family connections, or a special skill that sets you apart, your best bet after graduation is usually sales. Sales in just about any industry you can think of. My impression is that things are different in Western countries. Maybe where you live, a job in sales is quite a privileged position.
+So I’ve been working in sales in one form or another ever since I graduated. Over those ten years I did a stint in education. I remember going from kindergarten to kindergarten trying to sell a set of teaching materials for young children. I didn’t stay in that job very long. I moved through a succession of sales jobs in other industries until eventually I got into Huawei on my own merits through a special hiring program. And yes, I was still in sales. The difference was that now I worked for a company whose name carried a lot of prestige. Maybe like working for Google in the US? Or Apple? I’m not really sure. If anyone’s interested, I could make a separate video sometime about my years at Huawei.
+Here’s where I am today. I’m 35, living in a third-tier city in China, and I can’t find a suitable job. All I can do for now is take care of each little thing within my power as well as I can, and take good care of my son. Yes, I’m a single dad, too.
+With my income gone, I save every penny I can. Whatever little money I do make, I set aside for my son. His living expenses and school fees come to about US$2,000 a year. These days I cook every meal myself using simple ingredients. I buy inexpensive coffee beans and brew my own coffee. That’s probably the only thing I’m addicted to. I don’t smoke, I hardly ever drink, and I don’t have any other bad habits.
+Since losing my job, I’ve lost almost my entire social circle. My former colleagues and I don’t have much to talk about anymore. Maybe they’re avoiding me. Maybe I’m feeling a bit ashamed of myself. Either way, I spend most of my time alone. Fortunately, I still have my family. My son.
+
+The truth is, I haven’t let myself go under. What I can do right now is spend less, exercise, and teach myself a new skill.
+I practice speaking English every day. I’m not studying for an exam or anything like that. I just want to understand the world a little better, in its own words, without having to go through a translation app.
+That’s my story. I’m really happy I can put my thoughts down here and keep a record of my life. I’d love to get to know people on the other side of the ocean. Of course, I’m not going to tell you that you have to subscribe to my channel. If you don’t subscribe, that just means my videos aren’t good enough yet. I’ll keep working at it. Thanks for watching.
+
+# You Think There’s a Wall Ahead. Maybe There Isn’t. Look Down for a Path, Turn Sideways to Find a Gap. You Can Even Climb Over or Dig Through.
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-11-08 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-c7a38ee20921603ced59/)
+
+Before I left Huawei, I was about as ordinary a channel sales rep as you could find at a big tech company. My numbers sounded impressive enough, 200 or 300 million yuan in sales a year, but I was standing on the shoulders of a giant. My own contribution was tiny. Sometimes I think the most useful thing about having me there was that if a crisis came along, there’d be a specific person, a real flesh-and-blood human being, to step forward and take the blame. Of course, the company treated me well. The pay was pretty good, and some of the glory of working for a company the size of the universe rubbed off on me. I had enough to live on and what felt like a respectable place in the world. I wonder if it’s fair to sum up this kind of work as a perfectly legal system for employing professional fall guys.
+
+So I knew I’d be shown the door sooner or later. And the company had little reason to teach me much about surviving on my own. It’s like training warriors in ancient times to go on suicide missions. All that matters is that they’re willing to die when the time comes. Who cares how good they are at martial arts? The only way I could save myself was to leave.
+Might as well do it at that classic age of 34 or 35.
+Those of us who’ve spent our lives since graduation living off companies big and small like parasites really have no idea how to make it on our own out in the world. You only find out what you’re worth once you’ve actually left. What I mean is, can you generate an income by yourself? In my case, the answer was obviously no. From the conditioning that started in school to the way the company “nurtured” us, all that education and training taught us how to be a good little screw in a machine. Now you’re handing that screw a bayonet and sending it into the bloody, cutthroat world of business. It’s like throwing an egg at a rock.
+So what do you do? The hardest part is that you’ve spent decades as a screw, you’re a good way through your life already, and now you’ve got it into your head that you want to be a knife. Of course, I went and did something even more ridiculous. I spent three months teaching myself programming, AI and AI agents.
+At first I genuinely doubted I’d stick with it. It was about as far from my old path as I could get. But I really did put in those three months. I got to where I could read everyday Python code. I learned the basics of making calls to AI models and how things like MCP work. I learned my way around a database and figured out how to package and run an app with Docker. I even built a simple agent of my own that could call an AI model. I felt like giving myself a round of applause. Most of what I learned in those three months would probably seem pretty basic to an old hand. But it proved something to me. I wasn’t born a screw. If I want to be a knife, I can start working on it.
+Of course, you can never wake someone who’s pretending to be asleep. I just feel a real kinship with all the other “legally employed professional fall guys” at big companies who are in the same boat. I know how anxious you feel. I know how hard it is. But I’m 34, I have a junior college diploma and I’m a single dad raising a kid. If I can start to change, I reckon any of us can.
+When I start slacking off, I sometimes watch interviews with Cai Lei and ask myself how much he could achieve if I could lend him the rest of my life. Every life is worth the same. I’m lucky enough to have maybe another 30 or 40 healthy years ahead of me. I mustn’t give up. I keep thinking of that line he painstakingly typed with his eyes, one character at a time. “As long as you don’t give up, every direction is a way forward. You think there’s a wall ahead. Maybe there isn’t. Look down and there’s a path. Turn sideways and there’s a gap. You can even choose to climb over it or dig through it.”
+
+# A Pretty Lousy Diary Entry, but at Least the Title Got You to Click Instead of Opening That Short-Drama App Named After a Fruit
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-11-07 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-085d8e5b260552dd6018/)
+
+1. I started filming this morning and spent the entire day gathering footage for a video. I’ve finally realized that shooting takes 30% of the effort at most. Editing eats up the most time. It’s a lot like cooking. By the time you finish filming, all you’ve really done is go shopping for fresh ingredients, the right things to go with them and the seasonings. Editing is where you turn all that into a finished piece. Just like in the kitchen, you’ve still got to chop everything up, put it all together, stir-fry it and clean up the battlefield afterward.
+
+Once I thought of it that way, the whole thing seemed simpler and a lot more fun. Looking back at how I taught myself to cook and swim freestyle, I’m convinced there’ll come a point when something clicks. There’s no need to rush the results. That moment comes at a different time for everyone who’s teaching themselves something. There’s a nicer way to put it. “Everyone has their own rhythm, their own beat. Force yourself to play to somebody else’s and it’ll just sound awful.” So I’m at peace with that now. Once I’ve started, I’m no longer scared or impatient for the day it all clicks. It’ll come. As far as the *Dao*, the underlying way of thinking, goes, I’ve sorted things out in my head. Now I need to get going on the *shu*, the practical side of it.
+
+As for the practical side, luckily I’ve already taken the first step. Yes, I’ll take that first step without hesitation and give myself permission to make mistakes and do a less-than-stellar job. I’ve grasped that much and put it into practice. I think what I need next is to figure out a plan, though I suspect you work out the plan as you go too. I see two kinds of action here. One is doing the work of gathering and processing a lot of information. The other comes once you’ve digested it and made sense of it. You go out and test what you think you know, see what holds up, then look for more information, gather feedback from what you’ve tried and act again. In the end I’m back to Chairman Mao’s old line about “seeking truth from facts.”
+
+Here’s how I’ve broken down “seeking truth from facts.”
+
+Take what I’m doing now. First come the “facts.” Look far and wide for things I could do, gather as much information as I can and learn to sift out the falsehoods. At this stage I have to be able to tell good information from bad.
+
+(This is where your inner training comes in. The books you’ve read, the films you’ve seen, the things you’ve said and the people you’ve crossed paths with all add up to the person you are today. And that’s the person making the judgment. Seen that way, people are just like large language models. What you’ve been fed in huge quantities makes an enormous difference when the time comes to understand something and make a judgment.)
+
+Then comes the “seeking.” Once you’ve sifted through all that information and weeded out what’s false, you take the bare facts and draw some conclusions about where to go from here. That’s the process of seeking.
+
+If you can really do those first two steps to a high standard and get very little wrong, all that’s left is the last word in the Chinese phrase, “truth.” In plain language, that’s your ability to follow through. Everyone loves to tell you how hard it is to follow through. I think it’s hard simply because you haven’t done the earlier steps well enough. You haven’t even convinced yourself yet. You can’t see the road or the directions clearly.
+
+Imagine you’re riding an electric scooter and your helmet visor has fogged up. Everything’s a blur, and now somebody expects a superhuman display of follow-through. “Never mind that, just keep riding! You know you’re headed for the pedestrian shopping street. Just go!” Of course it’s hard to follow through like that. Now imagine you’ve gathered clear information, like getting directions from a navigation app. You know where you’re going and roughly how long it’ll take, and your head is clear of fog too. Ask me to follow through then and I can ride straight to my destination, quickly and safely, as easily as if I knew the road by heart.
+
+One last thing. The way AI-generated short dramas are multiplying these days genuinely scares me. It’s as though the processors powering these incredibly smart AI models have quietly started feeding us humans the worst possible training material and content. Maybe ten years from now our brains will barely be able to make a sound decision or a decent judgment.
+
+Which brings me back to that classic choice in *The Matrix*. “Do you take the red pill 💊 or the blue pill?”
+
+# The Buddha Was the First Hip-Hopper, Over 2,000 Years Ago
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-11-05 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-6602193b358d0d4f022b/)
+
+I never believed a book could change a person until I finished *Old Path White Clouds*, Thich Nhat Hanh’s life of the Buddha.
+What the book was getting at was the exact opposite of the few half-baked ideas I’d had about the Buddha and religion. I was a ’90s kid who grew up listening to Eminem. By the time I was fourteen or fifteen, the idea that freedom was the whole point of being alive had been branded into my skin.
+
+So for years, just hearing words like “religion” or “institutions” made me want to push back. I figured the whole purpose of that stuff was to take away people’s freedom and keep them down. Then a few years ago, I came across a news story about a Vietnamese Buddhist monk protesting oppression.
+He sat quietly in the street, legs crossed, with a crowd watching, and set himself on fire. He never said a word or let out a single cry. Toward the end, he raised one hand high in the air. It was a natural physical response, but it also looked like a fist raised in victory, a victory he’d given his life to win. Someone actually caught it on camera.
+That story hit me every bit as hard as hearing Eminem for the first time, or hearing Shawn Sung’s “Life’s a Struggle” for the first time. It blew my mind that real hip-hop could exist without the clothes, the swearing, or two guys talking trash and tearing into each other in a battle. All that back-and-forth in Chinese rap looked like kids playing house.
+From then on, I gave Buddhism a fair shake. It took me a while longer to realize that the Buddha himself, Shakyamuni, was about the most hip-hop person this world had seen in over two thousand years. I’d even tell every rapper out there to study Buddhism before learning to rap.
+So when I finished the book, I really wanted to put into words how much I loved it and what the Buddha had done for me.
+
+I remember the stats that popped up on WeChat Reading when I finished. It took me 13 hours and 47 minutes over 27 days. By any measure of reading speed, that’s pretty slow. But I’d already begun my practice in the very act of reading. Eating, going about your day, sitting, lying down, it’s all Zen. Reading this book was what I understood Zen, what I understood practice, to be. It was like walking meditation. You’re in no hurry to get there. You don’t worry about how much farther you have to go. You give your attention to the step you’re taking, lifting your foot, lowering it, feeling it touch the ground. That’s what reading this book felt like. I gave my attention to each page, each passage, each word. When I understood something and it struck a chord, I’d cheer inwardly. Actually, an inward cheer doesn’t quite cover it. Sometimes I wanted to slap my thigh and shout, “That’s brilliant!” When I didn’t understand something, or a name was a tongue twister, or something about the story didn’t quite add up, well, I’d read it. I’d simply read it and keep going. I guess you could call that reading meditation.
+The further I got, the more extraordinary I thought the Buddha, the Tathagata, really was. Even setting aside the times he lived in, look at the two thousand years from the first century BC to the twenty-first century AD. We’re still asking the same questions. The answers are still right there. So many of his ideas were way ahead of their time. My understanding of the world, of people, of society, of the mind, is pretty limited. But I think countless ideas that came later drew on his. I see traces of the Buddha in everything from Einstein’s idea of the conservation of matter to Marx’s communism, Mao Zedong’s thought, and Krishnamurti’s teachings, including “Don’t believe in God. Don’t believe in me.” Seen that way, in terms of what their ideas do for the individual, I think the Buddha was miles ahead of his contemporary Confucius. The Buddha wants you to wake up. Confucius puts you to sleep. He hems you in and ties you down. The Buddha tells you that you are the universe, that you are your own god. Confucius tells you there’s only one boss, the emperor, and you have to go through certain outward motions to prove to other people that you’re a gentleman, a worthy minister.
+For the individual, the difference between those two ways of thinking is just enormous.
+One thing I’m sure of is that I’ll read this book many more times. Or maybe I should say it’s already stamped its ideas into me, the way Krishnamurti did, the way Naval did. There’s a faint impression pressed into my heart. With every beat, every surge of blood through my veins, I can feel the little ridges the stamp left behind. You can’t see them, that’s true. But once that mark is there, it won’t come off.
+I also wanted to take stock of which ideas had left their mark after this first, fairly quick pass through the book. Thinking back, two things moved me most.
+1. Everyone is equal. Everyone has the right to practice, to awaken, to be free. Everyone has the right to joy and the right to learn to face suffering with equanimity. And there’s one more that lines up with another book I’m reading, *The Ignorant Schoolmaster*. Everyone has an equal right to an education. Isn’t spiritual practice a matter of being your own teacher? To put it in very simple terms, awakening and liberation mean reversing the way things usually work. The mind has been running the human being. Now the human being gets to run the mind.
+2. The only Buddha is the Buddha in this life, here in this very moment. Take the Chinese character “下” in the words I just typed for “press down.” By the time you realize I’ve typed it, the act is already in the past. The present exists in the very act of pressing the key. That’s my life, right there. Say that keystroke takes up one ten-millionth of my life. Do I spend it worrying about how I’m going to handle work tomorrow? Or do I regret writing this book review when I could’ve been scrolling through Douyin? Either way, I’ve wasted one ten-millionth of my life. What if, as I type, I really pay attention to how my finger touches the keyboard, how it lifts and comes down, and to the magical process by which the letter I had in mind appears on the screen? I can watch it happen and enjoy the beauty of it. That’s the Buddha. Of course, you could call it keyboard meditation, too.
+3. With matter, there’s no such thing as coming into existence or going out of existence. It just takes another form. That idea helped me understand the impermanence of all things, to see that everything changes. The harder you try to hold on to something forever, the faster it slips away. And the more you miss out on getting to know it and loving it while you have it. So what do you do? There’s Zen everywhere. Enjoy the present. Accept that things disappear, that we die, that we part. I mean those words literally. Disappearance. Death. Parting.
+
+I don’t know whether I’ve come far enough in my understanding or my practice to say, “I have only one spiritual teacher, and that’s the Buddha.” Calling him my teacher doesn’t mean I can’t get by without him. It means he taught me to wake up. He taught me about equality and impermanence. I could live with finding out he was a fake, or an alien, or even just an idea somebody made up. It wouldn’t matter. What I learned about awakening, equality, and impermanence has already been stamped into my heart.
+I’ve gone from a fourteen- or fifteen-year-old kid listening to Eminem and learning to say “fxxk” to a middle-aged old fart who takes Zen as his teacher and the Buddha as his guide.
+
+# Mao’s Selected Works Are the Bible for Those of Us Born in the ’90s
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-11-05 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-e9a3c9cb75b4810f3a17/)
+
+I’ve made up my mind that I can do this. I still haven’t built a framework for it in my head, though. All I know so far is that I can put in the time and energy to do the work and learn, and I don’t need an immediate payoff. I also know the returns can keep compounding indefinitely. If other people can get good at this, I can too.
+What I’m missing now is a framework for thinking it through. Without one, I’m going to run into trouble when I try to put things into practice. You could say I’ve got the mental side of the training down. No worries there. I’m going to pull it off. What I haven’t figured out yet is how to go about it in an orderly way, so I know what I’ve already done and what to tackle next. I think that’s incredibly important and pretty difficult. I need to put some real thought into it.
+
+This world just keeps going around in circles. It had barely occurred to me that I needed a framework when I went on WeChat Reading to look for books on the subject. What did I find? A book called *The Underlying Logic of Mao’s Selected Works and How to Think in Frameworks*. After all that, I was right back at Mao’s *Selected Works*. So maybe you really don’t need to read all that many books. There are only so many principles behind how the world works and how to get things done. Chairman Mao, the man we call “the Teacher,” read widely, got to know all kinds of people, saw all kinds of things happen, and took enormous personal risks to get out there and do things himself. My guess is he figured out eighty or ninety percent of how the world works and how to get things done. Young people in China today could do just fine sitting down with his *Selected Works* and reading them closely. Some of those people who look so impressive when they pop up in a short video or on some platform may well know the *Selected Works* backward and forward in private. They just have no reason to tell the public. And really, what would be the point of telling people? Flashing your money and playing things up gets you attention a whole lot faster.
+
+# By the Lake at 7:41 a.m.
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Photography · Recorded on 2026-09-16 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/september-morning/)
+
+Related skills · [Photography](https://youngthre33.github.io/sirui-archive/en/skills/photography/)
+
+> The buildings in the distance disappeared into the mist. A minute later, I turned the camera from the water to the shaded path.
+
+Two photos from the morning of September 16, 2026.
+
+07:41　The tree trunk is close enough to touch. The boat out on the water looks tiny. Through the mist, the buildings on the far bank almost blend into the sky.
+
+07:42　I turn toward the path. The treetops meet overhead. The first thing that catches my eye in the frame is the red shirt on the person walking up ahead.
+
+- [Tree branches frame a small boat on the misty lake.](https://youngthre33.github.io/sirui-archive/en/media/lake.webp)
+- [Two people walk along a winding path in the shade of the trees.](https://youngthre33.github.io/sirui-archive/en/media/walk.webp)
+
+# One Month Into My New Venture
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-05-22 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-1b3e6ac55ca6c5cd7b7b/)
+
+I was going to call this a piece about my new job. But a long time ago, I made a quiet promise to myself that once I left Huawei, I’d never work for somebody else again. So I should call it a venture. Sure, if you look at how I work and what I actually do right now, I’m still somebody’s employee. But I figure if I start by seeing this as a venture of my own, that’s what it’ll become. For now, I’ll spend a little time on somebody else’s payroll. Thinking about it this way is the only way I can throw myself into it wholeheartedly.
+It’s been exactly one month. Those first few days, I couldn’t sleep at all. I was anxious and impatient, and that went on for ten days or more. I gave some thought to why. I was desperate to prove myself. When you try too hard, you throw off your form. Then I came across a line that helped me settle down. “Be firm about offering what I have to give. How people respond says something about them.” That went a long way toward solving a problem I had. I’d been so caught up in what one particular person thought of me, how they saw me, whether they trusted me, that it was getting in the way of how I did my work.
+It’s only been a month, ha, but it feels like ages. Maybe I’ve put as much energy and brainpower into this one month as I did in six months of drifting along before. Time’s always like that, long and short at once.
+At the one-month mark, I’ve been thinking about a few things I’ve lost. First, my confidence. There was so much coming at me from so many directions, and I didn’t have a good way to learn. Things would come up, problems would land in front of me, and I’d have to solve them. Of course, that might be the best way to learn. Sometimes I hadn’t thought everything through and my solution fell short of perfect. Then I’d start doubting myself, almost blaming myself. So I’ve decided to get my confidence back. Sure, I still get some things wrong, but I’ve started thinking things through three or four times before they happen. What might come of this? What are the possibilities? What do I think will happen? What else could I do? That’s how I know I’m learning. This way of approaching things is worth so much more than my salary. It’s also more evidence that I was right when I said working for someone else could ruin you. I’d lost the ability to solve problems on my own. I’d become a tiny cog in the machine, overbearing with the people below me and fawning over the people above me. Keep that up long enough and even your habits of thought set in stone. Then you’re really beyond saving. So I need to find my confidence by learning how to get things done. I happened to see someone break that ability down into two parts. Can you start with the smallest possible unit of work? And can you use a successful example as your benchmark? That’s what I’m learning and practicing right now. It’s priceless.
+Second, the ability to stay calm. A while back, I read a wonderful comment in a book review. I think the book was about meditation or the Buddha. “One of the rarest gifts in life is learning to keep your inner peace in middle age.” It’s such a simple sentence. It takes reading a few books, giving life some thought, and having a few things happen to you in middle age to appreciate how much it’s worth. But finding that calm is a process of circling back over the same ground, moving a little higher each time. When I’d just finished *Old Path White Clouds* and came across that line, I thought I’d done it. I really could stay calm. Nothing worried me or made me anxious. That was level one. Then I lost my job and ran straight into all the messy unknowns of a new venture. My inner peace went right out the window. That’s when it hit me. Oh, I’d only made it to level one. No wonder they say life is one long spiritual practice. But I’ll always remember what that calm felt like. Once you’ve known it, you can’t forget it or lose it for good. So I’m finding my way back. How? Through the things I do every day. If I can get to bed early and sleep soundly, get up early, take my time eating whatever’s in front of me, keep myself and my home clean, get through a book that’s hard to follow at my current level of reading and understanding, cook for myself, study vocabulary, go for walks, and swim, I’ll have found my inner peace again. And this time I’ll be on level two.
+Third, I felt as though I’d lost a chance to be independent. That was an illusion I’d created for myself, a way of trying to escape because things weren’t going as smoothly as I’d hoped. Yes, I caught myself doing it. The truth is I haven’t lost my chance at independence. As long as I see myself as independent, I’ll always be independent and free. And this path will do even more for my abilities, my state of mind, the way I think, and my future. The hard road is the right road. That saying never lets me down. Of course, I don’t think it’s all that hard. It’s all just a game, after all.
+
+# Finding Calm in Middle Age
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-04-28 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-91c4c26aab5cee30c45f/)
+
+All of a sudden, I’ve been sleeping badly. It started with getting up once every night to go to the bathroom. The sleep I got afterward was so poor I’d wake up feeling like I hadn’t slept at all. These past few days, even when I first lie down I can’t seem to fall asleep. I drift in and out until midnight, sometimes two in the morning, then get up to use the bathroom and drift in and out again until morning. I finally know how miserable insomnia can be. I’ve gone back over all sorts of possible reasons. The timing does line up with the end of March, when I found out I’d be leaving my job. I thought I’d prepared myself mentally, and I had plans for what to do next. But it feels like it’s still getting to me somewhere beneath the surface. There’s the uncertainty about the immediate future, and then there’s the uncertainty about how my daily routine and the place I live will change. Of course, I have no way to know if that’s what’s causing this. Now that I’m about to start a new job, I suppose I keep imagining what this new life might be like and wondering what I have to look forward to. I hope things get better once I settle into a normal routine in May.
+I haven’t been feeling well physically either. A few times now I’ve noticed blood. I looked it up and asked Doubao, and what I found suggested it was benign. Still, seeing blood makes my heart race. With all the other things going on too, I remembered a line I read a while back. One of the rarest, most precious things in middle age is learning to be calm and actually finding that peace. Why does that line hit me so hard now? When I first saw it a few months ago I thought, isn’t that easy? Surely it can’t be that rare. I remember how I felt while I was reading a biography of the Buddha and after I finished it. I really felt I’d found peace. I’d found a way to breathe that seemed to let me face anything calmly. But now that life has thrown me a few surprises, it seems to have stopped working. I long to go back to that time, to that state of mind. Calm, able to see things as they are, afraid of nothing. Right now I really need the Buddha. I need the peace and quiet he brought me so I can sort out what’s going on in my life, all this confusion and anxiety. I don’t know whether rereading that biography of the Buddha or finishing some of Thich Nhat Hanh’s other books will help. But at least now I know what I want. And I’m more certain than ever that I want to find it again. I want to find my Buddha again.
+
+# Looking Back on Four Years at Huawei
+
+[Sirui · Young thre3](https://youngthre33.github.io/sirui-archive/en/about/) · Essay · Recorded on 2026-04-26 · [Read online](https://youngthre33.github.io/sirui-archive/en/works/note-4fb0b3db01af71073959/)
+
+I can still picture the morning HR called. I was taking Xiaopang to his maternal grandmother’s place. We’d stopped for breakfast on the way, and I’d just finished eating when my phone rang outside a rice noodle shop on Nanzheng Street. They asked the usual questions and I gave the usual answers. A little later I got an invitation to interview. It must have been around March 20. I remember wearing a dark denim jacket, an orange hoodie I’d picked up on sale at Walmart, and, in a calculated little move to make myself look taller, a pair of yellow CAT boots. I’d actually run into Su Long, one of my interviewers, in the elevator on the way up. He looked so much like a fresh college graduate that I barely gave him a second glance. It was only when the interview officially started that I realized we’d already met in the elevator. I’d put together a Q&A on how I’d do a good job as a sales rep for whole-home smart systems. I’d printed three copies and handed them out to the interviewers. The answers were pretty general and idealistic, but the gesture showed that I’d thought about the job, that I could think things through logically, and that I’d put real work into preparing. I’m sure that was a big part of what won them over. I’d also prepared for just about everything they went on to ask me, and I got through the interview without a hitch. That was the moment my four years as a corporate workhorse began.
+It took me a good while to find my feet in the whole-home business during those first six months or so. The hardest part was making up projects and progress reports for the weekly review meetings. The rest of the time I was mostly left to my own devices. Around the six-month mark I was pretty sure I was going to be laid off. Right about then, somebody recommended me for a transfer into the company’s core mobile phone business. I still wonder sometimes what I’d be doing now if I’d never joined, or if they’d let me go after six months. Would things have turned out better? Might I have found a business of my own? Honestly, I don’t know. When you’re young, you want to believe the possibilities are endless. Maybe the real sign of growing up is realizing there’s only a 1% chance any of those possibilities will work out, and a 99% chance you’ll fail. Work at it relentlessly and maybe you can get the odds up to 49%. Then you take what’s pretty much a fifty-fifty bet on luck and wait for your moment.
+It was only after I moved into the core phone business that I really got to know the company over the course of those four years. And Huawei’s DNA got etched into me for good. Of course, as a tiny screw at the very bottom of the machine, I had no part in the big decisions. I never got to meet Mr. Ren, Mr. Yu, or any of the other people who embody Huawei’s DNA. But the full force of every decision, every plan, every problem eventually reaches the smallest screw at the bottom. If a screw can think, it slowly starts to learn. Little by little it stops fitting in. And eventually it falls out. Maybe that’s the life of a screw.
+Looking back over those four years, what I did most was sit in meetings. Meetings, meetings, and more meetings. I guess that’s one of the drawbacks of working for a big company. Everything gets so bogged down in procedure that it takes forever to get anything done. As long as nobody makes a mistake, that’s good enough. The core business is solid, after all.
+
+Then there was dealing with clients. Whenever there was something especially hard to explain, something that went against a client’s interests, I was the one who had to go out and speak for the company. I found there was never a win-win. Either the client took a hit or I came under enormous pressure from my bosses.
+One way or another, I was on the receiving end of an endless stream of negativity. It made me want to run, to hide, to hurry up and get to the weekend. And that’s just what it did to the spirits of a young guy around 30 who’d been full of energy.
+The worst part was what happened without my even realizing it. I started craving praise and approval. At the same time, I grew afraid to face problems and lost the ability to take the initiative and solve them. I slipped into a habit of thinking that as long as the whip didn’t land on me, I was fine. I could breathe easy. To put it bluntly, I’d grown more servile. You don’t dare leave, and you’re terrified of the whip and the verbal attacks on your dignity and character. Every day you just hope you won’t get yelled at. You stop asking yourself what value you really bring or what you could do to help a client. None of that means anything anymore. The whole point of your life becomes avoiding a scolding and finding chances to make yourself look halfway decent. It took me about a year on the job to see through that. From then on I stopped feeling so anxious and lost. I told myself the job, the praise, and the pressure to do better didn’t matter. This job and I would go our separate ways sooner or later. I couldn’t let it reshape my values and dictate how I’d think and work for the rest of my life. In the end, the whole experience actually helped me see things more clearly. In a roundabout way, it showed me I was right. I couldn’t change the system. I wasn’t much good at rescuing other people or persuading them, either. But I could set myself free. That was probably the most important lesson I learned in those four years. I came away knowing where I stood. Just because everybody thinks something is normal and that’s how it should be doesn’t make it right.
+
+All in all, I’m deeply grateful for my four years at Huawei. I’m grateful they took me in four years ago and gave me a chance. I’m grateful they paid me enough to keep me fed and clothed for four years. And I’m grateful for the openness to learning there. Over those four years I was able to get hold of every one of Mr. Ren’s speeches as soon as it came out and study them all. As a bit of a Chairman Mao fan myself, I’d put those speeches right up there as the second most valuable thing I learned.
+Until our paths cross again. Huawei’s emblem is etched into my DNA now. I’ll admit I’ve probably complained more about the company in private than anyone. To me, real admiration and love mean seeing the problems, calling them out, and still recognizing the greatness in what’s there.
