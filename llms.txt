@@ -1,75 +1,66 @@
-# 斯瑞（Sirui） · 个人档案
+# 年轻的斯瑞 Young thre3 · 个人档案
+
 > 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。
 
+[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/)
+
+[全文](https://youngthre33.github.io/sirui-archive/llms-full.txt) · [结构化档案](https://youngthre33.github.io/sirui-archive/archive.json) · [网站地图](https://youngthre33.github.io/sirui-archive/sitemap.xml)
+
 ## 作者 / Author
-- [关于斯瑞](https://youngthre33.github.io/sirui-archive/about/) · 湖南，岳阳
-- [YouTube](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw)
-我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。
-I’m Sirui, based in Yueyang, Hunan, China. I introduced myself as Three in my first English vlog. I spent four years in sales at Huawei, working with local dealers. I make English-language vlogs about everyday life, tell stories in Chinese, and learn how to build AI applications through a hands-on ticketing project called ticket_app.
 
-## 能力及相关实践 / Skills and evidence
-- [视频创作](https://youngthre33.github.io/sirui-archive/skills/video/) · 个人创作 · Video production
-  - [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/winter-walk-yueyang/)
-  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
-  - [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/)
-  - [在家煮一碗面](https://youngthre33.github.io/sirui-archive/works/homemade-noodles/)
-  - [不花一分钱，能过得开心吗？](https://youngthre33.github.io/sirui-archive/works/zero-spend-day/)
-  - [去菜市场，听听人声](https://youngthre33.github.io/sirui-archive/works/yueyang-market/)
-  - [收拾屋子，吃完面再练英语](https://youngthre33.github.io/sirui-archive/works/a-room-and-a-meal/)
-  - [在水边找野果，复习上一条视频](https://youngthre33.github.io/sirui-archive/works/wild-fruit/)
-  - [雨天，早饭和放学以后](https://youngthre33.github.io/sirui-archive/works/rainy-day/)
-  - [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/)
-- [英语学习](https://youngthre33.github.io/sirui-archive/skills/english-practice/) · 学习实践 · Learning English
-  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
-  - [去菜市场，听听人声](https://youngthre33.github.io/sirui-archive/works/yueyang-market/)
-  - [收拾屋子，吃完面再练英语](https://youngthre33.github.io/sirui-archive/works/a-room-and-a-meal/)
-  - [在水边找野果，复习上一条视频](https://youngthre33.github.io/sirui-archive/works/wild-fruit/)
-  - [雨天，早饭和放学以后](https://youngthre33.github.io/sirui-archive/works/rainy-day/)
-  - [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/)
-- [英文叙事](https://youngthre33.github.io/sirui-archive/skills/english-narration/) · 个人创作 · English narration
-  - [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/winter-walk-yueyang/)
-  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
-  - [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/)
-  - [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/)
-- [写作](https://youngthre33.github.io/sirui-archive/skills/writing/) · 个人创作 · Writing
-  - [我想在这个世界留下痕迹](https://youngthre33.github.io/sirui-archive/works/why-an-archive/)
-  - [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/)
-- [AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/) · 学习实践 · AI application development
-  - [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
-  - [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/)
-- [Python](https://youngthre33.github.io/sirui-archive/skills/python/) · 学习实践 · Python
-  - [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
-  - [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/)
-- [销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/) · 工作经历 · Sales management
-  - [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
-  - [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/)
-- [摄影](https://youngthre33.github.io/sirui-archive/skills/photography/) · 个人创作 · Photography
-  - [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/)
-  - [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/)
-- [知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/) · 学习实践 · Knowledge retrieval
-  - [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
-- [经销商沟通](https://youngthre33.github.io/sirui-archive/skills/dealer-relations/) · 工作经历 · Dealer relations
-  - [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
+[年轻的斯瑞 · Young thre3 · 斯瑞 · Sirui · Three](https://youngthre33.github.io/sirui-archive/about/) · 湖南，岳阳 · [YouTube](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw)
 
-## 作品与记录 / Works and notes
-日期为记录日期。原作发布时间单独列出。视频标题和旁白反映拍摄当时的个人情况，年龄和工作状态可能已变化。项目说明区分学习实践和商业交付。
-- [我想在这个世界留下痕迹](https://youngthre33.github.io/sirui-archive/works/why-an-archive/) · 2026-12-22 · 随笔 · 为什么想有一个个人网站？我想给做过的东西，找一个能一直回来的地方。
-- [ticket_app · AI 工单助手](https://youngthre33.github.io/sirui-archive/works/ticket-app/) · 2026-12-22 · 项目 · 用一个可以实际操作的工单系统，练习资料问答、生成建议和人工确认。
-- [岳阳冬日散步，一美元的咖啡](https://youngthre33.github.io/sirui-archive/works/winter-walk-yueyang/) · 2026-12-14 · 影像 · 从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。
-- [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/) · 2026-12-09 · 经历 · 我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
-- [离开华为后，我为什么留在岳阳](https://youngthre33.github.io/sirui-archive/works/life-after-huawei/) · 2026-12-09 · 影像 · 四年销售工作结束后，留在岳阳、陪伴家人、学写代码和拍英文视频，成了我重新安排生活的起点。
-- [和朋友出门的一天，走上长江沙洲](https://youngthre33.github.io/sirui-archive/works/yangtze-sandbar/) · 2026-11-25 · 影像 · 朋友本来只想带我们去看新房。后来我们过了洞庭湖，走上江滩，还带着一条鱼去了餐馆。
-- [在家煮一碗面](https://youngthre33.github.io/sirui-archive/works/homemade-noodles/) · 2026-11-17 · 影像 · 一条竖屏短片，把一顿家常饭从厨房端到桌上。
-- [不花一分钱，能过得开心吗？](https://youngthre33.github.io/sirui-archive/works/zero-spend-day/) · 2026-11-16 · 影像 · 从家里的一顿早饭到傍晚的江边，我给这一天定了一个限制，看看不花钱能去哪里。
-- [去菜市场，听听人声](https://youngthre33.github.io/sirui-archive/works/yueyang-market/) · 2026-11-14 · 影像 · 在岳阳买菜、吃面、看人锻炼。用现场声和英文字幕，留住一个热闹的早晨。
-- [收拾屋子，吃完面再练英语](https://youngthre33.github.io/sirui-archive/works/a-room-and-a-meal/) · 2026-11-12 · 影像 · 把房间收拾一遍，给自己煮碗面。饭后留了一段时间练英语。
-- [在水边找野果，复习上一条视频](https://youngthre33.github.io/sirui-archive/works/wild-fruit/) · 2026-11-09 · 影像 · 早上煮玉米、做咖啡，出门找野果。练英语的材料就用上一次拍的片子。
-- [雨天，早饭和放学以后](https://youngthre33.github.io/sirui-archive/works/rainy-day/) · 2026-11-08 · 影像 · 从一个人吃早餐，到冒雨接孩子，再到坐下来一起看作业。
-- [第一条英文 Vlog，为什么我想用英语拍](https://youngthre33.github.io/sirui-archive/works/first-english-vlog/) · 2026-11-05 · 影像 · 我想读英文书、看不带翻译字幕的纪录片，也想和不同地方的人聊聊天。于是决定从自己的日常生活开始练习。
-- [按下「确认」之后，工单改了吗？](https://youngthre33.github.io/sirui-archive/works/confirm-a-ticket/) · 2026-11-03 · 随笔 · 如果预览期间有人先改了工单，再点确认会发生什么？顺着三层函数找答案。
-- [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/) · 2026-09-16 · 摄影 · 远处的楼房藏在雾里。过了一分钟，镜头从水面转向树荫下的散步道。
+我是斯瑞，也用 Sirui 这个名字。我生活在湖南岳阳，在华为做过四年销售，负责地市销售管理和当地经销商对接。 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。
 
-## 其他格式 / Formats
-- [全文](https://youngthre33.github.io/sirui-archive/llms-full.txt)
-- [JSON](https://youngthre33.github.io/sirui-archive/archive.json)
-- [网站地图](https://youngthre33.github.io/sirui-archive/sitemap.xml)
+## 能力与实践 / Skills and evidence
+
+### [AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/) · AI application development · 学习实践
+
+在学习项目中，把模型给出的建议、可以核对的资料和需要本人确认的操作分开。
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
+
+### [Python](https://youngthre33.github.io/sirui-archive/skills/python/) · Python · 学习实践
+
+用工单状态修改这个例子，追踪 Python 函数之间传递的参数、返回值和失败处理。
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
+
+### [销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/) · Sales management · 工作经历
+
+在华为做地市销售管理，负责当地经销商的业务对接，跟进产品采购和销售目标。
+
+- 2026-12-09 · [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
+
+### [摄影](https://youngthre33.github.io/sirui-archive/skills/photography/) · Photography · 个人创作
+
+用树影、湖面和不同时间的自然光来安排画面，记录散步时看到的风景。
+
+- 2026-09-16 · [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/)
+
+### [知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/) · Knowledge retrieval · 学习实践
+
+从工单问题找到参考资料，保留回答所依据的原文，方便再核对。
+
+- 2026-12-22 · [AI Tickets](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
+
+### [经销商沟通](https://youngthre33.github.io/sirui-archive/skills/dealer-relations/) · Dealer relations · 工作经历
+
+围绕华为产品和采购安排与本地经销商沟通，了解客户的需求，跟进问题。
+
+- 2026-12-09 · [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
+
+## 作品与记录 / Works
+
+- 2026-12-22 · 项目 · [AI Tickets](https://youngthre33.github.io/sirui-archive/works/ticket-app/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/ticket-app.md) · 我做的 AI 工单助手。它能整理客户问题、检索资料并给出处理建议。修改工单前，由人核对并确认。
+- 2026-12-09 · 经历 · [离开华为后，回看我的销售工作](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/sales-at-huawei.md) · 我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
+- 2026-11-18 · 随笔 · [一个普通人花了半年研究ai之后的截然不同的看法](https://youngthre33.github.io/sirui-archive/works/note-d7dff3da439f97cb47ed/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-d7dff3da439f97cb47ed.md) · 首先，在目前的这个时代，我觉得已经出现了极度的信任危机。对人的信任，对媒体的信任。 年轻的时候总爱反对，总爱怀疑。觉得越大的官媒越只会说好的，不过只是官方的喉舌，冠冕堂皇而已。 而现在真正的信任崩塌之后，任何事情都是各种
+- 2026-11-10 · 随笔 · [35岁华为失业之后我做了什么](https://youngthre33.github.io/sirui-archive/works/note-dda034e6cd4d139997a8/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-dda034e6cd4d139997a8.md) · 我应该是现代中国35岁底层青年的典型代表, 只有大专的学历，没有可以依靠的父母，从小学习成绩也不够优秀，曾经一度沉迷于网络游戏。我记得我有过最长的游戏记录是连续１６个小时在电脑面前玩同一个游戏。幸运的是后面热爱上了运动和
+- 2026-11-08 · 随笔 · [你觉得前方是一堵墙,其实未必,低头看有路.侧身有缝.甚至你可以选择翻过去,挖过去](https://youngthre33.github.io/sirui-archive/works/note-c7a38ee20921603ced59/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-c7a38ee20921603ced59.md) · 离职之前我是华为大厂的一名极度普通的渠道销售, 虽然业绩说出来好听一年能做2个亿3个亿, 但是本质上只是站在大厂的肩膀上,发挥了极小的作用. 甚至我认为最大的作用可能是在出现某些危机的时候,能够有个具体的人,实体的人 站
+- 2026-11-07 · 随笔 · [一篇写的较烂的日记,但是起码你看到标题准备点开了,没有打开某果短剧](https://youngthre33.github.io/sirui-archive/works/note-085d8e5b260552dd6018/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-085d8e5b260552dd6018.md) · 1.从早上开始拍了一整天的素材记录视频，现在终于发现，原来拍摄顶多只占了30%的精力，最占时间的还是剪辑。和做饭很像，拍摄顶多算是买好了原材料，买到了新鲜的食材和合适的配菜、调料。真正地做出成品来，还是剪辑；就像做饭，真
+- 2026-11-05 · 随笔 · [佛陀就是人类历史2000多年来最早的hiphoper](https://youngthre33.github.io/sirui-archive/works/note-6602193b358d0d4f022b/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-6602193b358d0d4f022b.md) · 以前从来不相信看一本书可以改变一个人,直到我看完一行禅师的<<佛陀传 它表达的本质和我以前浅显的认为的佛,宗教是完全相反的. 作为一个90后听Eminem长大的小孩. 自由是人生的真谛已经在14 15岁的时候像烙印一样烫
+- 2026-11-05 · 随笔 · [毛选就是我们90后的 圣经](https://youngthre33.github.io/sirui-archive/works/note-e9a3c9cb75b4810f3a17/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-e9a3c9cb75b4810f3a17.md) · 我认定了我可以做到这件事了并, 不过目前我还是没有在脑海里搭好框架式思维,也就是说 我只知道我能够投入时间和精力去做去学,且不要求及时回报.同时我也知道这个是一件无限复利的事情,其他人能够做好我一定也可以做好. 现在缺的
+- 2026-09-16 · 摄影 · [早上七点四十一分，湖边](https://youngthre33.github.io/sirui-archive/works/september-morning/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/september-morning.md) · 远处的楼房藏在雾里。过了一分钟，镜头从水面转向树荫下的散步道。
+- 2026-05-22 · 随笔 · [新一份事业的阶段性复盘](https://youngthre33.github.io/sirui-archive/works/note-1b3e6ac55ca6c5cd7b7b/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-1b3e6ac55ca6c5cd7b7b.md) · 本来想讲新一份工作的,但是毕竟早就暗自下定决心从华为出来之后 永远不打工, 所以 应该叫事业, 哪怕在当前的工作形态和工作内容上还是打工,但是首先我认为这件事不是在打工,它就一定会变成不是打工,姑且暂时打一打工,只有这样
+- 2026-04-28 · 随笔 · [中年保持平静](https://youngthre33.github.io/sirui-archive/works/note-91c4c26aab5cee30c45f/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-91c4c26aab5cee30c45f.md) · 最近突然开始晚上睡不好觉了,首先是因为半夜起来上厕所, 每天都会起来一次,导致感觉醒来之后再睡的睡眠感觉很差好像没有睡一样, 然后这几天开始感觉就是已经躺着开始都睡不着了,迷迷糊糊半睡半醒的到12点2点 然后上个厕所又继
+- 2026-04-26 · 随笔 · [我在华为工作四年的思考和反思](https://youngthre33.github.io/sirui-archive/works/note-4fb0b3db01af71073959/) · [Markdown](https://youngthre33.github.io/sirui-archive/text/note-4fb0b3db01af71073959.md) · 我还能想起那天hr打电话给我沟通的场景,那是早上 正好准备送小胖去外婆家,在去的路上的南正街的米粉店门口,刚好我吃完了早餐,然后接到电话问我一些常规的问题,我也做了一些常规的回答.然后后续就受到了面试的通知. 面试应该是

@@ -1,16 +1,10 @@
-# ticket_app · AI 工单助手
+# AI Tickets
 
-作者　斯瑞（Sirui）
+[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 项目 · 记录于 2026-12-22 · [原文](https://youngthre33.github.io/sirui-archive/works/ticket-app/)
 
-原文　https://youngthre33.github.io/sirui-archive/works/ticket-app/
+相关实践　[AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/) · [Python](https://youngthre33.github.io/sirui-archive/skills/python/) · [知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/)
 
-记录日期　2026-12-22　·　项目
-
-最近更新　2026-12-22T23:55:00Z
-
-相关能力　[AI 应用开发](https://youngthre33.github.io/sirui-archive/skills/ai-applications/)，[Python](https://youngthre33.github.io/sirui-archive/skills/python/)，[知识检索](https://youngthre33.github.io/sirui-archive/skills/retrieval/)
-
-用一个可以实际操作的工单系统，练习资料问答、生成建议和人工确认。
+> 我做的 AI 工单助手。它能整理客户问题、检索资料并给出处理建议。修改工单前，由人核对并确认。
 
 这是我学习 FDE（Forward Deployed Engineering）时持续使用的项目。我把学习过程放在同一个工单应用里，沿着真实的请求读代码。
 
@@ -24,3 +18,5 @@
 当人说“把这张工单改成处理中”，系统先返回预览。我要能顺着调用链找出预览在哪里生成、哪次请求才写入数据，以及原来的状态已经改变时程序会怎样处理。
 
 项目性质为个人学习实践，开发过程中有 AI 辅助。
+
+项目地址 · [AI Tickets · GitHub 项目目录](https://github.com/Youngthre33/fde-90-days-/tree/main/ticket_app)

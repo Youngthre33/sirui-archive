@@ -1,16 +1,10 @@
 # 离开华为后，回看我的销售工作
 
-作者　斯瑞（Sirui）
+[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 经历 · 记录于 2026-12-09 · [原文](https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/)
 
-原文　https://youngthre33.github.io/sirui-archive/works/sales-at-huawei/
+相关实践　[销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/) · [经销商沟通](https://youngthre33.github.io/sirui-archive/skills/dealer-relations/)
 
-记录日期　2026-12-09　·　经历
-
-最近更新　2026-12-22T23:55:00Z
-
-相关能力　[销售管理](https://youngthre33.github.io/sirui-archive/skills/sales-management/)，[经销商沟通](https://youngthre33.github.io/sirui-archive/skills/dealer-relations/)
-
-我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
+> 我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
 
 我在华为属于销售管理岗位，做的是地市一级的工作。我的主要职责是对接当地经销商，和他们沟通华为产品的采购。
 
