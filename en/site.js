@@ -84,7 +84,7 @@
     const exit=()=>location.assign(home.href);
     $('.veil').addEventListener('click',exit);
     addEventListener('keydown',event=>{
-      if(event.key==='Escape' && !event.defaultPrevented && !document.fullscreenElement && !event.target.closest('input,video,audio'))exit();
+      if(event.key==='Escape' && !event.defaultPrevented && !document.fullscreenElement && !event.target.closest('input,textarea,video,audio'))exit();
     });
   }
   // Retain the original movable covers and desktop title bar without stealing clicks.
