@@ -91,6 +91,9 @@
   function drag(handle,item,windowMode=false) {
     let start,blocked=false;
     handle.addEventListener('pointerdown',e=>{
+      if(!windowMode && getComputedStyle(handle).position==='relative'){
+        start=null;blocked=false;return;
+      }
       if(e.button!==0 || !e.isPrimary || (windowMode&&(e.target.closest('a') || innerWidth<=660)))return;
       const box=item.getBoundingClientRect();
       blocked=false;
@@ -138,6 +141,33 @@
     });
   }
   document.querySelectorAll('.tile').forEach(item=>drag(item,item));
+  // The same links and order as the desktop wall. Native scrolling handles touch gestures.
+  const rail=$('#desk.photos');
+  if(rail && rail.children.length>3){
+    const pages=document.createElement('div');
+    pages.className='work-pages';
+    pages.setAttribute('role','group');
+    pages.setAttribute('aria-label',en?'Selected work':'精选作品');
+    rail.after(pages);
+    for(const edge of [0,1]){
+      const button=document.createElement('button');
+      button.type='button';
+      button.setAttribute('aria-controls','desk');
+      button.setAttribute('aria-label',en?'Show page '+(edge+1)+' of 2':'查看第'+(edge+1)+'页精选作品，共2页');
+      button.addEventListener('click',()=>rail.scrollTo({
+        left:edge*(rail.scrollWidth-rail.clientWidth),
+        behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'
+      }));
+      pages.append(button);
+    }
+    function markPage(){
+      const active=Number(rail.scrollLeft>(rail.scrollWidth-rail.clientWidth)/2);
+      Array.from(pages.children).forEach((button,i)=>button.setAttribute('aria-current',String(active===i)));
+    }
+    rail.addEventListener('scroll',markPage,{passive:true});
+    addEventListener('resize',markPage);
+    markPage();
+  }
 
   const input=$('.find input');
   if(input){
