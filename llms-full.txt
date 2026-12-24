@@ -2,7 +2,7 @@
 
 > 我在岳阳拍英文 Vlog，也在学着用 AI 写代码。 把做过的事、学会的东西留在这里，给世界留下一点痕迹。
 
-[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/) · [留言板](https://youngthre33.github.io/sirui-archive/guestbook/)
+[首页](https://youngthre33.github.io/sirui-archive/) · [个人简介](https://youngthre33.github.io/sirui-archive/about/) · [全部档案](https://youngthre33.github.io/sirui-archive/works/) · [文章](https://youngthre33.github.io/sirui-archive/articles/) · [视频](https://youngthre33.github.io/sirui-archive/videos/) · [项目](https://youngthre33.github.io/sirui-archive/projects/) · [摄影](https://youngthre33.github.io/sirui-archive/photos/) · [能力与实践](https://youngthre33.github.io/sirui-archive/skills/) · [AI 索引](https://youngthre33.github.io/sirui-archive/ai/) · [留言板](https://youngthre33.github.io/sirui-archive/guestbook/) · [联系我](https://youngthre33.github.io/sirui-archive/contact/)
 
 [全文](https://youngthre33.github.io/sirui-archive/llms-full.txt) · [结构化档案](https://youngthre33.github.io/sirui-archive/archive.json) · [网站地图](https://youngthre33.github.io/sirui-archive/sitemap.xml)
 

@@ -116,7 +116,27 @@
     handle.addEventListener('click',e=>{if(blocked&&e.detail){e.preventDefault();e.stopImmediatePropagation();blocked=false}},true);
     addEventListener('resize',()=>{item.style.left='';item.style.top='';item.style.position=''});
   }
-  if(sheet) drag($('.bar'),sheet,true);
+  if(sheet&&!sheet.classList.contains('contact-sheet')) drag($('.bar'),sheet,true);
+  for(const button of document.querySelectorAll('[data-copy]')){
+    const value=button.closest('.contact-line').querySelector('.contact-value');
+    const status=button.querySelector('span'),original=status.textContent;
+    let timer;
+    button.hidden=false;
+    button.addEventListener('click',async()=>{
+      clearTimeout(timer);
+      try{
+        await navigator.clipboard.writeText(value.textContent);
+        status.textContent=en?'Copied':'已复制';
+      }catch{
+        const range=document.createRange();
+        range.selectNodeContents(value);
+        const selection=window.getSelection();
+        selection.removeAllRanges();selection.addRange(range);
+        status.textContent=en?'Selected':'已选中';
+      }
+      timer=setTimeout(()=>{status.textContent=original},2200);
+    });
+  }
   document.querySelectorAll('.tile').forEach(item=>drag(item,item));
 
   const input=$('.find input');

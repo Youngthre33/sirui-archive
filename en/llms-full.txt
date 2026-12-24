@@ -2,7 +2,7 @@
 
 > I make videos in English about everyday life in Yueyang. I also write about work and what I’m learning as I build AI applications.
 
-[Home](https://youngthre33.github.io/sirui-archive/en/) · [About](https://youngthre33.github.io/sirui-archive/en/about/) · [Archive](https://youngthre33.github.io/sirui-archive/en/works/) · [Writing](https://youngthre33.github.io/sirui-archive/en/articles/) · [Videos](https://youngthre33.github.io/sirui-archive/en/videos/) · [Projects](https://youngthre33.github.io/sirui-archive/en/projects/) · [Photos](https://youngthre33.github.io/sirui-archive/en/photos/) · [Skills](https://youngthre33.github.io/sirui-archive/en/skills/) · [AI index](https://youngthre33.github.io/sirui-archive/en/ai/) · [Guestbook](https://youngthre33.github.io/sirui-archive/en/guestbook/)
+[Home](https://youngthre33.github.io/sirui-archive/en/) · [About](https://youngthre33.github.io/sirui-archive/en/about/) · [Archive](https://youngthre33.github.io/sirui-archive/en/works/) · [Writing](https://youngthre33.github.io/sirui-archive/en/articles/) · [Videos](https://youngthre33.github.io/sirui-archive/en/videos/) · [Projects](https://youngthre33.github.io/sirui-archive/en/projects/) · [Photos](https://youngthre33.github.io/sirui-archive/en/photos/) · [Skills](https://youngthre33.github.io/sirui-archive/en/skills/) · [AI index](https://youngthre33.github.io/sirui-archive/en/ai/) · [Guestbook](https://youngthre33.github.io/sirui-archive/en/guestbook/) · [Contact](https://youngthre33.github.io/sirui-archive/en/contact/)
 
 [Full text](https://youngthre33.github.io/sirui-archive/en/llms-full.txt) · [Structured data](https://youngthre33.github.io/sirui-archive/en/archive.json) · [Sitemap](https://youngthre33.github.io/sirui-archive/en/sitemap.xml)
 
