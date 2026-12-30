@@ -147,13 +147,13 @@
     const pages=document.createElement('div');
     pages.className='work-pages';
     pages.setAttribute('role','group');
-    pages.setAttribute('aria-label',en?'Selected work':'精选作品');
+    pages.setAttribute('aria-label',en?'Latest work':'最新作品');
     rail.after(pages);
     for(const edge of [0,1]){
       const button=document.createElement('button');
       button.type='button';
       button.setAttribute('aria-controls','desk');
-      button.setAttribute('aria-label',en?'Show page '+(edge+1)+' of 2':'查看第'+(edge+1)+'页精选作品，共2页');
+      button.setAttribute('aria-label',en?'Latest work, page '+(edge+1)+' of 2':'查看第'+(edge+1)+'页最新作品，共2页');
       button.addEventListener('click',()=>rail.scrollTo({
         left:edge*(rail.scrollWidth-rail.clientWidth),
         behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'
