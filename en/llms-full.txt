@@ -8,7 +8,7 @@
 
 ## Author
 
-[Sirui · Young thre3 · 年轻的斯瑞 · 斯瑞 · Three](https://youngthre3.com/en/about/) · Yueyang, Hunan, China · [YouTube](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw)
+[Sirui · Young thre3 · 年轻的斯瑞 · 斯瑞 · Three](https://youngthre3.com/en/about/) · Yueyang, Hunan, China · [YouTube · English vlogs](https://www.youtube.com/channel/UCnQ6k6klVIPrD15WehGYXTw) · [YouTube · Chinese commentary](https://www.youtube.com/channel/UCU4rUROsMSn6WCznaF6YNrQ)
 
 I’m Sirui. I live in Yueyang, Hunan, China. I spent four years in sales at Huawei, managing city-level sales and working with local dealers.
 
@@ -82,98 +82,25 @@ Shooting, editing and matching narration, location sound and subtitles to the fo
 
 [Read the original in Chinese](https://youngthre3.com/works/note-d4e50c925b8a4389a427/)
 
-# AI Tickets
+# I Tried to Save Money by Fixing My Washing Machine
 
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Project · Recorded on 2026-12-22 · [Read online](https://youngthre3.com/en/works/ticket-app/)
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-25 · [Read online](https://youngthre3.com/en/works/yt-64e34d652a9b52de64ac/)
 
-Related skills · [AI application development](https://youngthre3.com/en/skills/ai-applications/) · [Python](https://youngthre3.com/en/skills/python/) · [Knowledge retrieval](https://youngthre3.com/en/skills/retrieval/)
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
 
-> I built an AI assistant that organizes customer issues, looks up reference material and suggests what to do next. A person reviews and confirms any change to a ticket.
+My washing machine stopped working with my clothes and all the water still inside.
 
-This is the project I’ve stuck with throughout my studies in Forward Deployed Engineering (FDE). I use the same ticketing app for everything I’m learning, reading the code by following real requests through the system.
+I’m out of work right now. A repair could cost me 300 yuan, so I ordered a 90-yuan control board and tried to fix the washer myself. I thought the hardest part would be getting all those screws out.
 
-## What you can do with a ticket
-Enter a customer’s question and the system assigns the ticket a number. When you ask for a suggestion, the page shows a summary, a category, a priority level, the reasoning behind the assessment and a next step. The ticket keeps its original status throughout.
+Then the repair guy came over. We finally heard a beep. I thought that was good news.
 
-## How I check an answer
-There are separate places to look up existing tickets and ask questions about the material in the knowledge base. Say you want to know a product’s capacity. Select the option to ask about reference material, expand the sources and check each number in the answer against them. I use sample materials here for practice.
+Filmed at home in Yueyang, Hunan, China. You’ll hear English, Mandarin and our local dialect, with English subtitles throughout.
 
-## What I’m practicing
-When someone says, “Mark this ticket as in progress,” the system first shows a preview. I want to be able to trace the calls through the code and pinpoint where the preview comes from, which request actually writes to the database and what the program does if the ticket’s status has changed in the meantime.
+At what point would you stop fixing an old washer and buy a new one?
 
-I built this as a personal learning project with help from AI.
+Original · [English vlogs](https://www.youtube.com/watch?v=wesbjn3xkpE) · Published on 2026-12-25
 
-Project · [AI Tickets on GitHub](https://github.com/Youngthre33/fde-90-days-/tree/main/ticket_app)
-
-# A Winter Walk and a $1 Coffee
-
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-14 · [Read online](https://youngthre3.com/en/works/note-winter-walk-yueyang/)
-
-Related skills · [English narration](https://youngthre3.com/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
-
-> From a warm café to the windy lakeshore in Yueyang and back to the same chair.
-
-THREE IN CHINA · EP010 · A Winter Day in China
-
-December 14, 2026, Yueyang, Hunan. I pulled on my ten-dollar boots, walked past the motorcycles and food shops on the street, and bought a cup of coffee for about a dollar. Then I headed down to the lake and the free outdoor gym in the park.
-
-At first I was just looking for somewhere warm. By the time I sat down in the café again, what I really wanted to talk about was how it felt to walk alone in that cold wind.
-
-## From the voiceover
-Here I am at Luckin again. It’s so warm in here. Sometimes I envy the people sitting in here. But there’s one thing you can’t feel from this chair. The joy of walking alone in the park, out in that cold wind. Just moving around, feeling like myself again.
-
-The full video runs about 6 minutes and 29 seconds. This clip is from the end, when I’m back at the café.
-
-Original · [I Have No Income Right Now | A Winter Day in China](https://www.youtube.com/watch?v=6vCvWQyFzc0) · Published on 2026-12-16
-
-- [Looking out of the café window in Yueyang.](https://youngthre3.com/en/media/note-d37163e3ea53f093b6bb.webp)
-- [Back at the café · 23-second excerpt](https://youngthre3.com/en/media/note-378dacee3c262b5300fe.mp4)
-
-# Looking Back on My Sales Job After Leaving Huawei
-
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Experience · Recorded on 2026-12-09 · [Read online](https://youngthre3.com/en/works/sales-at-huawei/)
-
-Related skills · [Sales management](https://youngthre3.com/en/skills/sales-management/) · [Dealer relations](https://youngthre3.com/en/skills/dealer-relations/)
-
-> I managed sales for Huawei at the city level. My days revolved around purchasing questions from local dealers, sales targets and an endless stream of meetings.
-
-I worked in sales management at Huawei, covering a city and the surrounding area. My main job was to work with local dealers and talk through their purchases of Huawei products.
-
-## What I learned there
-I really valued the training we had. There were courses for employees as well as training for customers and in-store sales staff. I could go to one platform and find material on things as far apart as practical sales experience, programming and psychology.
-
-## Why I kept thinking about time afterward
-Every new product launch meant writing up reports. Whether a product sold well or poorly, that meant more reports. What bothered me most was getting to the end of a busy week and being unable to remember what problem I’d actually helped a customer solve.
-
-As I said in the original video in Chinese, “I think your thirties should be your prime. Make the most of that time. Work on yourself, build up your resources, help other people or get to know more people.”
-
-I put this piece together from a video I recorded in Chinese in December 2026 and its bilingual subtitles. The date shown is the day I recorded it. These are my own impressions of working in that particular local role.
-
-- [A selfie I took in front of the Huawei logo.](https://youngthre3.com/en/media/huawei.webp)
-
-# A Day with Friends on the Yangtze
-
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-25 · [Read online](https://youngthre3.com/en/works/note-yangtze-sandbar/)
-
-Related skills · [English narration](https://youngthre3.com/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/) · [Photography](https://youngthre3.com/en/skills/photography/)
-
-> We set out to see a friend’s new place. We ended up crossing Dongting Lake, walking out onto a sandbar and bringing our own fish to a restaurant.
-
-How did we end up bringing our own fish to a restaurant? The video opens with the fish on the table, then goes back to the phone call I got from a friend that morning.
-
-We visited a new apartment in Yueyang, crossed Dongting Lake and made our way to the river. Out on the sandbar, the pebbles gradually gave way to soft sand. I set the camera down and walked a little farther. Suddenly I looked tiny in the frame.
-
-## From the voiceover
-My friends have started across, so I’m going down too. At first I have to watch where I’m putting my feet. Then the stones give way to this much softer sand. There’s room to walk in just about any direction out here. My shoes are already leaving tracks. I set the camera down and walk a little farther ahead. It’s funny how small a person looks out here.
-
-The full video runs about 15 minutes and 2 seconds. Here’s a clip from the sandbar and two stills from the day.
-
-Original · [Life at 35 | Living Alone, Eating, Walking & Foraging in China](https://www.youtube.com/watch?v=idABqBXKvJc) · Published on 2026-11-26
-
-- [Arms wide open on the sandbar.](https://youngthre3.com/en/media/note-867f87adba1930f2dcf6.webp)
-- [Walking onto the Yangtze sandbar · 35-second excerpt](https://youngthre3.com/en/media/note-c093f0a437799c68a724.mp4)
-- [Footprints leading down to the water.](https://youngthre3.com/en/media/note-5cd610a13aa10bc224a9.webp)
-- [The river curves around the sandbar.](https://youngthre3.com/en/media/note-980b52069540ce0e7a57.webp)
+- [I Tried to Save Money by Fixing My Washing Machine](https://youngthre3.com/en/media/note-bbb58eb217d92673d8f4.webp)
 
 # I’m an Ordinary Guy. Six Months of Studying AI Changed My Mind Completely.
 
@@ -294,23 +221,6 @@ What I’m missing now is a framework for thinking it through. Without one, I’
 
 This world just keeps going around in circles. It had barely occurred to me that I needed a framework when I went on WeChat Reading to look for books on the subject. What did I find? A book called *The Underlying Logic of Mao’s Selected Works and How to Think in Frameworks*. After all that, I was right back at Mao’s *Selected Works*. So maybe you really don’t need to read all that many books. There are only so many principles behind how the world works and how to get things done. Chairman Mao, the man we call “the Teacher,” read widely, got to know all kinds of people, saw all kinds of things happen, and took enormous personal risks to get out there and do things himself. My guess is he figured out eighty or ninety percent of how the world works and how to get things done. Young people in China today could do just fine sitting down with his *Selected Works* and reading them closely. Some of those people who look so impressive when they pop up in a short video or on some platform may well know the *Selected Works* backward and forward in private. They just have no reason to tell the public. And really, what would be the point of telling people? Flashing your money and playing things up gets you attention a whole lot faster.
 
-# By the Lake at 7:41 a.m.
-
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Photography · Recorded on 2026-09-16 · [Read online](https://youngthre3.com/en/works/september-morning/)
-
-Related skills · [Photography](https://youngthre3.com/en/skills/photography/)
-
-> The buildings in the distance disappeared into the mist. A minute later, I turned the camera from the water to the shaded path.
-
-Two photos from the morning of September 16, 2026.
-
-07:41　The tree trunk is close enough to touch. The boat out on the water looks tiny. Through the mist, the buildings on the far bank almost blend into the sky.
-
-07:42　I turn toward the path. The treetops meet overhead. The first thing that catches my eye in the frame is the red shirt on the person walking up ahead.
-
-- [Tree branches frame a small boat on the misty lake.](https://youngthre3.com/en/media/lake.webp)
-- [Two people walk along a winding path in the shade of the trees.](https://youngthre3.com/en/media/walk.webp)
-
 # One Month Into My New Venture
 
 [Sirui · Young thre3](https://youngthre3.com/en/about/) · Essay · Recorded on 2026-05-22 · [Read online](https://youngthre3.com/en/works/note-1b3e6ac55ca6c5cd7b7b/)
@@ -344,3 +254,355 @@ The worst part was what happened without my even realizing it. I started craving
 
 All in all, I’m deeply grateful for my four years at Huawei. I’m grateful they took me in four years ago and gave me a chance. I’m grateful they paid me enough to keep me fed and clothed for four years. And I’m grateful for the openness to learning there. Over those four years I was able to get hold of every one of Mr. Ren’s speeches as soon as it came out and study them all. As a bit of a Chairman Mao fan myself, I’d put those speeches right up there as the second most valuable thing I learned.
 Until our paths cross again. Huawei’s emblem is etched into my DNA now. I’ll admit I’ve probably complained more about the company in private than anyone. To me, real admiration and love mean seeing the problems, calling them out, and still recognizing the greatness in what’s there.
+
+# 低收入穷人如何过冬？300元搞定三件套神器！湖南再冷也不怕
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-23 · [Read online](https://youngthre3.com/en/works/yt-92f2b307a236a5945bef/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+低收入穷人如何过冬？300元搞定三件套神器！湖南再冷也不怕
+
+Original · [Chinese commentary](https://www.youtube.com/watch?v=tK6GSjjUQgc) · Published on 2026-12-23
+
+- [低收入穷人如何过冬？300元搞定三件套神器！湖南再冷也不怕](https://youngthre3.com/en/media/note-5c07ac00345512dec4d0.webp)
+
+# 35岁的我中年失业 0收入 无法找到工作 但是还是要充满干劲继续寻找出路 永远不抱怨环境。
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-22 · [Read online](https://youngthre3.com/en/works/yt-ab4216108d4c5e0ec7da/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+35岁的我中年失业 0收入 无法找到工作 但是还是要充满干劲继续寻找出路 永远不抱怨环境。
+
+Original · [Chinese commentary](https://www.youtube.com/watch?v=6X1MX2lqa0o) · Published on 2026-12-22
+
+- [35岁的我中年失业 0收入 无法找到工作 但是还是要充满干劲继续寻找出路 永远不抱怨环境。](https://youngthre3.com/en/media/note-dc0b6c1e9073a928961f.webp)
+
+# AI Tickets
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Project · Recorded on 2026-12-22 · [Read online](https://youngthre3.com/en/works/ticket-app/)
+
+Related skills · [AI application development](https://youngthre3.com/en/skills/ai-applications/) · [Python](https://youngthre3.com/en/skills/python/) · [Knowledge retrieval](https://youngthre3.com/en/skills/retrieval/)
+
+> I built an AI assistant that organizes customer issues, looks up reference material and suggests what to do next. A person reviews and confirms any change to a ticket.
+
+This is the project I’ve stuck with throughout my studies in Forward Deployed Engineering (FDE). I use the same ticketing app for everything I’m learning, reading the code by following real requests through the system.
+
+## What you can do with a ticket
+Enter a customer’s question and the system assigns the ticket a number. When you ask for a suggestion, the page shows a summary, a category, a priority level, the reasoning behind the assessment and a next step. The ticket keeps its original status throughout.
+
+## How I check an answer
+There are separate places to look up existing tickets and ask questions about the material in the knowledge base. Say you want to know a product’s capacity. Select the option to ask about reference material, expand the sources and check each number in the answer against them. I use sample materials here for practice.
+
+## What I’m practicing
+When someone says, “Mark this ticket as in progress,” the system first shows a preview. I want to be able to trace the calls through the code and pinpoint where the preview comes from, which request actually writes to the database and what the program does if the ticket’s status has changed in the meantime.
+
+I built this as a personal learning project with help from AI.
+
+Project · [AI Tickets on GitHub](https://github.com/Youngthre33/fde-90-days-/tree/main/ticket_app)
+
+# 中国连发两条槟榔禁令！00后不要成为槟榔割脸人！我是如何戒除20年的槟榔恶习的？
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-21 · [Read online](https://youngthre3.com/en/works/yt-3505f0b10c1775beed77/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+戒除槟榔， 国内发布2大通知禁令！
+
+Original · [Chinese commentary](https://www.youtube.com/watch?v=DkbRV6oz6uQ) · Published on 2026-12-21
+
+- [中国连发两条槟榔禁令！00后不要成为槟榔割脸人！我是如何戒除20年的槟榔恶习的？](https://youngthre3.com/en/media/note-f700b386f64bca607668.webp)
+
+# A Winter Walk and a $1 Coffee
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-14 · [Read online](https://youngthre3.com/en/works/note-winter-walk-yueyang/)
+
+Related skills · [English narration](https://youngthre3.com/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+> From a warm café to the windy lakeshore in Yueyang and back to the same chair.
+
+THREE IN CHINA · EP010 · A Winter Day in China
+
+December 14, 2026, Yueyang, Hunan. I pulled on my ten-dollar boots, walked past the motorcycles and food shops on the street, and bought a cup of coffee for about a dollar. Then I headed down to the lake and the free outdoor gym in the park.
+
+At first I was just looking for somewhere warm. By the time I sat down in the café again, what I really wanted to talk about was how it felt to walk alone in that cold wind.
+
+## From the voiceover
+Here I am at Luckin again. It’s so warm in here. Sometimes I envy the people sitting in here. But there’s one thing you can’t feel from this chair. The joy of walking alone in the park, out in that cold wind. Just moving around, feeling like myself again.
+
+The full video runs about 6 minutes and 29 seconds. This clip is from the end, when I’m back at the café.
+
+Original · [I Have No Income Right Now | A Winter Day in China](https://www.youtube.com/watch?v=6vCvWQyFzc0) · Published on 2026-12-16
+
+- [Looking out of the café window in Yueyang.](https://youngthre3.com/en/media/note-d37163e3ea53f093b6bb.webp)
+- [Back at the café · 23-second excerpt](https://youngthre3.com/en/media/note-378dacee3c262b5300fe.mp4)
+
+# 果然在35岁被华为大厂优化？ 华为内幕和光鲜的表面有多大反差？ 我的华为工作和离职经历
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-09 · [Read online](https://youngthre3.com/en/works/yt-99d838239a8499ffb655/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+一个普通人在华为基础工作之后对华为的感受
+
+Original · [Chinese commentary](https://www.youtube.com/watch?v=1ETcQpmkrEo) · Published on 2026-12-09
+
+- [果然在35岁被华为大厂优化？ 华为内幕和光鲜的表面有多大反差？ 我的华为工作和离职经历](https://youngthre3.com/en/media/note-16ef5fbcdb4da6961e60.webp)
+
+# I Was Laid Off by Huawei at 35. Now What?
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-09 · [Read online](https://youngthre3.com/en/works/yt-c416a414bd7e4a4570a0/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+I was 35 when Huawei laid me off after four years in sales. When my boss told me over a meal, part of me felt relieved. Then I had to figure out what to do next.
+
+In this video, I share how much severance I got, what it’s like to pay the bills without a steady paycheck, and why I’m staying in Yueyang, China, to spend more time with my son. I spent three months learning to code and built a simple AI tool. I’m also making videos in English to document what happens next.
+
+If you were in my shoes, would you go back to the work you know or try something completely different?
+
+00:00 Laid Off at 35
+00:43 Four Years in Sales at Huawei
+01:31 The Day I Got the News
+02:49 My Severance Package
+03:32 More Time with My Son
+04:38 Learning AI in Yueyang
+05:53 The Bills Keep Coming
+06:46 Should I Go Back to Sales?
+07:40 Reading, English, and YouTube
+08:32 One Step at a Time
+
+Original · [English vlogs](https://www.youtube.com/watch?v=PS1yNOkscxQ) · Published on 2026-12-09
+
+- [I Was Laid Off by Huawei at 35. Now What?](https://youngthre3.com/en/media/note-5a34442469822b9ac5cd.webp)
+
+# Looking Back on My Sales Job After Leaving Huawei
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Experience · Recorded on 2026-12-09 · [Read online](https://youngthre3.com/en/works/sales-at-huawei/)
+
+Related skills · [Sales management](https://youngthre3.com/en/skills/sales-management/) · [Dealer relations](https://youngthre3.com/en/skills/dealer-relations/)
+
+> I managed sales for Huawei at the city level. My days revolved around purchasing questions from local dealers, sales targets and an endless stream of meetings.
+
+I worked in sales management at Huawei, covering a city and the surrounding area. My main job was to work with local dealers and talk through their purchases of Huawei products.
+
+## What I learned there
+I really valued the training we had. There were courses for employees as well as training for customers and in-store sales staff. I could go to one platform and find material on things as far apart as practical sales experience, programming and psychology.
+
+## Why I kept thinking about time afterward
+Every new product launch meant writing up reports. Whether a product sold well or poorly, that meant more reports. What bothered me most was getting to the end of a busy week and being unable to remember what problem I’d actually helped a customer solve.
+
+As I said in the original video in Chinese, “I think your thirties should be your prime. Make the most of that time. Work on yourself, build up your resources, help other people or get to know more people.”
+
+I put this piece together from a video I recorded in Chinese in December 2026 and its bilingual subtitles. The date shown is the day I recorded it. These are my own impressions of working in that particular local role.
+
+- [A selfie I took in front of the Huawei logo.](https://youngthre3.com/en/media/huawei.webp)
+
+# A Day with Friends on the Yangtze
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-25 · [Read online](https://youngthre3.com/en/works/note-yangtze-sandbar/)
+
+Related skills · [English narration](https://youngthre3.com/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/) · [Photography](https://youngthre3.com/en/skills/photography/)
+
+> We set out to see a friend’s new place. We ended up crossing Dongting Lake, walking out onto a sandbar and bringing our own fish to a restaurant.
+
+How did we end up bringing our own fish to a restaurant? The video opens with the fish on the table, then goes back to the phone call I got from a friend that morning.
+
+We visited a new apartment in Yueyang, crossed Dongting Lake and made our way to the river. Out on the sandbar, the pebbles gradually gave way to soft sand. I set the camera down and walked a little farther. Suddenly I looked tiny in the frame.
+
+## From the voiceover
+My friends have started across, so I’m going down too. At first I have to watch where I’m putting my feet. Then the stones give way to this much softer sand. There’s room to walk in just about any direction out here. My shoes are already leaving tracks. I set the camera down and walk a little farther ahead. It’s funny how small a person looks out here.
+
+The full video runs about 15 minutes and 2 seconds. Here’s a clip from the sandbar and two stills from the day.
+
+Original · [Life at 35 | Living Alone, Eating, Walking & Foraging in China](https://www.youtube.com/watch?v=idABqBXKvJc) · Published on 2026-11-26
+
+- [Arms wide open on the sandbar.](https://youngthre3.com/en/media/note-867f87adba1930f2dcf6.webp)
+- [Walking onto the Yangtze sandbar · 35-second excerpt](https://youngthre3.com/en/media/note-c093f0a437799c68a724.mp4)
+- [Footprints leading down to the water.](https://youngthre3.com/en/media/note-5cd610a13aa10bc224a9.webp)
+- [The river curves around the sandbar.](https://youngthre3.com/en/media/note-980b52069540ce0e7a57.webp)
+
+# A simple but incredibly delicious bowl of homemade Chinese noodles. #realestate #dailyvlog
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-16 · [Read online](https://youngthre3.com/en/works/yt-a2942c366b8bb055dcc0/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+A Day in the Life of an Unemployed Man in China | Making a Simple but Delicious Homemade Bowl of Noodles
+
+Original · [English vlogs](https://www.youtube.com/watch?v=_UN-ip4Ej4Q) · Published on 2026-11-16
+
+- [A simple but incredibly delicious bowl of homemade Chinese noodles. #realestate #dailyvlog](https://youngthre3.com/en/media/note-f1de6389cbefc705ecef.webp)
+
+# 35 &amp; Unemployed in China | Can I Enjoy a Day Without Spending Money?
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-15 · [Read online](https://youngthre3.com/en/works/yt-cf6f018a70c7c442d6b6/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+I'm 35 and currently unemployed, with no income. In this video, I spend a day exploring my city in China without spending any money. From a simple breakfast at home to the riverside, I look for small moments of joy along the way.
+
+There are lonely moments too, but I believe I can rebuild my life, one step at a time. For now, I'm trying to save money and think about new ways to earn a living. I'm considering ideas like making snacks or starting a small business, and I hope to share those future steps with you.
+
+Thank you for watching. If you'd like to follow my journey, please subscribe.
+
+Original · [English vlogs](https://www.youtube.com/watch?v=ZosXzy7mw0E) · Published on 2026-11-15
+
+- [35 & Unemployed in China | Can I Enjoy a Day Without Spending Money?](https://youngthre3.com/en/media/note-e0afaa2709c1172a5172.webp)
+
+# Feeling Less Alone in China 🇨🇳 | A Morning at the Market
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-14 · [Read online](https://youngthre3.com/en/works/yt-ca458fabcf19ac2f5644/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+I've been spending a lot of time alone lately. Getting out and being around people at the market feels good.
+
+Come with me for a morning in Yueyang, China. I buy vegetables for about US$1.20, stop for noodles, watch people exercising and get an iced coffee before heading home for tea.
+
+Things aren't going very well for me right now, but being unemployed is a temporary situation. It doesn't define the rest of my life.
+
+Natural sound and English subtitles. Thanks for spending part of your day with me.
+
+Original · [English vlogs](https://www.youtube.com/watch?v=yBtvtBvc6lg) · Published on 2026-11-14
+
+- [Feeling Less Alone in China 🇨🇳 | A Morning at the Market](https://youngthre3.com/en/media/note-831d7e5e77cbb89beea4.webp)
+
+# Life in China at 35 | No Job, Simple Meals and Daily English Practice
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-11 · [Read online](https://youngthre3.com/en/works/yt-914f99df62be099e3229/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+Hi, I'm a 35-year-old single father living in China.
+
+I'm currently unemployed, trying to figure out my next chapter in life.
+
+In this video, I'm sharing a little piece of my everyday life — cleaning my room, cooking a simple bowl of noodles, and practicing English after my meal.
+
+Life isn't always easy, especially when you're starting over at 35. But I believe there's still a lot we can do, even when life doesn't go the way we planned.
+
+I'm trying to spend less, stay healthy, learn new skills, and become a better version of myself, one day at a time.
+
+I'm also learning English because I want to connect with people around the world and understand different cultures without always relying on translation apps.
+
+I'm not here to pretend that I have everything figured out. I'm just an ordinary guy trying to make the best of what I have.
+
+If you're going through a difficult time or starting over in life too, I hope we can encourage each other.
+
+Thanks for spending a little time with me. ❤️
+
+\---
+
+\*\*A little about my channel:\*\*
+
+I'm documenting my everyday life in China, my journey of learning English, and my efforts to build a better future.
+
+No perfect life. No fancy lifestyle. Just real life, one day at a time.
+
+\#LifeInChina #SingleFather #StartingOverAt35 #DailyVlog #learningenglish
+
+Original · [English vlogs](https://www.youtube.com/watch?v=BDfFfmW0Vz4) · Published on 2026-11-11
+
+- [Life in China at 35 | No Job, Simple Meals and Daily English Practice](https://youngthre3.com/en/media/note-a3860ecb569d076fb62c.webp)
+
+# 34, Single &amp; Unemployed in China | Looking for Wild Fruit
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-09 · [Read online](https://youngthre3.com/en/works/yt-dddf308f2ab94603ccfe/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+At 34, he is single and out of work, living in a small Chinese city.
+
+This film follows an ordinary day: corn and homemade coffee, dropping off his child, a walk by the water looking for wild fruit, English practice outdoors, and cooking a meal back home.
+
+One piece of fruit turns out to be very sour. The rest of the day continues at its own pace, with time for walking, learning, eating, and washing up.
+
+The English practice is about his previous video. It is his own voice, with the original subtitles. The documentary narration is AI-generated in English.
+
+\#ChinaVlog #SmallCityLife #DailyLife
+
+Original · [English vlogs](https://www.youtube.com/watch?v=GvODcuXhxec) · Published on 2026-11-09
+
+- [34, Single & Unemployed in China | Looking for Wild Fruit](https://youngthre3.com/en/media/note-69d12d9fe176edd55f71.webp)
+
+# 34, Single and Unemployed in China | An Ordinary Day
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-08 · [Read online](https://youngthre3.com/en/works/yt-1baf0814f1914312b807/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+He is 34, single, and unemployed, living in a smaller city in China. Breakfast is for one. Later, he walks home with his child and helps with homework.
+
+This documentary-style vlog follows one ordinary day: cooking corn for breakfast, grinding beans and making coffee, practicing English, then heading out in the rain to pick up his child.
+
+The morning is spent on his own. Later, he sits beside his child as they go through the homework together. There is room for both: the quiet of being alone and the everyday moments they share.
+
+Filmed in a third-tier city in China, with English narration and on-screen English subtitles. The documentary voiceover is synthesized; the English practice section features the creator's own voice.
+
+This channel documents the everyday life of a single, unemployed man in China, including the routines he does alone and the time he spends with his child. Follow along for more ordinary days in a smaller Chinese city.
+
+CHAPTERS
+00:00 A quiet morning at home
+03:58 Preparing coffee beans
+08:13 At the breakfast table
+11:26 Pour-over coffee
+12:50 Daily English practice
+14:06 Getting ready to go out
+15:05 Walking with his child
+16:07 Homework together
+17:05 Back at the desk
+
+\#LifeInChina #UnemployedLife #DailyVlog
+
+Original · [English vlogs](https://www.youtube.com/watch?v=brRdknoi_JU) · Published on 2026-11-08
+
+- [34, Single and Unemployed in China | An Ordinary Day](https://youngthre3.com/en/media/note-10652acf1c4960e0a05d.webp)
+
+# Starting Over at 35 in China | Life After Huawei
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-05 · [Read online](https://youngthre3.com/en/works/yt-9aa1fa347a06a1a91b75/)
+
+Related skills · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
+
+After four years in sales at Huawei, I’m now unemployed and figuring out what comes next. This is my first YouTube video.
+
+Hi, I’m Three. I’m 35, and I live in Yueyang, Hunan, China. Welcome to my channel, Young Three.
+
+I’m starting this channel to share my everyday life, my thoughts, and what I’m learning along the way.
+
+I’ve always been curious about the world. I want to read books in English, watch documentaries without translated subtitles, and talk to people from different countries. So I’ve decided to make my videos in English, even though I’m still learning.
+
+I’ll make mistakes, and sometimes I’ll struggle to find the right words. But with every video, I hope to get a little better. You’ll get to see that progress from the beginning.
+
+I love my country, and I know it has both strengths and problems. What I share here will come from my own life and experiences—one person’s perspective on everyday life in China.
+
+I don’t have everything figured out yet. If you’re also starting over, learning something new, or simply curious about life in China, you’re welcome to join me.
+
+Thanks for watching my first video.
+
+— Three
+
+\#LifeInChina #StartingOver #LearningEnglish
+
+Original · [English vlogs](https://www.youtube.com/watch?v=FNgPZJuqlyg) · Published on 2026-11-05
+
+- [Starting Over at 35 in China | Life After Huawei](https://youngthre3.com/en/media/note-0edf0d9a34d16a94843f.webp)
+
+# By the Lake at 7:41 a.m.
+
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Photography · Recorded on 2026-09-16 · [Read online](https://youngthre3.com/en/works/september-morning/)
+
+Related skills · [Photography](https://youngthre3.com/en/skills/photography/)
+
+> The buildings in the distance disappeared into the mist. A minute later, I turned the camera from the water to the shaded path.
+
+Two photos from the morning of September 16, 2026.
+
+07:41　The tree trunk is close enough to touch. The boat out on the water looks tiny. Through the mist, the buildings on the far bank almost blend into the sky.
+
+07:42　I turn toward the path. The treetops meet overhead. The first thing that catches my eye in the frame is the red shirt on the person walking up ahead.
+
+- [Tree branches frame a small boat on the misty lake.](https://youngthre3.com/en/media/lake.webp)
+- [Two people walk along a winding path in the shade of the trees.](https://youngthre3.com/en/media/walk.webp)

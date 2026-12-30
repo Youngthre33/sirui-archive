@@ -241,8 +241,8 @@ nav svg{filter:sepia(.17)}
  box-shadow:inset 0 0 0 1px #fff2; border-radius:inherit
 }
 .photos .tile span{
- max-width:84%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-bottom:.49em;margin-bottom:-.49em;
- position:absolute;left:var(--inset);bottom:13%;z-index:2;display:block;min-height:0;
+ max-width:84%;white-space:normal;overflow:hidden;overflow-wrap:anywhere;text-wrap:balance;padding-bottom:.49em;margin-bottom:-.49em;
+ position:absolute;left:var(--inset);bottom:13%;z-index:2;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-height:0;
  font-weight:500;line-height:1.25;text-shadow:0 1px 4px #0009;letter-spacing:.005em
 }
 .photos .tile span::after{
@@ -409,7 +409,7 @@ a{text-decoration:none}
 .thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s}
 .frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;row-gap:32px;margin-top:26px}
 .frames .record{display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:0;padding:0}
-.frames .info{flex:none}
+.frames .info{flex:none;width:100%;overflow-wrap:anywhere}
 .frames .thumb{width:100%;aspect-ratio:16/9;margin-bottom:7px}
 .frames .thumb video{width:100%;height:100%;object-fit:cover}
 .frames .info p{color:var(--muted);font-size:var(--small);margin-top:6px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -421,7 +421,9 @@ a{text-decoration:none}
 .project-links{display:flex;gap:24px;margin-top:18px;font-size:var(--small);color:var(--ink)}
 .project-links a{text-decoration:underline;text-decoration-color:#9bab9d}
 .frames svg{position:absolute;bottom:12px;left:12px;width:21px;fill:white;filter:drop-shadow(0 1px 4px #15100f99)}
-.channel{text-align:right;margin-top:28px}
+.channel{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 18px;margin-top:18px}
+.channel a,.video-byline time{white-space:nowrap}
+.frames .video-byline{margin-top:0}
 .lead{margin:24px 0 28px;white-space:pre-line;color:#4c5c52}
 .lead a,.bottomlinks a,.original a,.portrait a,.channel a{color:var(--ink);text-decoration:underline;text-decoration-color:#9bab9d}
 .prose{margin:32px auto 0}
