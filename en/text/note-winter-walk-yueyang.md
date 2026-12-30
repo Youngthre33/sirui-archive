@@ -1,6 +1,6 @@
 # A Winter Walk and a $1 Coffee
 
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-12-14 · [Read online](https://youngthre3.com/en/works/note-winter-walk-yueyang/)
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Published on 2026-12-16 · Recorded on 2026-12-14 · [Read online](https://youngthre3.com/en/works/note-winter-walk-yueyang/)
 
 Related skills · [English narration](https://youngthre3.com/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/)
 

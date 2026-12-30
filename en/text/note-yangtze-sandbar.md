@@ -1,6 +1,6 @@
 # A Day with Friends on the Yangtze
 
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Recorded on 2026-11-25 · [Read online](https://youngthre3.com/en/works/note-yangtze-sandbar/)
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Video · Published on 2026-11-26 · Recorded on 2026-11-25 · [Read online](https://youngthre3.com/en/works/note-yangtze-sandbar/)
 
 Related skills · [English narration](https://youngthre3.com/en/skills/note-1076ad024dc84cf7fe20/) · [Video production](https://youngthre3.com/en/skills/note-39ee71261b67d5bd939d/) · [Photography](https://youngthre3.com/en/skills/photography/)
 

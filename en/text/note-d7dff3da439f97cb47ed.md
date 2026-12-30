@@ -1,6 +1,6 @@
 # I’m an Ordinary Guy. Six Months of Studying AI Changed My Mind Completely.
 
-[Sirui · Young thre3](https://youngthre3.com/en/about/) · Essay · Recorded on 2026-11-18 · [Read online](https://youngthre3.com/en/works/note-d7dff3da439f97cb47ed/)
+[Sirui · Young thre3](https://youngthre3.com/en/about/) · Essay · Published on 2026-12-24 · Recorded on 2026-11-18 · [Read online](https://youngthre3.com/en/works/note-d7dff3da439f97cb47ed/)
 
 First off, I think we’re living through a full-blown crisis of trust. Trust in other people. Trust in the media.
 When I was young, I always wanted to push back, to question everything. The bigger the state media outlet, I figured, the more likely it was to report only the good news. Just a government mouthpiece dressed up in grand language.

@@ -1,6 +1,6 @@
 # 岳阳冬日散步，一美元的咖啡
 
-[年轻的斯瑞 Young thre3](https://youngthre3.com/about/) · 影像 · 记录于 2026-12-14 · [原文](https://youngthre3.com/works/note-winter-walk-yueyang/)
+[年轻的斯瑞 Young thre3](https://youngthre3.com/about/) · 影像 · 发布于 2026-12-16 · 记录于 2026-12-14 · [原文](https://youngthre3.com/works/note-winter-walk-yueyang/)
 
 相关实践　[英文叙事](https://youngthre3.com/skills/note-1076ad024dc84cf7fe20/) · [视频创作](https://youngthre3.com/skills/note-39ee71261b67d5bd939d/)
 
