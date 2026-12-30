@@ -63,6 +63,7 @@
 
 ## 作品与记录 / Works
 
+- 2026-12-30 · 随笔 · [一只特立独行的猪（公众号贴图版）](https://youngthre3.com/works/note-d4e50c925b8a4389a427/) · [Markdown](https://youngthre3.com/text/note-d4e50c925b8a4389a427.md) · 一只特立独行的猪 今天4点多醒了。送小胖上学回来，一觉又睡到10点。昨晚快睡着时，突然想到一件事，兴奋得睡不着了。我能不能带张蛋卷桌、两把露营椅，再带上《正念冥想》《纳瓦尔宝典》和一本《毛选》，去闹市摆个摊？海报上就写：
 - 2026-12-22 · 项目 · [AI Tickets](https://youngthre3.com/works/ticket-app/) · [Markdown](https://youngthre3.com/text/ticket-app.md) · 我做的 AI 工单助手。它能整理客户问题、检索资料并给出处理建议。修改工单前，由人核对并确认。
 - 2026-12-14 · 影像 · [岳阳冬日散步，一美元的咖啡](https://youngthre3.com/works/note-winter-walk-yueyang/) · [Markdown](https://youngthre3.com/text/note-winter-walk-yueyang.md) · 从咖啡店走到湖边，再回到同一张椅子。一段关于寒风和暖意的英文 Vlog。
 - 2026-12-09 · 经历 · [离开华为后，回看我的销售工作](https://youngthre3.com/works/sales-at-huawei/) · [Markdown](https://youngthre3.com/text/sales-at-huawei.md) · 我在华为做过地市销售管理。那时候每天要面对的，是经销商的采购问题、销售目标，还有开不完的会。
