@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "zh-CN",
-  "updated": "2026-12-30T08:21:47.000Z",
+  "updated": "2026-12-30T10:00:14.000Z",
   "home": "https://youngthre33.github.io/sirui-archive/",
   "identity": {
     "@type": "Person",
@@ -136,6 +136,37 @@
     }
   ],
   "works": [
+    {
+      "id": "yt-7ce1373910c37df05e66",
+      "title": "AI时代普通人如何教育小孩？|为什么我完全不管小孩成绩| 好奇心 写作能力是最重要的技能",
+      "summary": "AI时代普通人如何教育小孩？|为什么我完全不管小孩成绩| 好奇心 写作能力是最重要的技能",
+      "content": "AI时代普通人如何教育小孩？|为什么我完全不管小孩成绩| 好奇心 写作能力是最重要的技能",
+      "category": "影像",
+      "skills": [
+        "视频创作"
+      ],
+      "format": "plain",
+      "youtube": {
+        "channelId": "UCU4rUROsMSn6WCznaF6YNrQ",
+        "language": "zh-CN",
+        "publishedAt": "2026-12-30T10:00:14.000Z"
+      },
+      "publishedAt": "2026-12-30T10:00:14.000Z",
+      "modified": "2026-12-30T10:00:14.000Z",
+      "recordDate": "2026-12-30",
+      "originalPublished": "2026-12-30",
+      "source": "https://www.youtube.com/watch?v=Pg2U9UJmy0g",
+      "author": "年轻的斯瑞 Young thre3",
+      "url": "https://youngthre33.github.io/sirui-archive/works/yt-7ce1373910c37df05e66/",
+      "markdown": "https://youngthre33.github.io/sirui-archive/text/yt-7ce1373910c37df05e66.md",
+      "media": [
+        {
+          "url": "https://youngthre33.github.io/sirui-archive/media/note-2a95dd218764d4fc6873.webp",
+          "type": "image/webp",
+          "caption": "AI时代普通人如何教育小孩？|为什么我完全不管小孩成绩| 好奇心 写作能力是最重要的技能"
+        }
+      ]
+    },
     {
       "id": "note-d4e50c925b8a4389a427",
       "title": "一只特立独行的猪（公众号贴图版）",
@@ -876,38 +907,38 @@
   },
   "videoRevisions": {
     "UCnQ6k6klVIPrD15WehGYXTw": "c9eaba63dcce3e1fd0516f5e4a69a60bd61b7ac1891d8df3dd0023f37398f512",
-    "UCU4rUROsMSn6WCznaF6YNrQ": "44d7ae051a5ded49fe3c7e2baa818a8cadca67794da42a376406fb6c8612435f"
+    "UCU4rUROsMSn6WCznaF6YNrQ": "eca16bad559e39ce08679c3ee9477c3e96091305c93291106c0a8a3b61e11355"
   },
   "featured": [
     {
-      "id": "note-d4e50c925b8a4389a427",
+      "id": "yt-7ce1373910c37df05e66",
       "slot": 0,
+      "label": "AI时代普通人…"
+    },
+    {
+      "id": "note-d4e50c925b8a4389a427",
+      "slot": 1,
       "label": "特立独行的猪"
     },
     {
       "id": "yt-64e34d652a9b52de64ac",
-      "slot": 1,
+      "slot": 2,
       "label": "自己修洗衣机"
     },
     {
       "id": "note-d7dff3da439f97cb47ed",
-      "slot": 2,
+      "slot": 3,
       "label": "半年研究 AI"
     },
     {
       "id": "note-dda034e6cd4d139997a8",
-      "slot": 3,
+      "slot": 4,
       "label": "35 岁之后"
     },
     {
       "id": "note-c7a38ee20921603ced59",
-      "slot": 4,
-      "label": "墙前的路"
-    },
-    {
-      "id": "note-085d8e5b260552dd6018",
       "slot": 5,
-      "label": "没点开短剧"
+      "label": "墙前的路"
     }
   ]
 }
