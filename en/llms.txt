@@ -67,6 +67,7 @@ Shooting, editing and matching narration, location sound and subtitles to the fo
 
 ## Works and notes
 
+- 2026-12-30 · Essay · [一只特立独行的猪（公众号贴图版）](https://youngthre33.github.io/sirui-archive/en/works/note-d4e50c925b8a4389a427/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-d4e50c925b8a4389a427.md) · This entry is available in Chinese.
 - 2026-12-22 · Project · [AI Tickets](https://youngthre33.github.io/sirui-archive/en/works/ticket-app/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/ticket-app.md) · I built an AI assistant that organizes customer issues, looks up reference material and suggests what to do next. A person reviews and confirms any change to a ticket.
 - 2026-12-14 · Video · [A Winter Walk and a $1 Coffee](https://youngthre33.github.io/sirui-archive/en/works/note-winter-walk-yueyang/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/note-winter-walk-yueyang.md) · From a warm café to the windy lakeshore in Yueyang and back to the same chair.
 - 2026-12-09 · Experience · [Looking Back on My Sales Job After Leaving Huawei](https://youngthre33.github.io/sirui-archive/en/works/sales-at-huawei/) · [Markdown](https://youngthre33.github.io/sirui-archive/en/text/sales-at-huawei.md) · I managed sales for Huawei at the city level. My days revolved around purchasing questions from local dealers, sales targets and an endless stream of meetings.

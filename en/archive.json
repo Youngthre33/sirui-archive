@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "en",
-  "updated": "2026-12-24T06:47:13.591Z",
+  "updated": "2026-12-30T07:50:34.000Z",
   "home": "https://youngthre33.github.io/sirui-archive/en/",
   "identity": {
     "@type": "Person",
@@ -117,6 +117,22 @@
     }
   ],
   "works": [
+    {
+      "id": "note-d4e50c925b8a4389a427",
+      "title": "一只特立独行的猪（公众号贴图版）",
+      "content": "[Read the original in Chinese](https://youngthre33.github.io/sirui-archive/works/note-d4e50c925b8a4389a427/)",
+      "category": "Essay",
+      "skills": [],
+      "recordDate": "2026-12-30",
+      "modified": "2026-12-30T07:50:34.000Z",
+      "summary": "This entry is available in Chinese.",
+      "media": [],
+      "format": "markdown",
+      "author": "Sirui · Young thre3",
+      "url": "https://youngthre33.github.io/sirui-archive/en/works/note-d4e50c925b8a4389a427/",
+      "markdown": "https://youngthre33.github.io/sirui-archive/en/text/note-d4e50c925b8a4389a427.md",
+      "autoSummary": true
+    },
     {
       "id": "ticket-app",
       "title": "AI Tickets",
