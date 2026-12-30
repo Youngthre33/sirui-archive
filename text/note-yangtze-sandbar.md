@@ -1,6 +1,6 @@
 # 和朋友出门的一天，走上长江沙洲
 
-[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 影像 · 记录于 2026-11-25 · [原文](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
+[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 影像 · 发布于 2026-11-26 · 记录于 2026-11-25 · [原文](https://youngthre33.github.io/sirui-archive/works/note-yangtze-sandbar/)
 
 相关实践　[英文叙事](https://youngthre33.github.io/sirui-archive/skills/note-1076ad024dc84cf7fe20/) · [视频创作](https://youngthre33.github.io/sirui-archive/skills/note-39ee71261b67d5bd939d/) · [摄影](https://youngthre33.github.io/sirui-archive/skills/photography/)
 

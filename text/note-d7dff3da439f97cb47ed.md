@@ -1,6 +1,6 @@
 # 一个普通人花了半年研究ai之后的截然不同的看法
 
-[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 随笔 · 记录于 2026-11-18 · [原文](https://youngthre33.github.io/sirui-archive/works/note-d7dff3da439f97cb47ed/)
+[年轻的斯瑞 Young thre3](https://youngthre33.github.io/sirui-archive/about/) · 随笔 · 发布于 2026-12-24 · 记录于 2026-11-18 · [原文](https://youngthre33.github.io/sirui-archive/works/note-d7dff3da439f97cb47ed/)
 
 首先，在目前的这个时代，我觉得已经出现了极度的信任危机。对人的信任，对媒体的信任。
 年轻的时候总爱反对，总爱怀疑。觉得越大的官媒越只会说好的，不过只是官方的喉舌，冠冕堂皇而已。
