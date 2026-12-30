@@ -1,0 +1,14 @@
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /studio
+Disallow: /api/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /studio
+Disallow: /api/
+
+Sitemap: https://youngthre3.com/sitemap.xml
