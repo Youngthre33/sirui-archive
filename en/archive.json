@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "en",
-  "updated": "2026-12-30T10:00:14.000Z",
+  "updated": "2026-12-31T02:26:35.000Z",
   "home": "https://youngthre3.com/en/",
   "identity": {
     "@type": "Person",
@@ -132,6 +132,54 @@
     }
   ],
   "works": [
+    {
+      "id": "note-f704b08f46cb4634983e",
+      "title": "2026年的年末总结",
+      "content": "[Read the original in Chinese](https://youngthre3.com/works/note-f704b08f46cb4634983e/)",
+      "category": "Essay",
+      "skills": [],
+      "recordDate": "2026-12-31",
+      "modified": "2026-12-31T02:26:35.000Z",
+      "summary": "This entry is available in Chinese.",
+      "media": [],
+      "format": "markdown",
+      "author": "Sirui · Young thre3",
+      "url": "https://youngthre3.com/en/works/note-f704b08f46cb4634983e/",
+      "markdown": "https://youngthre3.com/en/text/note-f704b08f46cb4634983e.md",
+      "autoSummary": true,
+      "publishedAt": "2026-12-31T02:26:35.000Z"
+    },
+    {
+      "id": "yt-9bf9829b0ab33b3af278",
+      "title": "The Time I Got Back | Reborn though my son",
+      "summary": "in china | life after a layoff",
+      "content": "in china |   life after a layoff",
+      "category": "Video",
+      "skills": [
+        "Video production"
+      ],
+      "format": "plain",
+      "youtube": {
+        "channelId": "UCnQ6k6klVIPrD15WehGYXTw",
+        "language": "en",
+        "publishedAt": "2026-12-31T01:17:53.000Z"
+      },
+      "publishedAt": "2026-12-31T01:17:53.000Z",
+      "modified": "2026-12-31T01:17:53.000Z",
+      "recordDate": "2026-12-31",
+      "originalPublished": "2026-12-31",
+      "source": "https://www.youtube.com/watch?v=CIBXtq5Dhnk",
+      "author": "Sirui · Young thre3",
+      "url": "https://youngthre3.com/en/works/yt-9bf9829b0ab33b3af278/",
+      "markdown": "https://youngthre3.com/en/text/yt-9bf9829b0ab33b3af278.md",
+      "media": [
+        {
+          "url": "https://youngthre3.com/en/media/note-3bf27267f002c19a93bc.webp",
+          "type": "image/webp",
+          "caption": "The Time I Got Back | Reborn though my son"
+        }
+      ]
+    },
     {
       "id": "yt-7ce1373910c37df05e66",
       "title": "AI时代普通人如何教育小孩？|为什么我完全不管小孩成绩| 好奇心 写作能力是最重要的技能",
@@ -902,39 +950,39 @@
     "wechat": "thredd"
   },
   "videoRevisions": {
-    "UCnQ6k6klVIPrD15WehGYXTw": "c9eaba63dcce3e1fd0516f5e4a69a60bd61b7ac1891d8df3dd0023f37398f512",
+    "UCnQ6k6klVIPrD15WehGYXTw": "f0b82e288f3481f87df5db84c2d3a83f52daeb7e7735507ec7199856214ff667",
     "UCU4rUROsMSn6WCznaF6YNrQ": "eca16bad559e39ce08679c3ee9477c3e96091305c93291106c0a8a3b61e11355"
   },
   "featured": [
     {
-      "id": "yt-7ce1373910c37df05e66",
+      "id": "note-f704b08f46cb4634983e",
       "slot": 0,
+      "label": "2026年的年…"
+    },
+    {
+      "id": "yt-9bf9829b0ab33b3af278",
+      "slot": 1,
+      "label": "The Time I Got…"
+    },
+    {
+      "id": "yt-7ce1373910c37df05e66",
+      "slot": 2,
       "label": "AI时代普通人…"
     },
     {
       "id": "note-d4e50c925b8a4389a427",
-      "slot": 1,
+      "slot": 3,
       "label": "A Rebel Pig"
     },
     {
       "id": "yt-64e34d652a9b52de64ac",
-      "slot": 2,
+      "slot": 4,
       "label": "Fixing My Washer"
     },
     {
       "id": "note-d7dff3da439f97cb47ed",
-      "slot": 3,
-      "label": "AI, 6 months"
-    },
-    {
-      "id": "note-dda034e6cd4d139997a8",
-      "slot": 4,
-      "label": "After 35"
-    },
-    {
-      "id": "note-c7a38ee20921603ced59",
       "slot": 5,
-      "label": "Finding a Way"
+      "label": "AI, 6 months"
     }
   ]
 }
