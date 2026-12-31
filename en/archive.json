@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "en",
-  "updated": "2026-12-31T01:38:59.000Z",
+  "updated": "2026-12-31T02:26:35.000Z",
   "home": "https://youngthre33.github.io/sirui-archive/en/",
   "identity": {
     "@type": "Person",
@@ -132,6 +132,23 @@
     }
   ],
   "works": [
+    {
+      "id": "note-f704b08f46cb4634983e",
+      "title": "2026年的年末总结",
+      "content": "[Read the original in Chinese](https://youngthre33.github.io/sirui-archive/works/note-f704b08f46cb4634983e/)",
+      "category": "Essay",
+      "skills": [],
+      "recordDate": "2026-12-31",
+      "modified": "2026-12-31T02:26:35.000Z",
+      "summary": "This entry is available in Chinese.",
+      "media": [],
+      "format": "markdown",
+      "author": "Sirui · Young thre3",
+      "url": "https://youngthre33.github.io/sirui-archive/en/works/note-f704b08f46cb4634983e/",
+      "markdown": "https://youngthre33.github.io/sirui-archive/en/text/note-f704b08f46cb4634983e.md",
+      "autoSummary": true,
+      "publishedAt": "2026-12-31T02:26:35.000Z"
+    },
     {
       "id": "yt-9bf9829b0ab33b3af278",
       "title": "The Time I Got Back | Reborn though my son",
@@ -938,34 +955,34 @@
   },
   "featured": [
     {
-      "id": "yt-9bf9829b0ab33b3af278",
+      "id": "note-f704b08f46cb4634983e",
       "slot": 0,
+      "label": "2026年的年…"
+    },
+    {
+      "id": "yt-9bf9829b0ab33b3af278",
+      "slot": 1,
       "label": "The Time I Got…"
     },
     {
       "id": "yt-7ce1373910c37df05e66",
-      "slot": 1,
+      "slot": 2,
       "label": "AI时代普通人…"
     },
     {
       "id": "note-d4e50c925b8a4389a427",
-      "slot": 2,
+      "slot": 3,
       "label": "A Rebel Pig"
     },
     {
       "id": "yt-64e34d652a9b52de64ac",
-      "slot": 3,
+      "slot": 4,
       "label": "Fixing My Washer"
     },
     {
       "id": "note-d7dff3da439f97cb47ed",
-      "slot": 4,
-      "label": "AI, 6 months"
-    },
-    {
-      "id": "note-dda034e6cd4d139997a8",
       "slot": 5,
-      "label": "After 35"
+      "label": "AI, 6 months"
     }
   ]
 }
