@@ -133,37 +133,6 @@
   ],
   "works": [
     {
-      "id": "yt-ab544917201d9bd19e53",
-      "title": "No Job, No Party. Just Me and the New Year | live in china",
-      "summary": "No Job, No Party. Just Me and the New Year | live in china",
-      "content": "No Job, No Party. Just Me and the New Year | live in china",
-      "category": "Video",
-      "skills": [
-        "Video production"
-      ],
-      "format": "plain",
-      "youtube": {
-        "channelId": "UCnQ6k6klVIPrD15WehGYXTw",
-        "language": "en",
-        "publishedAt": "2027-01-01T10:00:30.000Z"
-      },
-      "publishedAt": "2027-01-01T10:00:30.000Z",
-      "modified": "2027-01-01T10:00:30.000Z",
-      "recordDate": "2027-01-01",
-      "originalPublished": "2027-01-01",
-      "source": "https://www.youtube.com/watch?v=hx4yXIzkpCk",
-      "author": "Sirui · Young thre3",
-      "url": "https://youngthre3.com/en/works/yt-ab544917201d9bd19e53/",
-      "markdown": "https://youngthre3.com/en/text/yt-ab544917201d9bd19e53.md",
-      "media": [
-        {
-          "url": "https://youngthre3.com/en/media/note-4e7bb1ed6a7894ce6ad4.webp",
-          "type": "image/webp",
-          "caption": "No Job, No Party. Just Me and the New Year | live in china"
-        }
-      ]
-    },
-    {
       "id": "yt-4cf5cdabc56837891ba0",
       "title": "经历了失业 自学AI 投入自媒体的2026年 | 普通人的2026年终总结",
       "summary": "我是年轻的斯瑞 2026年我经历了 失业 自学AI 到现在开始全心运营自媒体",
@@ -1060,39 +1029,39 @@
     "wechat": "thredd"
   },
   "videoRevisions": {
-    "UCnQ6k6klVIPrD15WehGYXTw": "0bac2b6d3c788dccf3aff64f2c6634cd724ccdab8422f836600465238659068f",
+    "UCnQ6k6klVIPrD15WehGYXTw": "f0b82e288f3481f87df5db84c2d3a83f52daeb7e7735507ec7199856214ff667",
     "UCU4rUROsMSn6WCznaF6YNrQ": "99ea63f2fce11263ab8e8b1353837a305818ac72754d85accf6455ba19a78dae"
   },
   "featured": [
     {
-      "id": "yt-ab544917201d9bd19e53",
-      "slot": 0,
-      "label": "No Job, No…"
-    },
-    {
       "id": "yt-4cf5cdabc56837891ba0",
-      "slot": 1,
+      "slot": 0,
       "label": "经历了失业…"
     },
     {
       "id": "yt-c5d3564dbcd12dfd2e26",
-      "slot": 2,
+      "slot": 1,
       "label": "2027年开始…"
     },
     {
       "id": "note-0782e100b0f646649595",
-      "slot": 3,
+      "slot": 2,
       "label": "我为什么把《毛…"
     },
     {
       "id": "note-f704b08f46cb4634983e",
-      "slot": 4,
+      "slot": 3,
       "label": "2026年的年…"
     },
     {
       "id": "yt-9bf9829b0ab33b3af278",
-      "slot": 5,
+      "slot": 4,
       "label": "The Time I Got…"
+    },
+    {
+      "id": "yt-7ce1373910c37df05e66",
+      "slot": 5,
+      "label": "AI时代普通人…"
     }
   ]
 }
